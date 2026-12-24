@@ -502,7 +502,9 @@
       }
     ],
     "copy": "Ali Johar © 2025",
-    "rights": "Semua hak terpelihara."
+    "rights": "Semua hak terpelihara.",
+    "emailInfo": "Umum",
+    "emailDirect": "Terus"
   },
   "blogs": {
     "eyebrow": "✍ Penulisan",

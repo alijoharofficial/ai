@@ -24,7 +24,7 @@ export default function Services() {
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--surface-2)] text-[var(--accent)] text-xs font-medium mb-4">
             {t('tag')}
           </div>
-          <h2 className="font-serif">{t('h2')}</h2>
+          <h2 className="font-serif" dangerouslySetInnerHTML={{ __html: t.raw('h2') as string }} />
         </div>
 
         <div className="flex flex-wrap gap-2 mb-6">

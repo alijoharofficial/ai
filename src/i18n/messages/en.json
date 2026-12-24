@@ -502,7 +502,9 @@
       }
     ],
     "copy": "Ali Johar © 2025",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "emailInfo": "General",
+    "emailDirect": "Direct"
   },
   "blogs": {
     "eyebrow": "✍ Writing",

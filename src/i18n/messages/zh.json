@@ -502,7 +502,9 @@
       }
     ],
     "copy": "Ali Johar © 2025",
-    "rights": "版权所有。"
+    "rights": "版权所有。",
+    "emailInfo": "一般联系",
+    "emailDirect": "直接联系"
   },
   "blogs": {
     "eyebrow": "✍ 写作",

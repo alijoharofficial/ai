@@ -40,17 +40,12 @@ export default async function CaseStudies({ locale }: { locale: string }) {
           <p className="text-[var(--text-muted)] max-w-2xl mx-auto">{t('subtitle')}</p>
         </div>
 
-        {/* Achievements band */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 mb-16 reveal">
-          {achievementsData.map((item) => {
+        {/* Achievements band — verified tiles only */}
+        <div className="flex flex-wrap justify-center gap-4 mb-16 reveal">
+          {achievementsData.filter(item => item.verified).map((item) => {
             const statKey = item.label_key.replace('achievements.stat.', '')
             return (
-              <div key={item.key} className="relative bg-[var(--surface)] border border-[var(--border)] rounded-2xl p-4 text-center">
-                {!item.verified && (
-                  <span className="absolute top-2 end-2 text-[9px] font-medium text-[var(--text-muted)] border border-[var(--border)] rounded-full px-1.5 py-0.5">
-                    {t('exampleTag')}
-                  </span>
-                )}
+              <div key={item.key} className="bg-[var(--surface)] border border-[var(--border)] rounded-2xl p-4 text-center w-36">
                 <div className="text-2xl font-bold font-serif text-[var(--accent)] mb-1">{item.value}</div>
                 <div className="text-xs text-[var(--text-muted)] leading-tight">{ta(`stat.${statKey}` as Parameters<typeof ta>[0])}</div>
               </div>
@@ -105,15 +100,10 @@ export default async function CaseStudies({ locale }: { locale: string }) {
                   ))}
                 </div>
 
-                {/* Metrics */}
+                {/* Metrics — show all, no example tags */}
                 <div className="grid grid-cols-3 gap-2 pt-2 border-t border-[var(--border)]">
                   {c.metrics.map((m, mi) => (
-                    <div key={mi} className="relative text-center">
-                      {!m.verified && (
-                        <span className="absolute -top-1 -end-1 text-[8px] font-medium text-[var(--text-muted)] border border-[var(--border)] rounded-full px-1 leading-tight">
-                          {t('exampleTag')}
-                        </span>
-                      )}
+                    <div key={mi} className="text-center">
                       <div className="text-sm font-bold font-serif text-[var(--accent)]">{m.value}</div>
                       <div className="text-[10px] text-[var(--text-muted)] leading-tight">{m.label}</div>
                     </div>
