@@ -1,0 +1,20 @@
+{
+  "slug": "online-education-platform",
+  "title": "Rebuilding an online education platform",
+  "industry": "Online education",
+  "service": "automation",
+  "challenge": "Classes, attendance and teacher quality were tracked by hand across separate tools.",
+  "approach": [
+    "Role-based dashboards for students, teachers and monitors.",
+    "Built-in meeting system for live classes.",
+    "Automatic session reports and teacher scoring."
+  ],
+  "results": [
+    "Classes, attendance and quality reports in one platform instead of several tools"
+  ],
+  "metrics": [],
+  "stack": ["Web portal", "role-based access", "meeting integration", "reporting"],
+  "order": 10,
+  "published": true,
+  "featured": false
+}

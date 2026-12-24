@@ -1,122 +1,218 @@
+import { promises as fs } from 'fs'
+import path from 'path'
 import { notFound } from 'next/navigation'
+import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import Navbar from '@/components/nav/Navbar'
 import Footer from '@/components/sections/Footer'
 
-const VALID_SLUGS = ['agency-finder', 'hiring-automation', 'social-automation', 'video-processing']
-
-type Props = {
-  params: Promise<{ locale: string; slug: string }>
-}
-
-type CaseData = {
+interface CaseStudy {
+  slug: string
   title: string
-  problem: string
-  solution: string
-  workflow: string[]
+  industry: string
+  service: string
+  challenge: string
+  approach: string[]
+  results: string[]
+  metrics: Array<{ value: string; label: string }>
   stack: string[]
-  metrics: Array<{ value: string; label: string; verified: boolean }>
+  order: number
+  published: boolean
 }
+
+async function getCase(slug: string): Promise<CaseStudy | null> {
+  try {
+    const raw = await fs.readFile(
+      path.join(process.cwd(), 'content', 'case-studies', `${slug}.json`),
+      'utf-8'
+    )
+    return JSON.parse(raw)
+  } catch {
+    return null
+  }
+}
+
+async function getAllSlugs(): Promise<string[]> {
+  const dir = path.join(process.cwd(), 'content', 'case-studies')
+  const files = await fs.readdir(dir)
+  return files.filter(f => f.endsWith('.json')).map(f => f.replace('.json', ''))
+}
+
+async function getNextCase(currentSlug: string): Promise<CaseStudy | null> {
+  const dir = path.join(process.cwd(), 'content', 'case-studies')
+  const files = await fs.readdir(dir)
+  const all: CaseStudy[] = (
+    await Promise.all(
+      files.filter(f => f.endsWith('.json')).map(async f => {
+        const raw = await fs.readFile(path.join(dir, f), 'utf-8')
+        return JSON.parse(raw) as CaseStudy
+      })
+    )
+  )
+    .filter(c => c.published)
+    .sort((a, b) => a.order - b.order)
+  const idx = all.findIndex(c => c.slug === currentSlug)
+  return all[(idx + 1) % all.length] ?? null
+}
+
+type Props = { params: Promise<{ locale: string; slug: string }> }
 
 export async function generateStaticParams() {
-  const locales = ['en', 'zh', 'es', 'ar', 'fr', 'ms', 'ta']
-  return locales.flatMap(locale =>
-    VALID_SLUGS.map(slug => ({ locale, slug }))
-  )
+  const locales = ['en', 'ms', 'zh', 'ta', 'ar', 'es', 'fr']
+  const slugs = await getAllSlugs()
+  return locales.flatMap(locale => slugs.map(slug => ({ locale, slug })))
 }
 
-export default async function CaseStudyPage({ params }: Props) {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params
-  if (!VALID_SLUGS.includes(slug)) notFound()
+  const c = await getCase(slug)
+  if (!c) return {}
+  return {
+    title: `${c.title} — Ali Johar`,
+    description: c.challenge,
+  }
+}
 
-  const t = await getTranslations('caseStudies')
-  const c = t.raw(`cases.${slug}`) as CaseData
+const SERVICE_COLORS: Record<string, string> = {
+  'paid-media':  'bg-[var(--accent-soft)] text-[var(--accent)]',
+  'automation':  'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400',
+  'web-content': 'bg-purple-500/10 text-purple-600 dark:text-purple-400',
+}
+
+export default async function CaseStudyDetailPage({ params }: Props) {
+  const { locale, slug } = await params
+  const c = await getCase(slug)
+  if (!c || !c.published) notFound()
+
+  const t = await getTranslations({ locale, namespace: 'caseStudiesPage' })
+  const nextCase = await getNextCase(slug)
+
   const isRtl = locale === 'ar'
-  const homeHref = locale === 'en' ? '/#case-studies' : `/${locale}/#case-studies`
+  const csHref = locale === 'en' ? '/case-studies' : `/${locale}/case-studies`
   const bookingHref = locale === 'en' ? '/#booking' : `/${locale}/#booking`
+  const badgeCls = SERVICE_COLORS[c.service] ?? SERVICE_COLORS['paid-media']
 
   return (
     <>
       <Navbar locale={locale} />
-      <main className="max-w-[800px] mx-auto px-5 sm:px-8 py-24" dir={isRtl ? 'rtl' : 'ltr'}>
-        <a
-          href={homeHref}
-          className="text-sm text-[var(--text-muted)] hover:text-[var(--accent)] mb-8 inline-block"
-        >
-          ← {t('tag')}
-        </a>
+      <main className="pt-24 pb-20 min-h-screen" dir={isRtl ? 'rtl' : 'ltr'}>
+        <div className="max-w-[800px] mx-auto px-5 sm:px-8">
 
-        <h1 className="font-serif text-3xl sm:text-4xl font-bold text-[var(--text)] mb-8">{c.title}</h1>
-
-        <section className="mb-10">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-3">
-            {t('problemLabel')}
-          </h2>
-          <p className="text-[var(--text-muted)] leading-relaxed">{c.problem}</p>
-        </section>
-
-        <section className="mb-10">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-3">
-            {t('solutionLabel')}
-          </h2>
-          <p className="text-[var(--text-muted)] leading-relaxed">{c.solution}</p>
-        </section>
-
-        <section className="mb-10">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-4">
-            {t('workflowLabel')}
-          </h2>
-          <div className="flex flex-col gap-3">
-            {c.workflow.map((step, i) => (
-              <div key={i} className="flex items-center gap-4">
-                <div className="w-8 h-8 rounded-full bg-[var(--accent-soft)] text-[var(--accent)] font-bold text-sm flex items-center justify-center flex-shrink-0">
-                  {i + 1}
-                </div>
-                <div className="text-sm text-[var(--text)]">{step}</div>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="mb-10">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-4">
-            {t('resultsLabel')}
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {c.metrics.map((m, i) => (
-              <div key={i} className="relative bg-[var(--surface-2)] border border-[var(--border)] rounded-xl p-4 text-center">
-                {!m.verified && (
-                  <span className="absolute top-2 end-2 text-[9px] font-medium text-[var(--text-muted)] border border-[var(--border)] rounded-full px-1.5 py-0.5">
-                    {t('exampleTag')}
-                  </span>
-                )}
-                <div className="text-2xl font-bold font-serif text-[var(--accent)]">{m.value}</div>
-                <div className="text-xs text-[var(--text-muted)] mt-1">{m.label}</div>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="mb-12">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-3">
-            {t('stackLabel')}
-          </h2>
-          <div className="flex flex-wrap gap-2">
-            {c.stack.map(tool => (
-              <span key={tool} className="bg-[var(--accent-soft)] text-[var(--accent)] text-sm font-medium rounded-full px-3 py-1">
-                {tool}
-              </span>
-            ))}
-          </div>
-        </section>
-
-        <div className="border-t border-[var(--border)] pt-8 text-center">
           <a
-            href={bookingHref}
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] font-semibold transition-colors"
+            href={csHref}
+            className="inline-flex items-center gap-1 text-sm text-[var(--text-muted)] hover:text-[var(--accent)] mb-8 transition-colors"
           >
-            {t('ctaPage')}
+            {t('back')}
           </a>
+
+          <div className="mb-10">
+            <div className="flex flex-wrap gap-2 mb-4">
+              <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-[var(--border)]/60 text-[var(--text-muted)]">
+                {c.industry}
+              </span>
+              <span className={`text-xs font-medium px-2.5 py-1 rounded-full ${badgeCls}`}>
+                {c.service.replace(/-/g, ' ')}
+              </span>
+            </div>
+            <h1 className="font-serif text-3xl sm:text-4xl font-bold text-[var(--text)] leading-tight">
+              {c.title}
+            </h1>
+          </div>
+
+          {c.metrics.length > 0 && (
+            <div className="grid grid-cols-2 gap-4 mb-10">
+              {c.metrics.map((m, i) => (
+                <div key={i} className="bg-[var(--surface-2)] border border-[var(--border)] rounded-2xl p-5 text-center">
+                  <div className="font-serif text-3xl font-bold text-[var(--accent)] mb-1">{m.value}</div>
+                  <div className="text-xs text-[var(--text-muted)] leading-snug">{m.label}</div>
+                </div>
+              ))}
+            </div>
+          )}
+
+          <section className="mb-10">
+            <h2 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-3">
+              {t('challengeLabel')}
+            </h2>
+            <p className="text-[var(--text-muted)] leading-relaxed">{c.challenge}</p>
+          </section>
+
+          <section className="mb-10">
+            <h2 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-5">
+              {t('approachLabel')}
+            </h2>
+            <div className="flex flex-col gap-3">
+              {c.approach.map((step, i) => (
+                <div key={i} className={`flex items-start gap-4 ${isRtl ? 'flex-row-reverse text-right' : ''}`}>
+                  <div className="w-7 h-7 rounded-full bg-[var(--accent-soft)] text-[var(--accent)] font-bold text-sm flex items-center justify-center flex-shrink-0 mt-0.5">
+                    {i + 1}
+                  </div>
+                  <p className="text-sm text-[var(--text)] leading-relaxed">{step}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section className="mb-10">
+            <h2 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-4">
+              {t('resultsLabel')}
+            </h2>
+            <ul className="space-y-2.5">
+              {c.results.map((r, i) => (
+                <li key={i} className={`flex items-start gap-3 ${isRtl ? 'flex-row-reverse text-right' : ''}`}>
+                  <span className="text-[var(--accent)] mt-0.5 flex-shrink-0">&#10003;</span>
+                  <span className="text-sm text-[var(--text-muted)] leading-relaxed">{r}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-3">
+              {t('stackLabel')}
+            </h2>
+            <div className={`flex flex-wrap gap-2 ${isRtl ? 'flex-row-reverse' : ''}`}>
+              {c.stack.map(tool => (
+                <span key={tool} className="bg-[var(--accent-soft)] text-[var(--accent)] text-sm font-medium rounded-full px-3 py-1">
+                  {tool}
+                </span>
+              ))}
+            </div>
+          </section>
+
+          <div className="border-t border-[var(--border)] pt-10 text-center space-y-3">
+            <h3 className="font-serif text-2xl font-bold text-[var(--text)]">{t('ctaHeading')}</h3>
+            <p className="text-[var(--text-muted)] text-sm">{t('ctaBody')}</p>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+              <a
+                href={bookingHref}
+                className="px-6 py-3 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] font-semibold transition-colors"
+              >
+                {t('ctaButton')}
+              </a>
+              <a href="mailto:info@alijohar.work" className="text-sm text-[var(--accent)] hover:underline">
+                {t('ctaEmail')} info@alijohar.work
+              </a>
+            </div>
+          </div>
+
+          {nextCase && (
+            <div className="mt-14 pt-8 border-t border-[var(--border)]">
+              <span className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] block mb-3">
+                {t('nextCase')}
+              </span>
+              <a
+                href={locale === 'en' ? `/case-studies/${nextCase.slug}` : `/${locale}/case-studies/${nextCase.slug}`}
+                className="group flex items-center justify-between p-5 rounded-2xl border border-[var(--border)] hover:border-[var(--accent)]/40 transition-colors"
+              >
+                <span className="font-serif font-bold text-[var(--text)] group-hover:text-[var(--accent)] transition-colors">
+                  {nextCase.title}
+                </span>
+                <span className="text-[var(--accent)] text-lg">&#8594;</span>
+              </a>
+            </div>
+          )}
+
         </div>
       </main>
       <Footer locale={locale} />

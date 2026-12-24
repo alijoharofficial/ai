@@ -1,0 +1,20 @@
+{
+  "slug": "fashion-brand-paid-media",
+  "title": "A paid media plan for a fashion brand",
+  "industry": "Fashion e-commerce",
+  "service": "paid-media",
+  "challenge": "The brand wanted to grow beyond organic social and needed to know where to spend first.",
+  "approach": [
+    "Meta and YouTube plans: audiences, creative angles, budget split and test order.",
+    "Funnel map: awareness video on YouTube, conversion campaigns on Meta.",
+    "Clear checkpoints for when to scale."
+  ],
+  "results": [
+    "A ready-to-run, two-platform media plan with test and scale rules"
+  ],
+  "metrics": [],
+  "stack": ["Meta Ads", "YouTube Ads", "audience research", "media plan"],
+  "order": 5,
+  "published": true,
+  "featured": false
+}

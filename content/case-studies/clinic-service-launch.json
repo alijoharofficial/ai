@@ -1,0 +1,20 @@
+{
+  "slug": "clinic-service-launch",
+  "title": "Launching a new service for a clinic in days",
+  "industry": "Health and beauty services",
+  "service": "paid-media",
+  "challenge": "A new service had no page, no creative and no ad structure.",
+  "approach": [
+    "Wrote and briefed the launch creatives.",
+    "Built a landing page with one action: book.",
+    "Set up the ad account, tracking and launch campaigns."
+  ],
+  "results": [
+    "Brief to live launch with page, creative and tracking in one package"
+  ],
+  "metrics": [],
+  "stack": ["Meta Ads", "landing page builder", "conversion tracking"],
+  "order": 6,
+  "published": true,
+  "featured": false
+}

@@ -1,27 +1,39 @@
 import { promises as fs } from 'fs'
 import path from 'path'
-import Link from 'next/link'
+import type { Metadata } from 'next'
+import { getTranslations } from 'next-intl/server'
 import Navbar from '@/components/nav/Navbar'
 import Footer from '@/components/sections/Footer'
 
-export const metadata = {
-  title: 'Blog — Ali Johar',
-  description: 'AI marketing, automation, and growth insights from Ali Johar.',
-}
-
 interface Post {
-  id: string; title: string; excerpt?: string; date?: string; tags?: string[]
+  id: string
+  title: string
+  summary?: string
+  date?: string
+  tags?: string[]
+  type?: string
+  status?: string
 }
 
 async function getPosts(): Promise<Post[]> {
   try {
     const raw = await fs.readFile(path.join(process.cwd(), 'data', 'posts.json'), 'utf-8')
-    return JSON.parse(raw)
+    const all: Post[] = JSON.parse(raw)
+    return all.filter(p => p.status === 'published')
   } catch { return [] }
 }
 
-export default async function BlogsPage({ params }: { params: Promise<{ locale: string }> }) {
+type Props = { params: Promise<{ locale: string }> }
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params
+  const t = await getTranslations({ locale, namespace: 'meta' })
+  return { title: t('blogs.title'), description: t('blogs.description') }
+}
+
+export default async function BlogsPage({ params }: Props) {
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: 'blogs' })
   const posts = await getPosts()
 
   return (
@@ -30,21 +42,30 @@ export default async function BlogsPage({ params }: { params: Promise<{ locale: 
       <main className="pt-24 pb-16 min-h-screen">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-12">
-            <h1 className="text-4xl font-bold text-[var(--text)] mb-3">Blog</h1>
-            <p className="text-[var(--t2)]">AI marketing, automation, and growth insights.</p>
+            <span className="inline-block text-xs font-semibold uppercase tracking-widest text-[var(--accent)] mb-3">
+              {t('eyebrow')}
+            </span>
+            <h1
+              className="font-serif text-4xl sm:text-5xl font-bold text-[var(--text)] mb-3"
+              dangerouslySetInnerHTML={{ __html: t.raw('title') as string }}
+            />
+            <p className="text-[var(--text-muted)] text-lg">{t('subtitle')}</p>
           </div>
 
           {posts.length === 0 ? (
-            <p className="text-[var(--muted)]">No posts yet.</p>
+            <div className="text-center py-16">
+              <p className="text-[var(--text)] font-semibold mb-2">{t('empty.title')}</p>
+              <p className="text-sm text-[var(--text-muted)]">{t('empty.sub')}</p>
+            </div>
           ) : (
             <div className="space-y-6">
               {posts.map((post) => {
                 const href = locale === 'en' ? `/blogs/${post.id}` : `/${locale}/blogs/${post.id}`
                 return (
-                  <Link
+                  <a
                     key={post.id}
                     href={href}
-                    className="group block p-6 rounded-2xl border border-[var(--border)] bg-[var(--bg3)] hover:border-[var(--accent)]/40 transition-colors"
+                    className="group block p-6 rounded-2xl border border-[var(--border)] bg-[var(--surface-2)] hover:border-[var(--accent)]/40 transition-colors"
                   >
                     <div className="flex items-start justify-between gap-4">
                       <div className="flex-1">
@@ -56,16 +77,16 @@ export default async function BlogsPage({ params }: { params: Promise<{ locale: 
                         <h2 className="text-xl font-bold text-[var(--text)] mb-2 group-hover:text-[var(--accent)] transition-colors">
                           {post.title}
                         </h2>
-                        {post.excerpt && (
-                          <p className="text-sm text-[var(--muted)] line-clamp-2">{post.excerpt}</p>
+                        {post.summary && (
+                          <p className="text-sm text-[var(--text-muted)] line-clamp-2">{post.summary}</p>
                         )}
                       </div>
                       <span className="text-[var(--accent)] text-lg flex-shrink-0 mt-1">→</span>
                     </div>
                     {post.date && (
-                      <div className="mt-3 text-xs text-[var(--muted)]">{post.date}</div>
+                      <div className="mt-3 text-xs text-[var(--text-muted)]">{post.date}</div>
                     )}
-                  </Link>
+                  </a>
                 )
               })}
             </div>

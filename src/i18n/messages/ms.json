@@ -10,6 +10,10 @@
     },
     "login": {
       "title": "Log Masuk Admin — Ali Johar"
+    },
+    "caseStudies": {
+      "title": "Kajian Kes — Ali Johar",
+      "description": "Sepuluh projek sebenar merangkumi media berbayar, automasi dan web."
     }
   },
   "nav": {
@@ -30,7 +34,8 @@
       "toggle": "Tukar tema"
     },
     "menu": "Menu",
-    "close": "Tutup menu"
+    "close": "Tutup menu",
+    "caseStudies": "Kajian Kes"
   },
   "hero": {
     "eyebrow": "Pakar Pemasaran AI & Automasi · Kuala Lumpur",
@@ -493,6 +498,14 @@
         "href": "#about"
       },
       {
+        "label": "Kajian Kes",
+        "href": "/case-studies"
+      },
+      {
+        "label": "Kajian Kes",
+        "href": "/case-studies"
+      },
+      {
         "label": "Blog",
         "href": "/blogs"
       },
@@ -731,6 +744,38 @@
         ]
       }
     }
+  },
+  "caseStudiesPage": {
+    "title": "Kajian Kes",
+    "subtitle": "Kerja nyata. Hasil nyata.",
+    "filterAll": "Semua",
+    "filterPaidMedia": "Media Berbayar",
+    "filterAutomation": "Automasi",
+    "filterWebContent": "Web & Kandungan",
+    "readMore": "Baca kajian kes",
+    "industry": "Industri",
+    "service": "Perkhidmatan",
+    "challengeLabel": "Cabaran",
+    "approachLabel": "Pendekatan",
+    "resultsLabel": "Keputusan",
+    "stackLabel": "Tumpukan teknologi",
+    "ctaHeading": "Inginkan hasil seperti ini?",
+    "ctaBody": "Tempah panggilan strategi percuma dan mari kita bincang tentang perniagaan anda.",
+    "ctaButton": "Tempah panggilan",
+    "ctaEmail": "Atau e-mel",
+    "nextCase": "Kajian kes seterusnya",
+    "metaTitle": "Kajian Kes — Ali Johar",
+    "metaDesc": "Sepuluh projek sebenar merangkumi media berbayar, automasi dan web — dengan pendekatan, keputusan dan tumpukan teknologi untuk setiap satu.",
+    "back": "← Kajian Kes"
+  },
+  "highlightsSection": {
+    "tag": "Sorotan",
+    "h2": "Sorotan <em>terpilih</em>"
+  },
+  "selectedWork": {
+    "tag": "Kerja Terpilih",
+    "h2": "Projek yang <em>memberikan hasil</em>",
+    "viewAll": "Lihat semua kajian kes"
   },
   "achievements": {
     "tag": "Dalam Angka",

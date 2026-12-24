@@ -10,6 +10,10 @@
     },
     "login": {
       "title": "管理员登录 — Ali Johar"
+    },
+    "caseStudies": {
+      "title": "案例研究 — Ali Johar",
+      "description": "十个涵盖付费媒体、自动化和网页的真实项目。"
     }
   },
   "nav": {
@@ -30,7 +34,8 @@
       "toggle": "切换主题"
     },
     "menu": "菜单",
-    "close": "关闭菜单"
+    "close": "关闭菜单",
+    "caseStudies": "案例研究"
   },
   "hero": {
     "eyebrow": "AI营销与自动化顾问 · 吉隆坡",
@@ -493,6 +498,14 @@
         "href": "#about"
       },
       {
+        "label": "案例研究",
+        "href": "/case-studies"
+      },
+      {
+        "label": "案例研究",
+        "href": "/case-studies"
+      },
+      {
         "label": "博客",
         "href": "/blogs"
       },
@@ -731,6 +744,38 @@
         ]
       }
     }
+  },
+  "caseStudiesPage": {
+    "title": "案例研究",
+    "subtitle": "真实工作。真实成果。",
+    "filterAll": "全部",
+    "filterPaidMedia": "付费媒体",
+    "filterAutomation": "自动化",
+    "filterWebContent": "网页与内容",
+    "readMore": "阅读案例研究",
+    "industry": "行业",
+    "service": "服务",
+    "challengeLabel": "挑战",
+    "approachLabel": "方法",
+    "resultsLabel": "成果",
+    "stackLabel": "技术栈",
+    "ctaHeading": "想要这样的成果吗？",
+    "ctaBody": "预约免费策略电话，让我们谈谈您的业务。",
+    "ctaButton": "预约通话",
+    "ctaEmail": "或发送电子邮件",
+    "nextCase": "下一个案例研究",
+    "metaTitle": "案例研究 — Ali Johar",
+    "metaDesc": "十个涵盖付费媒体、自动化和网页的真实项目——每个项目都有方法、成果和技术栈。",
+    "back": "← 案例研究"
+  },
+  "highlightsSection": {
+    "tag": "亮点",
+    "h2": "精选<em>亮点</em>"
+  },
+  "selectedWork": {
+    "tag": "精选作品",
+    "h2": "交付成果的<em>项目</em>",
+    "viewAll": "查看所有案例研究"
   },
   "achievements": {
     "tag": "数据说话",

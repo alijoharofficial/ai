@@ -1,0 +1,21 @@
+{
+  "slug": "multi-service-clinic",
+  "title": "Cleaning up paid social for a multi-service clinic",
+  "industry": "Health and beauty services",
+  "service": "paid-media",
+  "challenge": "Overlapping campaigns were competing for the same audience and wasting budget.",
+  "approach": [
+    "Consolidated campaigns by service category and season.",
+    "Worked inside a delivery team of project manager, developer, designer and content writer.",
+    "Weekly reporting: spend, leads, cost per lead and next actions."
+  ],
+  "results": [
+    "A simpler account with no campaigns bidding against each other",
+    "A weekly decision rhythm for the whole team"
+  ],
+  "metrics": [],
+  "stack": ["Meta Ads", "landing pages", "weekly reporting"],
+  "order": 3,
+  "published": true,
+  "featured": false
+}

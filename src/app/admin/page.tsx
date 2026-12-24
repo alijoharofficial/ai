@@ -9,6 +9,9 @@ interface Post {
   title: string
   date?: string
   category?: string
+  type?: string
+  target_keyword?: string
+  status?: string
   featured?: boolean
 }
 
