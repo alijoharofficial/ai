@@ -22,6 +22,8 @@ interface InsightsGridProps {
     catAll: string
     catBlog: string
     catArticle: string
+    badgeBlog: string
+    badgeArticle: string
     readMore: string
     empty: string
   }
@@ -75,7 +77,7 @@ export default function InsightsGrid({ posts, locale, labels }: InsightsGridProp
             const badgeClass = post.type === 'article'
               ? 'bg-[var(--badge-article)] text-[var(--badge-article-t)]'
               : 'bg-[var(--badge-insight)] text-[var(--badge-insight-t)]'
-            const badge = post.type === 'article' ? labels.catArticle : labels.catBlog
+            const badge = post.type === 'article' ? labels.badgeArticle : labels.badgeBlog
 
             return (
               <Link

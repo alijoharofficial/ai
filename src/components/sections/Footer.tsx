@@ -28,6 +28,12 @@ export default async function Footer({ locale }: { locale: string }) {
               >
                 info@alijohar.work
               </a>
+              <a
+                href="mailto:ali@alijohar.work"
+                className="text-sm text-[var(--text-muted)] hover:underline"
+              >
+                ali@alijohar.work
+              </a>
             </div>
           </div>
 
@@ -53,18 +59,26 @@ export default async function Footer({ locale }: { locale: string }) {
               {t('linksTitle')}
             </h3>
             <ul className="space-y-2.5">
-              {links.map(link => (
+              {links.map(link => {
+                const homeBase = locale === 'en' ? '/' : `/${locale}/`
+                // Hash-only → prefix with home URL so they work from any page
+                let href = link.href
+                if (href.startsWith('#')) {
+                  href = homeBase.replace(/\/$/, '') + href
+                } else if (href.startsWith('/') && href !== '/' && locale !== 'en') {
+                  href = `/${locale}${href}`
+                }
+                return (
                 <li key={link.label}>
                   <a
-                    href={link.href.startsWith('/') && link.href !== '/' && locale !== 'en'
-                      ? `/${locale}${link.href}`
-                      : link.href}
+                    href={href}
                     className="text-sm text-[var(--text-muted)] hover:text-[var(--text)] transition-colors"
                   >
                     {link.label}
                   </a>
                 </li>
-              ))}
+                )
+              })}
               <li>
                 <a
                   href="https://www.linkedin.com/in/ali-johar-the-ai-expert/"

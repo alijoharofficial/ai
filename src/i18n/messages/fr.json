@@ -536,7 +536,9 @@
     "footer": {
       "tagline": "Spécialiste en Marketing IA et Automatisation — Kuala Lumpur"
     },
-    "catBlog": "Articles"
+    "catBlog": "Articles",
+    "badgeBlog": "Blog",
+    "badgeArticle": "Article"
   },
   "post": {
     "notFound": {
@@ -767,7 +769,10 @@
     "nextCase": "Étude de cas suivante",
     "metaTitle": "Études de Cas — Ali Johar",
     "metaDesc": "Dix projets réels en publicité payante, automatisation et web — avec l'approche, les résultats et le stack pour chacun.",
-    "back": "← Études de Cas"
+    "back": "← Études de Cas",
+    "h1": "Études de cas et articles",
+    "tabCaseStudies": "Études de cas",
+    "tabInsights": "Articles"
   },
   "highlightsSection": {
     "tag": "Points Forts",
