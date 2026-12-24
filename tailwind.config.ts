@@ -9,25 +9,41 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['var(--font-jakarta)', 'Plus Jakarta Sans', 'sans-serif'],
-        serif: ['var(--font-instrument)', 'Instrument Serif', 'serif'],
+        sans:    ['var(--font-inter)', 'Inter', 'system-ui', 'sans-serif'],
+        serif:   ['var(--font-fraunces)', 'Fraunces', 'Georgia', 'serif'],
+        display: ['var(--font-fraunces)', 'Fraunces', 'Georgia', 'serif'],
       },
       colors: {
-        // All colours reference CSS tokens — never hardcode hex here
-        bg:      'var(--bg)',
-        bg2:     'var(--bg2)',
-        bg3:     'var(--bg3)',
-        bg4:     'var(--bg4)',
-        border:  'var(--border)',
-        text:    'var(--text)',
-        muted:   'var(--muted)',
-        soft:    'var(--soft)',
-        t2:      'var(--t2)',
-        t3:      'var(--t3)',
-        accent:  'var(--accent)',
-        'accent-h': 'var(--accent-h)',
-        gold:    'var(--gold)',
-        green:   'var(--green)',
+        // All reference CSS tokens — no hardcoded hex allowed
+        bg:              'var(--bg)',
+        surface:         'var(--surface)',
+        'surface-2':     'var(--surface-2)',
+        text:            'var(--text)',
+        'text-muted':    'var(--text-muted)',
+        border:          'var(--border)',
+        accent:          'var(--accent)',
+        'accent-hover':  'var(--accent-hover)',
+        'accent-soft':   'var(--accent-soft)',
+        'accent-contrast':'var(--accent-contrast)',
+        ring:            'var(--ring)',
+        gold:            'var(--gold)',
+        // Legacy aliases (some components still use these names)
+        bg2:             'var(--surface)',
+        bg3:             'var(--surface-2)',
+        bg4:             'var(--border)',
+        muted:           'var(--text-muted)',
+        t2:              'var(--text-muted)',
+      },
+      boxShadow: {
+        card: 'var(--shadow)',
+      },
+      borderRadius: {
+        xl: '0.75rem',
+        '2xl': '1rem',
+      },
+      maxWidth: {
+        content: '1200px',
+        prose:   '68ch',
       },
     },
   },

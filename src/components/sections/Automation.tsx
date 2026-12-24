@@ -1,32 +1,47 @@
-import SectionHeader from '@/components/ui/SectionHeader'
-import { automationCards } from '@/../content/results'
+import { getTranslations } from 'next-intl/server'
 
-export default function Automation() {
+const TOOLS = [
+  { name: 'Zapier', desc: 'Connect 5,000+ apps in automated workflows' },
+  { name: 'AppSheet', desc: 'No-code mobile apps for field operations' },
+  { name: 'Go High Level', desc: 'All-in-one CRM and marketing automation' },
+  { name: 'Make (Integromat)', desc: 'Visual automation for complex workflows' },
+  { name: 'Klaviyo', desc: 'AI-personalized email marketing' },
+  { name: 'AI Document AI', desc: 'Extract & classify data from documents' },
+]
+
+export default async function Automation() {
+  const t = await getTranslations('automation')
+
   return (
-    <section id="automation" className="py-24 bg-[var(--bg2)]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeader
-          tag="AI Automation Impact"
-          h2="Automating the Work Inside Your Business"
-          subtitle="AI automation eliminates manual work across your entire operation. Real systems built for SMEs that saved hours weekly and eliminated costly errors."
-        />
-
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {automationCards.map(card => (
-            <div
-              key={card.title}
-              className="p-6 rounded-2xl border border-[var(--border)] bg-[var(--bg3)] hover:border-[var(--gold)]/40 transition-colors"
-            >
-              <div className="w-10 h-10 rounded-xl bg-[var(--gold)]/10 flex items-center justify-center mb-4">
-                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                  <path d="M10 2L12 7H17L13 11L15 16L10 13L5 16L7 11L3 7H8L10 2Z" fill="var(--gold)" opacity="0.7" />
-                </svg>
-              </div>
-              <h4 className="font-bold text-[var(--text)] mb-2">{card.title}</h4>
-              <p className="text-sm text-[var(--t2)] mb-4 leading-relaxed">{card.description}</p>
-              <div className="text-xs font-semibold text-[var(--gold)]">{card.metric}</div>
+    <section id="automation" className="py-24 bg-[var(--section-alt)]">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+        <div className="lg:flex lg:gap-16 items-start">
+          <div className="lg:w-2/5 mb-12 lg:mb-0 reveal">
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--surface-2)] text-[var(--accent)] text-xs font-medium mb-4">
+              {t('tag')}
             </div>
-          ))}
+            <h2 className="font-serif mb-4" dangerouslySetInnerHTML={{ __html: t.raw('h2') }} />
+            <p className="text-[var(--text-muted)] leading-relaxed mb-6">{t('subtitle')}</p>
+            <a
+              href="#booking"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] font-semibold text-sm transition-colors"
+            >
+              Book Consultation
+            </a>
+          </div>
+
+          <div className="lg:w-3/5 grid sm:grid-cols-2 gap-4 reveal" style={{ animationDelay: '0.1s' }}>
+            {TOOLS.map((tool, i) => (
+              <div
+                key={tool.name}
+                className="card-lift bg-[var(--card-bg)] border border-[var(--card-border)] rounded-2xl p-5"
+                style={{ animationDelay: `${0.1 + i * 0.06}s` }}
+              >
+                <div className="font-semibold font-serif text-[var(--text)] mb-1">{tool.name}</div>
+                <div className="text-sm text-[var(--text-muted)]">{tool.desc}</div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
