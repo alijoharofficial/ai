@@ -31,6 +31,7 @@ input[type="password"]::placeholder{color:var(--muted);letter-spacing:normal;}
 button{width:100%;margin-top:1.2rem;padding:0.88rem;background:var(--accent);border:none;border-radius:10px;color:#fff;font-size:0.95rem;font-weight:700;font-family:inherit;cursor:pointer;transition:background 0.2s,transform 0.15s;}
 button:hover{background:var(--accent-h);transform:translateY(-1px);}
 button:active{transform:translateY(0);}
+button:disabled{opacity:0.6;cursor:not-allowed;transform:none;}
 </style>
 </head>
 <body>
@@ -43,24 +44,45 @@ button:active{transform:translateY(0);}
   <p>Enter your access key to continue</p>
   <input type="password" id="key" placeholder="Enter Key" autofocus>
   <div class="err" id="err">Incorrect key. Please try again.</div>
-  <button onclick="login()">Access</button>
+  <button id="btn" onclick="login()">Access</button>
 </div>
 <script>
-var K = "Link2Lord";
-function login(){
-  var v = document.getElementById("key").value;
-  if(v === K){
-    sessionStorage.setItem('aj_auth','1');
-    window.location.href = "all-blogs.html";
-  } else {
-    var e = document.getElementById("err");
-    e.classList.add("show");
-    document.getElementById("key").value = "";
-    document.getElementById("key").focus();
+async function login() {
+  var pw = document.getElementById('key').value;
+  if (!pw) return;
+  var btn = document.getElementById('btn');
+  var err = document.getElementById('err');
+  btn.disabled = true;
+  btn.textContent = 'Checking…';
+  err.classList.remove('show');
+  try {
+    var res = await fetch('/api/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password: pw }),
+      credentials: 'same-origin'
+    });
+    if (res.ok) {
+      window.location.href = '/all-blogs.html';
+    } else {
+      var data = await res.json().catch(function(){ return {}; });
+      err.textContent = res.status === 429
+        ? 'Too many attempts. Please wait and try again.'
+        : (data.error || 'Incorrect key. Please try again.');
+      err.classList.add('show');
+      document.getElementById('key').value = '';
+      document.getElementById('key').focus();
+    }
+  } catch (e) {
+    err.textContent = 'Network error. Please try again.';
+    err.classList.add('show');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Access';
   }
 }
-document.getElementById("key").addEventListener("keydown", function(e){
-  if(e.key === "Enter") login();
+document.getElementById('key').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') login();
 });
 </script>
 </body>

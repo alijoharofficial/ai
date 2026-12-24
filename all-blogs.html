@@ -665,8 +665,13 @@ let sortDir = 'desc';
 let filterStatus = '';
 
 /* ── Init ── */
-function init() {
-  if (!sessionStorage.getItem('aj_auth')) { window.location.href = 'login.html'; return; }
+async function init() {
+  try {
+    const r = await fetch('/api/session', { credentials: 'same-origin' });
+    if (!r.ok) { window.location.href = '/login.html'; return; }
+  } catch (e) {
+    window.location.href = '/login.html'; return;
+  }
   const raw = localStorage.getItem(KEY);
   posts = raw ? JSON.parse(raw) : SAMPLES;
   if (!raw) localStorage.setItem(KEY, JSON.stringify(posts));
@@ -869,7 +874,7 @@ function toggleSidebar() {
 
 function openMob()  { document.getElementById('sidebar').classList.add('mob-open');    document.getElementById('overlay').classList.add('on'); }
 function closeMob() { document.getElementById('sidebar').classList.remove('mob-open'); document.getElementById('overlay').classList.remove('on'); }
-function logout()   { sessionStorage.removeItem('aj_auth'); window.location.href='login.html'; }
+function logout()   { fetch('/api/logout', { method: 'POST', credentials: 'same-origin' }).finally(function(){ window.location.href='/login.html'; }); }
 
 /* ── Theme toggle ── */
 const THEMES = ['system','light','dark'];
