@@ -1,0 +1,20 @@
+{
+  "slug": "restaurant-paid-social",
+  "title": "Launching paid social for a restaurant",
+  "industry": "Hospitality",
+  "service": "paid-media",
+  "challenge": "The restaurant wanted more bookings and takeaway orders from its local area, with no ad history.",
+  "approach": [
+    "Tight local radius targeting.",
+    "Food-first video and carousel creative.",
+    "Separate campaigns for dine-in bookings and takeaway orders."
+  ],
+  "results": [
+    "First paid campaigns live with booking and order tracking from day one"
+  ],
+  "metrics": [],
+  "stack": ["Meta Ads", "booking link tracking"],
+  "order": 4,
+  "published": true,
+  "featured": false
+}

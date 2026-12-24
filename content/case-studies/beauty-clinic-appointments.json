@@ -1,0 +1,22 @@
+{
+  "slug": "beauty-clinic-appointments",
+  "title": "Turning ad clicks into booked appointments for a beauty clinic",
+  "industry": "Health and beauty services",
+  "service": "paid-media",
+  "challenge": "Past ads brought cheap clicks but few booked appointments, and bookings swung week to week.",
+  "approach": [
+    "Rebuilt the account around one goal: booked appointments, not clicks.",
+    "Separate campaigns per service, each with its own offer and budget.",
+    "Policy-safe creative that passes health and beauty ad review.",
+    "Fast lead follow-up so enquiries turn into appointments."
+  ],
+  "results": [
+    "One booking-focused account structure replacing ad-hoc campaigns",
+    "Every lead tracked from ad to appointment"
+  ],
+  "metrics": [],
+  "stack": ["Meta Ads", "lead forms", "landing page", "CRM follow-up"],
+  "order": 1,
+  "published": true,
+  "featured": true
+}

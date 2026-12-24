@@ -1,0 +1,25 @@
+{
+  "slug": "agency-finder",
+  "title": "Agency Finder: automated B2B lead generation",
+  "industry": "B2B lead generation",
+  "service": "automation",
+  "challenge": "Finding local agencies and the right decision-maker at each one took days of manual searching.",
+  "approach": [
+    "Web portal that grid-searches Google Places across a set radius.",
+    "Automatic cleaning, deduplication and website scanning.",
+    "Decision-maker emails found through a free-tier tool waterfall, with verification."
+  ],
+  "results": [
+    "2,201 listings processed in one search",
+    "337 relevant agencies found in a single run",
+    "Days of manual research reduced to one automated run"
+  ],
+  "metrics": [
+    { "value": "2,201", "label": "listings processed in one search" },
+    { "value": "337", "label": "relevant agencies found in a single run" }
+  ],
+  "stack": ["Next.js", "Vercel", "Google Places API", "Upstash Redis", "Hunter", "Snov.io", "Serper"],
+  "order": 8,
+  "published": true,
+  "featured": true
+}

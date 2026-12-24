@@ -10,6 +10,10 @@
     },
     "login": {
       "title": "Acceso Admin — Ali Johar"
+    },
+    "caseStudies": {
+      "title": "Casos de Estudio — Ali Johar",
+      "description": "Diez proyectos reales en publicidad de pago, automatización y web."
     }
   },
   "nav": {
@@ -30,7 +34,8 @@
       "toggle": "Cambiar tema"
     },
     "menu": "Menú",
-    "close": "Cerrar menú"
+    "close": "Cerrar menú",
+    "caseStudies": "Casos de estudio"
   },
   "hero": {
     "eyebrow": "Consultor de Marketing y Automatización con IA · Kuala Lumpur",
@@ -493,6 +498,14 @@
         "href": "#about"
       },
       {
+        "label": "Casos de Estudio",
+        "href": "/case-studies"
+      },
+      {
+        "label": "Casos de estudio",
+        "href": "/case-studies"
+      },
+      {
         "label": "Blog",
         "href": "/blogs"
       },
@@ -731,6 +744,38 @@
         ]
       }
     }
+  },
+  "caseStudiesPage": {
+    "title": "Casos de Estudio",
+    "subtitle": "Trabajo real. Resultados reales.",
+    "filterAll": "Todo",
+    "filterPaidMedia": "Publicidad de Pago",
+    "filterAutomation": "Automatización",
+    "filterWebContent": "Web y Contenido",
+    "readMore": "Leer caso de estudio",
+    "industry": "Industria",
+    "service": "Servicio",
+    "challengeLabel": "Desafío",
+    "approachLabel": "Enfoque",
+    "resultsLabel": "Resultados",
+    "stackLabel": "Stack tecnológico",
+    "ctaHeading": "¿Quieres resultados como estos?",
+    "ctaBody": "Reserva una llamada estratégica gratuita y hablemos de tu negocio.",
+    "ctaButton": "Reservar llamada",
+    "ctaEmail": "O escríbenos",
+    "nextCase": "Siguiente caso de estudio",
+    "metaTitle": "Casos de Estudio — Ali Johar",
+    "metaDesc": "Diez proyectos reales en publicidad de pago, automatización y web — con el enfoque, resultados y stack tecnológico de cada uno.",
+    "back": "← Casos de Estudio"
+  },
+  "highlightsSection": {
+    "tag": "Destacados",
+    "h2": "Destacados <em>seleccionados</em>"
+  },
+  "selectedWork": {
+    "tag": "Trabajo Seleccionado",
+    "h2": "Proyectos que <em>entregaron</em>",
+    "viewAll": "Ver todos los casos de estudio"
   },
   "achievements": {
     "tag": "En Números",

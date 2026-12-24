@@ -7,8 +7,9 @@ import Services        from '@/components/sections/Services'
 import Process         from '@/components/sections/Process'
 import Results         from '@/components/sections/Results'
 import Automation      from '@/components/sections/Automation'
-import CaseStudies     from '@/components/sections/CaseStudies'
 import BeforeAfter     from '@/components/sections/BeforeAfter'
+import Highlights      from '@/components/sections/Highlights'
+import SelectedWork    from '@/components/sections/SelectedWork'
 import About           from '@/components/sections/About'
 import BlogCarousel    from '@/components/sections/BlogCarousel'
 import Booking         from '@/components/sections/Booking'
@@ -41,8 +42,9 @@ export default async function HomePage({ params }: Props) {
         <Process />
         <Results />
         <Automation />
-        <CaseStudies locale={locale} />
         <BeforeAfter />
+        <Highlights />
+        <SelectedWork locale={locale} />
         <About />
         <BlogCarousel locale={locale} />
         <Booking />

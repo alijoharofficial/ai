@@ -10,6 +10,10 @@
     },
     "login": {
       "title": "Connexion Admin — Ali Johar"
+    },
+    "caseStudies": {
+      "title": "Études de Cas — Ali Johar",
+      "description": "Dix projets réels en publicité payante, automatisation et web."
     }
   },
   "nav": {
@@ -30,7 +34,8 @@
       "toggle": "Changer de thème"
     },
     "menu": "Menu",
-    "close": "Fermer le menu"
+    "close": "Fermer le menu",
+    "caseStudies": "Études de cas"
   },
   "hero": {
     "eyebrow": "Consultant Marketing et Automatisation IA · Kuala Lumpur",
@@ -493,6 +498,14 @@
         "href": "#about"
       },
       {
+        "label": "Études de Cas",
+        "href": "/case-studies"
+      },
+      {
+        "label": "Études de cas",
+        "href": "/case-studies"
+      },
+      {
         "label": "Blog",
         "href": "/blogs"
       },
@@ -731,6 +744,38 @@
         ]
       }
     }
+  },
+  "caseStudiesPage": {
+    "title": "Études de Cas",
+    "subtitle": "Vrai travail. Vrais résultats.",
+    "filterAll": "Tout",
+    "filterPaidMedia": "Publicité Payante",
+    "filterAutomation": "Automatisation",
+    "filterWebContent": "Web & Contenu",
+    "readMore": "Lire l'étude de cas",
+    "industry": "Secteur",
+    "service": "Service",
+    "challengeLabel": "Défi",
+    "approachLabel": "Approche",
+    "resultsLabel": "Résultats",
+    "stackLabel": "Stack technologique",
+    "ctaHeading": "Vous voulez de tels résultats ?",
+    "ctaBody": "Réservez un appel stratégique gratuit et parlons de votre entreprise.",
+    "ctaButton": "Réserver un appel",
+    "ctaEmail": "Ou écrivez-nous",
+    "nextCase": "Étude de cas suivante",
+    "metaTitle": "Études de Cas — Ali Johar",
+    "metaDesc": "Dix projets réels en publicité payante, automatisation et web — avec l'approche, les résultats et le stack pour chacun.",
+    "back": "← Études de Cas"
+  },
+  "highlightsSection": {
+    "tag": "Points Forts",
+    "h2": "Points forts <em>sélectionnés</em>"
+  },
+  "selectedWork": {
+    "tag": "Travaux Sélectionnés",
+    "h2": "Projets qui ont <em>livré</em>",
+    "viewAll": "Voir toutes les études de cas"
   },
   "achievements": {
     "tag": "En Chiffres",

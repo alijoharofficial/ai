@@ -1,0 +1,42 @@
+[
+  {
+    "order": 1,
+    "title": "337 agencies from one search",
+    "text": "Built an automated lead-generation portal that processed 2,201 Google listings and found 337 relevant marketing agencies in a single 10-mile search around Kuala Lumpur."
+  },
+  {
+    "order": 2,
+    "title": "Paid media across two continents",
+    "text": "Running Meta and Google Ads for health and beauty, e-commerce, hospitality and fashion brands across international markets."
+  },
+  {
+    "order": 3,
+    "title": "Hiring on autopilot",
+    "text": "Designed a hiring pipeline that takes Indeed applicants through a Google Form and Sheet and replies instantly on WhatsApp, with a keyword bot for common questions."
+  },
+  {
+    "order": 4,
+    "title": "Education platform rebuilt",
+    "text": "Led the revamp of an online academy's portal: student, teacher and monitor dashboards, built-in classes, automatic session reports and teacher scoring."
+  },
+  {
+    "order": 5,
+    "title": "Decision-makers, not inboxes",
+    "text": "Built a free-tier data enrichment waterfall (website scan, search, Hunter, Snov.io) that targets founders and heads of growth instead of generic info@ addresses."
+  },
+  {
+    "order": 6,
+    "title": "One site, six languages",
+    "text": "alijohar.work runs in English, Chinese, Spanish, Arabic, French and Bahasa Melayu, with language chosen automatically from the visitor's location."
+  },
+  {
+    "order": 7,
+    "title": "Content that runs itself",
+    "text": "Designed an AI content pipeline: posts and short videos are drafted, reviewed and approved, then published automatically."
+  },
+  {
+    "order": 8,
+    "title": "Research-backed approach",
+    "text": "Master of Management research at UniKL on AI-driven scalability and workforce sustainability: how small businesses grow with AI without burning out their teams."
+  }
+]

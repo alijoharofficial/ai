@@ -17,14 +17,15 @@ export default function Navbar({ locale }: { locale: string }) {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  const blogHref = locale === 'en' ? '/blogs' : `/${locale}/blogs`
+  const blogHref      = locale === 'en' ? '/blogs'          : `/${locale}/blogs`
+  const caseHref      = locale === 'en' ? '/case-studies'   : `/${locale}/case-studies`
 
   const NAV_LINKS = [
-    { label: t('services'),   href: '#services' },
-    { label: t('results'),    href: '#results' },
-    { label: t('automation'), href: '#automation' },
-    { label: t('about'),      href: '#about' },
-    { label: t('blog'),       href: blogHref },
+    { label: t('services'),     href: '#services' },
+    { label: t('results'),      href: '#results' },
+    { label: t('caseStudies'),  href: caseHref },
+    { label: t('about'),        href: '#about' },
+    { label: t('blog'),         href: blogHref },
   ]
 
   return (

@@ -1,0 +1,21 @@
+{
+  "slug": "fitness-product-meta-google",
+  "title": "Selling a premium fitness product online with Meta and Google",
+  "industry": "Fitness e-commerce",
+  "service": "paid-media",
+  "challenge": "A new brand needed sales for a high-ticket product and an entry-level product, each with a different buyer.",
+  "approach": [
+    "Meta Ads with separate audiences and creative angles per product.",
+    "Google Search and Shopping for people already searching for the category.",
+    "One product feed and shared conversion tracking so both platforms optimise for purchases."
+  ],
+  "results": [
+    "Both platforms optimising for purchases, not traffic",
+    "Search and social working as one funnel"
+  ],
+  "metrics": [],
+  "stack": ["Meta Ads", "Google Ads (Search + Shopping)", "product feed", "conversion tracking"],
+  "order": 2,
+  "published": true,
+  "featured": false
+}

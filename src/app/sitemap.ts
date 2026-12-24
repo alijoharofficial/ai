@@ -2,7 +2,18 @@ import { MetadataRoute } from 'next'
 
 const BASE = 'https://alijohar.work'
 const LOCALES = ['en', 'ms', 'zh', 'ta', 'ar', 'es', 'fr'] as const
-const CASE_STUDY_SLUGS = ['agency-finder', 'hiring-automation', 'social-automation', 'video-processing']
+const CASE_STUDY_SLUGS = [
+  'beauty-clinic-appointments',
+  'fitness-product-meta-google',
+  'multi-service-clinic',
+  'restaurant-paid-social',
+  'fashion-brand-paid-media',
+  'clinic-service-launch',
+  'author-video-system',
+  'agency-finder',
+  'hiring-automation',
+  'online-education-platform',
+]
 
 function localeUrl(locale: string, path = '') {
   const prefix = locale === 'en' ? '' : `/${locale}`

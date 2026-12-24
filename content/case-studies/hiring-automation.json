@@ -1,0 +1,20 @@
+{
+  "slug": "hiring-automation",
+  "title": "Hiring automation: from job board to WhatsApp",
+  "industry": "IT and software services",
+  "service": "automation",
+  "challenge": "Recruiters sent the same messages and screening questions to every applicant by hand.",
+  "approach": [
+    "Applicants complete a form that writes to a sheet.",
+    "Each new applicant gets an instant WhatsApp message.",
+    "A keyword bot answers common questions and moves candidates forward."
+  ],
+  "results": [
+    "First contact with every applicant fully automated, day and night"
+  ],
+  "metrics": [],
+  "stack": ["Indeed", "Google Forms and Sheets", "Apps Script", "WhatsApp Cloud API"],
+  "order": 9,
+  "published": true,
+  "featured": true
+}

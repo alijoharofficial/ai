@@ -10,6 +10,10 @@
     },
     "login": {
       "title": "Admin Login — Ali Johar"
+    },
+    "caseStudies": {
+      "title": "Case Studies — Ali Johar",
+      "description": "Ten real projects across paid media, automation and web — with the approach, results and tech stack for each."
     }
   },
   "nav": {
@@ -21,6 +25,7 @@
     "blog": "Blog",
     "contact": "Contact",
     "cta": "Free Consultation",
+    "caseStudies": "Case Studies",
     "back": "← Back to Portfolio",
     "backBlogs": "← All Posts",
     "theme": {
@@ -493,6 +498,14 @@
         "href": "#about"
       },
       {
+        "label": "Case Studies",
+        "href": "/case-studies"
+      },
+      {
+        "label": "Case Studies",
+        "href": "/case-studies"
+      },
+      {
         "label": "Blog",
         "href": "/blogs"
       },
@@ -731,6 +744,38 @@
         ]
       }
     }
+  },
+  "caseStudiesPage": {
+    "title": "Case Studies",
+    "subtitle": "Real work. Real results.",
+    "filterAll": "All",
+    "filterPaidMedia": "Paid Media",
+    "filterAutomation": "Automation",
+    "filterWebContent": "Web & Content",
+    "readMore": "Read case study",
+    "industry": "Industry",
+    "service": "Service",
+    "challengeLabel": "Challenge",
+    "approachLabel": "Approach",
+    "resultsLabel": "Results",
+    "stackLabel": "Tech stack",
+    "ctaHeading": "Want results like this?",
+    "ctaBody": "Book a free strategy call and let's talk about your business.",
+    "ctaButton": "Book a call",
+    "ctaEmail": "Or email",
+    "nextCase": "Next case study",
+    "metaTitle": "Case Studies — Ali Johar",
+    "metaDesc": "Ten real projects across paid media, automation and web — with the approach, results and tech stack for each.",
+    "back": "← Case Studies"
+  },
+  "highlightsSection": {
+    "tag": "Highlights",
+    "h2": "Selected <em>highlights</em>"
+  },
+  "selectedWork": {
+    "tag": "Selected Work",
+    "h2": "Projects that <em>delivered</em>",
+    "viewAll": "View all case studies"
   },
   "achievements": {
     "tag": "By the Numbers",
