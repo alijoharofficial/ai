@@ -41,10 +41,26 @@
     "available": "Available for Projects",
     "photoAlt": "Ali Johar — AI Marketing Consultant",
     "stats": {
-      "experience": { "val": "10 +",   "label": "Years Experience", "sub": "Marketing & Automation" },
-      "roas":       { "val": "20 ×",   "label": "ROAS",             "sub": "Curl by M · Sweden" },
-      "cpl":        { "val": "$1.23",  "label": "Cost per Lead",    "sub": "Build-A-Bear · Sweden" },
-      "leads":      { "val": "500 +",  "label": "Leads in 30 Days", "sub": "The Joint · USA" }
+      "experience": {
+        "val": "10 +",
+        "label": "Years Experience",
+        "sub": "Marketing & Automation"
+      },
+      "roas": {
+        "val": "20 ×",
+        "label": "ROAS",
+        "sub": "Curl by M · Sweden"
+      },
+      "cpl": {
+        "val": "$1.23",
+        "label": "Cost per Lead",
+        "sub": "Build-A-Bear · Sweden"
+      },
+      "leads": {
+        "val": "500 +",
+        "label": "Leads in 30 Days",
+        "sub": "The Joint · USA"
+      }
     }
   },
   "marquee": {
@@ -85,10 +101,22 @@
         "h3": "AI-Powered Paid Media Management",
         "p": "Campaigns on Google, Meta, TikTok and LinkedIn managed by AI with smart bidding, dynamic audiences, and automated creative optimisation.",
         "features": [
-          { "name": "Smart Audience Targeting",  "desc": "AI-layered intent signals, lookalike expansion, and behavioral exclusions" },
-          { "name": "Automated A/B Testing",     "desc": "100+ creative variants tested simultaneously with AI-driven winners" },
-          { "name": "Dynamic Budget Allocation", "desc": "Real-time reallocation from underperformers to top-ROAS campaigns" },
-          { "name": "Performance Reporting",     "desc": "Weekly Looker Studio dashboards with clear numbers and no jargon" }
+          {
+            "name": "Smart Audience Targeting",
+            "desc": "AI-layered intent signals, lookalike expansion, and behavioral exclusions"
+          },
+          {
+            "name": "Automated A/B Testing",
+            "desc": "100+ creative variants tested simultaneously with AI-driven winners"
+          },
+          {
+            "name": "Dynamic Budget Allocation",
+            "desc": "Real-time reallocation from underperformers to top-ROAS campaigns"
+          },
+          {
+            "name": "Performance Reporting",
+            "desc": "Weekly Looker Studio dashboards with clear numbers and no jargon"
+          }
         ],
         "statVal": "20×",
         "statLabel": "ROAS"
@@ -97,10 +125,22 @@
         "h3": "Analytics, Tracking & Attribution",
         "p": "Full-funnel visibility from first click to closed deal. GA4 implementation, Tag Manager, Looker Studio dashboards, and attribution modelling.",
         "features": [
-          { "name": "GA4 Full Implementation",  "desc": "Events, conversions, audiences, and ecommerce tracking configured correctly" },
-          { "name": "Tag Manager Setup",        "desc": "Pixel management, server-side tagging, and consent compliance" },
-          { "name": "Looker Studio Dashboards", "desc": "Live automated reporting boards refreshed in real time" },
-          { "name": "Multi-Touch Attribution",  "desc": "Understand which channels actually drive revenue, not just clicks" }
+          {
+            "name": "GA4 Full Implementation",
+            "desc": "Events, conversions, audiences, and ecommerce tracking configured correctly"
+          },
+          {
+            "name": "Tag Manager Setup",
+            "desc": "Pixel management, server-side tagging, and consent compliance"
+          },
+          {
+            "name": "Looker Studio Dashboards",
+            "desc": "Live automated reporting boards refreshed in real time"
+          },
+          {
+            "name": "Multi-Touch Attribution",
+            "desc": "Understand which channels actually drive revenue, not just clicks"
+          }
         ],
         "statVal": "100%",
         "statLabel": "Data Accuracy"
@@ -109,10 +149,22 @@
         "h3": "Funnel Design & Conversion Rate Optimization",
         "p": "Most SME funnels lose 70–90% of traffic before conversion. I audit your entire customer journey and implement CRO that turns visitors into buyers.",
         "features": [
-          { "name": "Full Funnel Audit",         "desc": "Complete mapping of every customer touchpoint and conversion barrier" },
-          { "name": "Landing Page Optimization", "desc": "Copy, layout, and CTA testing guided by heatmap and session data" },
-          { "name": "Retargeting Systems",       "desc": "Multi-stage sequences across Meta, Google, and email" },
-          { "name": "Email Automation Flows",    "desc": "Klaviyo and Mailchimp flows with AI-personalized content and timing" }
+          {
+            "name": "Full Funnel Audit",
+            "desc": "Complete mapping of every customer touchpoint and conversion barrier"
+          },
+          {
+            "name": "Landing Page Optimization",
+            "desc": "Copy, layout, and CTA testing guided by heatmap and session data"
+          },
+          {
+            "name": "Retargeting Systems",
+            "desc": "Multi-stage sequences across Meta, Google, and email"
+          },
+          {
+            "name": "Email Automation Flows",
+            "desc": "Klaviyo and Mailchimp flows with AI-personalized content and timing"
+          }
         ],
         "statVal": "+28%",
         "statLabel": "CVR Improvement"
@@ -121,10 +173,22 @@
         "h3": "Go High Level (GHL) CRM & Marketing Automation",
         "p": "I build your entire sales and marketing pipeline inside GHL that takes a lead from first contact to closed deal, fully automated.",
         "features": [
-          { "name": "GHL Full Build & Setup",    "desc": "Pipelines, sub-accounts, custom fields, user roles and permissions" },
-          { "name": "AI Follow-Up Sequences",    "desc": "Automated SMS, email, and WhatsApp triggered by lead behavior" },
-          { "name": "Booking & Appointment AI",  "desc": "Auto-booking funnels with confirmations, reminders, and no-show recovery" },
-          { "name": "Reputation Management",     "desc": "Automated Google review requests triggered post-service completion" }
+          {
+            "name": "GHL Full Build & Setup",
+            "desc": "Pipelines, sub-accounts, custom fields, user roles and permissions"
+          },
+          {
+            "name": "AI Follow-Up Sequences",
+            "desc": "Automated SMS, email, and WhatsApp triggered by lead behavior"
+          },
+          {
+            "name": "Booking & Appointment AI",
+            "desc": "Auto-booking funnels with confirmations, reminders, and no-show recovery"
+          },
+          {
+            "name": "Reputation Management",
+            "desc": "Automated Google review requests triggered post-service completion"
+          }
         ],
         "statVal": "1,000+",
         "statLabel": "GHL Accounts"
@@ -133,10 +197,22 @@
         "h3": "Business Process Automation",
         "p": "I map and automate the repetitive manual work inside your business — from internal reporting to client onboarding — using Make.com, AppSheet, and AI agents.",
         "features": [
-          { "name": "Make.com Automation",       "desc": "Multi-step workflows connecting your tools with no-code automation" },
-          { "name": "AppSheet Custom Apps",      "desc": "Mobile-ready internal tools built for your team's exact workflow" },
-          { "name": "AI Agent Workflows",        "desc": "Autonomous AI agents handling research, writing, and decision tasks" },
-          { "name": "Reporting Automation",      "desc": "Eliminate manual data entry with automated dashboards and alerts" }
+          {
+            "name": "Make.com Automation",
+            "desc": "Multi-step workflows connecting your tools with no-code automation"
+          },
+          {
+            "name": "AppSheet Custom Apps",
+            "desc": "Mobile-ready internal tools built for your team's exact workflow"
+          },
+          {
+            "name": "AI Agent Workflows",
+            "desc": "Autonomous AI agents handling research, writing, and decision tasks"
+          },
+          {
+            "name": "Reporting Automation",
+            "desc": "Eliminate manual data entry with automated dashboards and alerts"
+          }
         ],
         "statVal": "15–25",
         "statLabel": "Hours Saved/Week"
@@ -145,10 +221,22 @@
         "h3": "AI Marketing Strategy & Roadmap",
         "p": "A 90-day AI marketing and automation roadmap built for your specific business, goals, and budget — with quick wins first and a long-term compounding system.",
         "features": [
-          { "name": "Full AI Audit",             "desc": "Assess your entire marketing and operations stack for AI opportunities" },
-          { "name": "90-Day Roadmap",            "desc": "Prioritised plan with week-by-week milestones and resource requirements" },
-          { "name": "Competitive Analysis",      "desc": "Identify where competitors are ahead and how to leapfrog them with AI" },
-          { "name": "Team Training",             "desc": "Upskill your team to maintain and expand AI systems long-term" }
+          {
+            "name": "Full AI Audit",
+            "desc": "Assess your entire marketing and operations stack for AI opportunities"
+          },
+          {
+            "name": "90-Day Roadmap",
+            "desc": "Prioritised plan with week-by-week milestones and resource requirements"
+          },
+          {
+            "name": "Competitive Analysis",
+            "desc": "Identify where competitors are ahead and how to leapfrog them with AI"
+          },
+          {
+            "name": "Team Training",
+            "desc": "Upskill your team to maintain and expand AI systems long-term"
+          }
         ],
         "statVal": "90",
         "statLabel": "Day Blueprint"
@@ -157,10 +245,22 @@
         "h3": "Process Automation & AI Workflows",
         "p": "I build automations that save teams hours every week: lead generation, hiring pipelines, content production and data workflows — using APIs, AI and no-code tools.",
         "features": [
-          { "name": "Lead Generation Automation", "desc": "Find, qualify and contact decision-makers automatically with multi-tool data waterfalls" },
-          { "name": "Hiring Pipeline Automation", "desc": "Screen applicants, send WhatsApp messages and manage shortlists without manual work" },
-          { "name": "Content & Social Automation", "desc": "AI-generated posts with review workflows and auto-publishing across platforms" },
-          { "name": "Video & Document Processing", "desc": "Transcribe, summarise and repurpose long-form video content automatically" }
+          {
+            "name": "Lead Generation Automation",
+            "desc": "Find, qualify and contact decision-makers automatically with multi-tool data waterfalls"
+          },
+          {
+            "name": "Hiring Pipeline Automation",
+            "desc": "Screen applicants, send WhatsApp messages and manage shortlists without manual work"
+          },
+          {
+            "name": "Content & Social Automation",
+            "desc": "AI-generated posts with review workflows and auto-publishing across platforms"
+          },
+          {
+            "name": "Video & Document Processing",
+            "desc": "Transcribe, summarise and repurpose long-form video content automatically"
+          }
         ],
         "statVal": "10+",
         "statLabel": "Hours Saved/Week"
@@ -171,12 +271,36 @@
     "tag": "How It Works",
     "h2": "A Structured Path from Audit to <em>AI-Powered Growth</em>",
     "steps": [
-      { "num": "01", "title": "Business & AI Audit",     "desc": "Deep review of your marketing, tech stack, and processes to find the highest-impact AI opportunities." },
-      { "num": "02", "title": "Strategy & Architecture", "desc": "Custom AI marketing and automation blueprint aligned to your revenue goals and team capacity." },
-      { "num": "03", "title": "Build & Deploy",          "desc": "Campaigns, CRM automations, and workflows built and launched, fully configured and integrated." },
-      { "num": "04", "title": "Optimize & Scale",        "desc": "AI continuously tests and reallocates. Clear weekly reports showing revenue impact, not vanity metrics." },
-      { "num": "05", "title": "Transfer & Compound",     "desc": "Your team is trained, systems documented, and you own the machine for long-term compounding growth." },
-      { "num": "06", "title": "Measure & Report",        "desc": "Monthly performance reviews with clear ROI reporting so every decision is backed by data, not guesswork." }
+      {
+        "num": "01",
+        "title": "Business & AI Audit",
+        "desc": "Deep review of your marketing, tech stack, and processes to find the highest-impact AI opportunities."
+      },
+      {
+        "num": "02",
+        "title": "Strategy & Architecture",
+        "desc": "Custom AI marketing and automation blueprint aligned to your revenue goals and team capacity."
+      },
+      {
+        "num": "03",
+        "title": "Build & Deploy",
+        "desc": "Campaigns, CRM automations, and workflows built and launched, fully configured and integrated."
+      },
+      {
+        "num": "04",
+        "title": "Optimize & Scale",
+        "desc": "AI continuously tests and reallocates. Clear weekly reports showing revenue impact, not vanity metrics."
+      },
+      {
+        "num": "05",
+        "title": "Transfer & Compound",
+        "desc": "Your team is trained, systems documented, and you own the machine for long-term compounding growth."
+      },
+      {
+        "num": "06",
+        "title": "Measure & Report",
+        "desc": "Monthly performance reviews with clear ROI reporting so every decision is backed by data, not guesswork."
+      }
     ]
   },
   "results": {
@@ -197,14 +321,46 @@
     "colBefore": "Before AI",
     "colAfter": "After AI",
     "rows": [
-      { "metric": "Cost per Lead",            "before": "$40–$120",                  "after": "$1.23–$7.62" },
-      { "metric": "Monthly Lead Volume",      "before": "10–30 leads",               "after": "150–500+ leads" },
-      { "metric": "Campaign ROAS",            "before": "0.8×–1.2×",                 "after": "2.5×–3.2×" },
-      { "metric": "Lead Follow-up Speed",     "before": "4–24 hours (manual)",       "after": "Instant (fully automated)" },
-      { "metric": "Marketing Ops Hours/Week", "before": "15–25 hours",               "after": "3–5 hours review only" },
-      { "metric": "Internal Reporting",       "before": "4 hrs/week manual entry",   "after": "Zero. Fully automated." },
-      { "metric": "Revenue Predictability",   "before": "Inconsistent, seasonal",    "after": "Predictable monthly growth" },
-      { "metric": "Competitive Position",     "before": "Falling behind AI adopters","after": "First-mover AI advantage" }
+      {
+        "metric": "Cost per Lead",
+        "before": "$40–$120",
+        "after": "$1.23–$7.62"
+      },
+      {
+        "metric": "Monthly Lead Volume",
+        "before": "10–30 leads",
+        "after": "150–500+ leads"
+      },
+      {
+        "metric": "Campaign ROAS",
+        "before": "0.8×–1.2×",
+        "after": "2.5×–3.2×"
+      },
+      {
+        "metric": "Lead Follow-up Speed",
+        "before": "4–24 hours (manual)",
+        "after": "Instant (fully automated)"
+      },
+      {
+        "metric": "Marketing Ops Hours/Week",
+        "before": "15–25 hours",
+        "after": "3–5 hours review only"
+      },
+      {
+        "metric": "Internal Reporting",
+        "before": "4 hrs/week manual entry",
+        "after": "Zero. Fully automated."
+      },
+      {
+        "metric": "Revenue Predictability",
+        "before": "Inconsistent, seasonal",
+        "after": "Predictable monthly growth"
+      },
+      {
+        "metric": "Competitive Position",
+        "before": "Falling behind AI adopters",
+        "after": "First-mover AI advantage"
+      }
     ]
   },
   "about": {
@@ -217,12 +373,30 @@
     "marketsTitle": "Markets Served",
     "certsTitle": "Certifications",
     "markets": [
-      { "flag": "🇺🇸", "label": "United States" },
-      { "flag": "🇬🇧", "label": "United Kingdom" },
-      { "flag": "🇦🇪", "label": "UAE" },
-      { "flag": "🇩🇰", "label": "Denmark" },
-      { "flag": "🇵🇰", "label": "Canada" },
-      { "flag": "🇲🇾", "label": "Malaysia" }
+      {
+        "flag": "🇺🇸",
+        "label": "United States"
+      },
+      {
+        "flag": "🇬🇧",
+        "label": "United Kingdom"
+      },
+      {
+        "flag": "🇦🇪",
+        "label": "UAE"
+      },
+      {
+        "flag": "🇩🇰",
+        "label": "Denmark"
+      },
+      {
+        "flag": "🇵🇰",
+        "label": "Canada"
+      },
+      {
+        "flag": "🇲🇾",
+        "label": "Malaysia"
+      }
     ],
     "certs": [
       "Google Search Ads Certified",
@@ -249,18 +423,18 @@
     "step3Title": "You're booked!",
     "step3Body": "Check your email for the calendar invite. I'll review your details before we speak so we can hit the ground running.",
     "fields": {
-      "name":    "Full Name *",
-      "email":   "Email Address *",
+      "name": "Full Name *",
+      "email": "Email Address *",
       "company": "Company / Business *",
-      "phone":   "Phone (optional)",
-      "goal":    "Primary Goal *",
+      "phone": "Phone (optional)",
+      "goal": "Primary Goal *",
       "message": "Anything else I should know?"
     },
     "placeholders": {
-      "name":    "Your full name",
-      "email":   "you@company.com",
+      "name": "Your full name",
+      "email": "you@company.com",
       "company": "Your company name",
-      "phone":   "+60 xx xxxx xxxx",
+      "phone": "+60 xx xxxx xxxx",
       "message": "Current situation, challenges, budget range, timeline…"
     },
     "goalDefault": "Select your primary goal",
@@ -306,11 +480,26 @@
       "AI Growth Strategy"
     ],
     "links": [
-      { "label": "Home",    "href": "/" },
-      { "label": "Results", "href": "#results" },
-      { "label": "About",   "href": "#about" },
-      { "label": "Blog",    "href": "/blogs" },
-      { "label": "Contact", "href": "#booking" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Results",
+        "href": "#results"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Blog",
+        "href": "/blogs"
+      },
+      {
+        "label": "Contact",
+        "href": "#booking"
+      }
     ],
     "copy": "Ali Johar © 2025",
     "rights": "All rights reserved."
@@ -374,10 +563,12 @@
     "cta": "Back to Home"
   },
   "langPrompt": {
-    "viewing": "Viewing in {lang} — prefer English?",
+    "viewing": "Site in English — also available in {lang}",
     "switchToEn": "Switch to English",
     "stay": "Stay in {lang}",
-    "close": "Close"
+    "close": "Close",
+    "switch": "Switch to {lang}",
+    "stayEn": "Stay in English"
   },
   "caseStudies": {
     "tag": "Automation Case Studies",
@@ -396,48 +587,145 @@
         "title": "Agency Finder — Lead Generation & Data Scraping",
         "problem": "Finding the right local agencies and decision-makers manually took days of research per campaign.",
         "solution": "A web portal that searches Google Places in a set radius, scans websites and finds verified decision-maker emails through a multi-tool data waterfall.",
-        "workflow": ["Set search area & radius", "Search Google Places API", "Clean & deduplicate listings", "Find decision-maker contacts", "Export verified lead list"],
-        "stack": ["Next.js", "Vercel", "Google Places API", "Upstash Redis", "Hunter.io", "Snov.io", "Serper.dev"],
+        "workflow": [
+          "Set search area & radius",
+          "Search Google Places API",
+          "Clean & deduplicate listings",
+          "Find decision-maker contacts",
+          "Export verified lead list"
+        ],
+        "stack": [
+          "Next.js",
+          "Vercel",
+          "Google Places API",
+          "Upstash Redis",
+          "Hunter.io",
+          "Snov.io",
+          "Serper.dev"
+        ],
         "metrics": [
-          { "value": "337", "label": "Agencies found in one 10-mile search", "verified": true },
-          { "value": "2,201", "label": "Listings processed & deduplicated automatically", "verified": true },
-          { "value": "~90%", "label": "Reduction in prospecting time", "verified": false }
+          {
+            "value": "337",
+            "label": "Agencies found in one 10-mile search",
+            "verified": true
+          },
+          {
+            "value": "2,201",
+            "label": "Listings processed & deduplicated automatically",
+            "verified": true
+          },
+          {
+            "value": "~90%",
+            "label": "Reduction in prospecting time",
+            "verified": false
+          }
         ]
       },
       "hiring-automation": {
         "title": "Hiring Automation — Indeed → WhatsApp",
         "problem": "Screening and replying to job applicants manually took hours per day and caused slow response times.",
         "solution": "Indeed applicants flow into a Google Sheet, triggering automatic WhatsApp messages and keyword-based auto-replies via Meta WhatsApp Cloud API.",
-        "workflow": ["Applicant applies on Indeed", "Data captured in Google Sheet", "Auto WhatsApp message sent", "Keyword auto-replies handle FAQs", "Shortlist compiled automatically"],
-        "stack": ["Indeed", "Google Forms", "Google Sheets", "Apps Script", "Meta WhatsApp Cloud API"],
+        "workflow": [
+          "Applicant applies on Indeed",
+          "Data captured in Google Sheet",
+          "Auto WhatsApp message sent",
+          "Keyword auto-replies handle FAQs",
+          "Shortlist compiled automatically"
+        ],
+        "stack": [
+          "Indeed",
+          "Google Forms",
+          "Google Sheets",
+          "Apps Script",
+          "Meta WhatsApp Cloud API"
+        ],
         "metrics": [
-          { "value": "0 min", "label": "Response time (was 4–24 hours)", "verified": false },
-          { "value": "100%", "label": "Applicants receive instant acknowledgement", "verified": false },
-          { "value": "TBD", "label": "Hours saved per week", "verified": false }
+          {
+            "value": "0 min",
+            "label": "Response time (was 4–24 hours)",
+            "verified": false
+          },
+          {
+            "value": "100%",
+            "label": "Applicants receive instant acknowledgement",
+            "verified": false
+          },
+          {
+            "value": "TBD",
+            "label": "Hours saved per week",
+            "verified": false
+          }
         ]
       },
       "social-automation": {
         "title": "Social Media Automation",
         "problem": "Producing consistent, on-brand posts for multiple platforms took too much team time each week.",
         "solution": "AI-generated static and video posts with a structured review and approval workflow, then auto-publishing on schedule.",
-        "workflow": ["Content brief submitted", "AI drafts post & visuals", "Team review & approval", "Scheduled for publishing", "Auto-published across platforms"],
-        "stack": ["AI content generation", "Approval workflow tool", "Scheduling API", "Meta API", "LinkedIn API"],
+        "workflow": [
+          "Content brief submitted",
+          "AI drafts post & visuals",
+          "Team review & approval",
+          "Scheduled for publishing",
+          "Auto-published across platforms"
+        ],
+        "stack": [
+          "AI content generation",
+          "Approval workflow tool",
+          "Scheduling API",
+          "Meta API",
+          "LinkedIn API"
+        ],
         "metrics": [
-          { "value": "TBD", "label": "Posts automated per month", "verified": false },
-          { "value": "TBD", "label": "Hours saved per week", "verified": false },
-          { "value": "TBD", "label": "Platforms covered", "verified": false }
+          {
+            "value": "TBD",
+            "label": "Posts automated per month",
+            "verified": false
+          },
+          {
+            "value": "TBD",
+            "label": "Hours saved per week",
+            "verified": false
+          },
+          {
+            "value": "TBD",
+            "label": "Platforms covered",
+            "verified": false
+          }
         ]
       },
       "video-processing": {
         "title": "Video Transcript Processing",
         "problem": "Turning long-form videos into usable content (captions, summaries, blog posts) required hours of manual work.",
         "solution": "Automatic transcription → summaries, captions, blog posts and translated versions, delivered ready to publish.",
-        "workflow": ["Upload video file", "AI transcribes audio", "LLM generates summary & blog", "Captions exported", "Translated versions created"],
-        "stack": ["Speech-to-text AI", "LLM summarisation", "Translation API", "Caption export tool"],
+        "workflow": [
+          "Upload video file",
+          "AI transcribes audio",
+          "LLM generates summary & blog",
+          "Captions exported",
+          "Translated versions created"
+        ],
+        "stack": [
+          "Speech-to-text AI",
+          "LLM summarisation",
+          "Translation API",
+          "Caption export tool"
+        ],
         "metrics": [
-          { "value": "TBD", "label": "Videos transcribed", "verified": false },
-          { "value": "TBD", "label": "Hours saved per video", "verified": false },
-          { "value": "TBD", "label": "Output formats per video", "verified": false }
+          {
+            "value": "TBD",
+            "label": "Videos transcribed",
+            "verified": false
+          },
+          {
+            "value": "TBD",
+            "label": "Hours saved per video",
+            "verified": false
+          },
+          {
+            "value": "TBD",
+            "label": "Output formats per video",
+            "verified": false
+          }
         ]
       }
     }
@@ -446,12 +734,12 @@
     "tag": "By the Numbers",
     "h2": "What the Systems <em>Deliver</em>",
     "stat": {
-      "agencies":   "Agencies found in one search",
-      "listings":   "Listings processed automatically",
+      "agencies": "Agencies found in one search",
+      "listings": "Listings processed automatically",
       "hoursSaved": "Hours saved per week",
       "applicants": "Applicants processed automatically",
-      "posts":      "Posts automated per month",
-      "videos":     "Videos transcribed"
+      "posts": "Posts automated per month",
+      "videos": "Videos transcribed"
     }
   }
 }

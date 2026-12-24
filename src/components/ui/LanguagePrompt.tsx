@@ -114,13 +114,13 @@ export default function LanguagePrompt() {
             onClick={() => switchLocale(matchedCode)}
             className="px-4 py-2 rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] text-sm font-semibold transition-colors"
           >
-            Switch to {nativeName}
+            {t('switch', { lang: nativeName })}
           </button>
           <button
             onClick={dismiss}
             className="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-2)] hover:bg-[var(--border)] text-[var(--text)] text-sm font-medium transition-colors"
           >
-            Stay in English
+            {t('stayEn')}
           </button>
         </div>
       </div>

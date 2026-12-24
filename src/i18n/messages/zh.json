@@ -563,10 +563,12 @@
     "cta": "返回首页"
   },
   "langPrompt": {
-    "viewing": "您正在以中文浏览此页面。",
+    "viewing": "网站使用英语 — 也提供{lang}版本",
     "switchToEn": "切换到英语",
     "stay": "留在中文",
-    "close": "关闭"
+    "close": "关闭",
+    "switch": "切换到{lang}",
+    "stayEn": "保持英语"
   },
   "caseStudies": {
     "tag": "自动化案例研究",

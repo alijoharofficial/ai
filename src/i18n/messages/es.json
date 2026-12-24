@@ -563,10 +563,12 @@
     "cta": "Volver al Inicio"
   },
   "langPrompt": {
-    "viewing": "Estás viendo esta página en Español.",
+    "viewing": "Sitio en inglés — también disponible en {lang}",
     "switchToEn": "Cambiar a inglés",
     "stay": "Continuar en Español",
-    "close": "Cerrar"
+    "close": "Cerrar",
+    "switch": "Cambiar a {lang}",
+    "stayEn": "Quedarse en inglés"
   },
   "caseStudies": {
     "tag": "Casos de Estudio de Automatización",
