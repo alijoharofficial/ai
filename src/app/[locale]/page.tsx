@@ -8,10 +8,8 @@ import Process         from '@/components/sections/Process'
 import Results         from '@/components/sections/Results'
 import Automation      from '@/components/sections/Automation'
 import BeforeAfter     from '@/components/sections/BeforeAfter'
-import Highlights      from '@/components/sections/Highlights'
 import SelectedWork    from '@/components/sections/SelectedWork'
 import About           from '@/components/sections/About'
-import BlogCarousel    from '@/components/sections/BlogCarousel'
 import Booking         from '@/components/sections/Booking'
 import Footer          from '@/components/sections/Footer'
 import LanguagePrompt  from '@/components/ui/LanguagePrompt'
@@ -43,10 +41,8 @@ export default async function HomePage({ params }: Props) {
         <Results />
         <Automation />
         <BeforeAfter />
-        <Highlights />
         <SelectedWork locale={locale} />
         <About />
-        <BlogCarousel locale={locale} />
         <Booking />
       </main>
       <Footer locale={locale} />

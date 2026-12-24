@@ -10,8 +10,8 @@ const config: Config = {
     extend: {
       fontFamily: {
         sans:    ['var(--font-inter)', 'Inter', 'system-ui', 'sans-serif'],
-        serif:   ['var(--font-fraunces)', 'Fraunces', 'Georgia', 'serif'],
-        display: ['var(--font-fraunces)', 'Fraunces', 'Georgia', 'serif'],
+        serif:   ['var(--font-inter)', 'Inter', 'system-ui', 'sans-serif'],
+        display: ['var(--font-inter)', 'Inter', 'system-ui', 'sans-serif'],
       },
       colors: {
         // All reference CSS tokens — no hardcoded hex allowed

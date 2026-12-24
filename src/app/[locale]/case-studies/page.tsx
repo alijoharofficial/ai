@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import Navbar from '@/components/nav/Navbar'
 import Footer from '@/components/sections/Footer'
-import CaseStudiesGrid from '@/components/case-studies/CaseStudiesGrid'
+import CaseStudiesPageTabs from '@/components/case-studies/CaseStudiesPageTabs'
 
 export interface CaseStudy {
   slug: string
@@ -21,6 +21,18 @@ export interface CaseStudy {
   featured: boolean
 }
 
+interface Post {
+  id: string
+  title: string
+  slug: string
+  type?: string
+  date?: string
+  summary?: string
+  read_time?: number
+  tags?: string[]
+  status?: string
+}
+
 async function getAllCases(): Promise<CaseStudy[]> {
   const dir = path.join(process.cwd(), 'content', 'case-studies')
   const files = await fs.readdir(dir)
@@ -31,6 +43,16 @@ async function getAllCases(): Promise<CaseStudy[]> {
     })
   )
   return all.filter(c => c.published).sort((a, b) => a.order - b.order)
+}
+
+async function getAllPosts(): Promise<Post[]> {
+  try {
+    const raw = await fs.readFile(path.join(process.cwd(), 'data', 'posts.json'), 'utf-8')
+    const all: Post[] = JSON.parse(raw)
+    return all.filter(p => p.status === 'published')
+  } catch {
+    return []
+  }
 }
 
 type Props = { params: Promise<{ locale: string }> }
@@ -47,9 +69,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CaseStudiesPage({ params }: Props) {
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: 'caseStudiesPage' })
-  const cases = await getAllCases()
+  const tBlogs = await getTranslations({ locale, namespace: 'blogs' })
 
-  const labels = {
+  const [cases, posts] = await Promise.all([getAllCases(), getAllPosts()])
+
+  const caseLabels = {
     filterAll:        t('filterAll'),
     filterPaidMedia:  t('filterPaidMedia'),
     filterAutomation: t('filterAutomation'),
@@ -60,19 +84,33 @@ export default async function CaseStudiesPage({ params }: Props) {
     challengeLabel:   t('challengeLabel'),
   }
 
+  const insightLabels = {
+    catAll:     tBlogs('catAll'),
+    catBlog:    tBlogs('catBlog'),
+    catArticle: tBlogs('catArticle'),
+    readMore:   tBlogs('readMore'),
+    empty:      tBlogs('empty.title'),
+  }
+
   return (
     <>
       <Navbar locale={locale} />
       <main className="pt-24 pb-20 min-h-screen">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="mb-12 text-center">
-            <h1 className="font-serif text-4xl sm:text-5xl font-bold text-[var(--text)] mb-3">
-              {t('title')}
-            </h1>
+            <h1 className="mb-3">Case Studies &amp; Insights</h1>
             <p className="text-[var(--text-muted)] text-lg">{t('subtitle')}</p>
           </div>
 
-          <CaseStudiesGrid cases={cases} locale={locale} labels={labels} />
+          <CaseStudiesPageTabs
+            cases={cases}
+            posts={posts}
+            locale={locale}
+            caseLabels={caseLabels}
+            insightLabels={insightLabels}
+            tabCaseStudies="Case Studies"
+            tabInsights="Insights"
+          />
         </div>
       </main>
       <Footer locale={locale} />
