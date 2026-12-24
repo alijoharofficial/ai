@@ -34,10 +34,16 @@ export default function LanguagePrompt() {
     if (locale === 'en') return
     // Skip bots
     if (isBot()) return
-    // Skip if already dismissed
-    if (getCookie('lang_prompt_dismissed')) return
-    // Skip if language was manually chosen
-    if (localStorage.getItem('aj_locale')) return
+
+    const isDebug = typeof window !== 'undefined' &&
+      new URLSearchParams(window.location.search).get('debugLang') === '1'
+
+    if (!isDebug) {
+      // Skip if already dismissed
+      if (getCookie('lang_prompt_dismissed')) return
+      // Skip if language was manually chosen
+      if (localStorage.getItem('aj_locale_manual')) return
+    }
 
     // Show after 1.5s delay
     const timer = setTimeout(() => setShow(true), 1500)

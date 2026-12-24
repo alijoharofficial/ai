@@ -26,7 +26,7 @@ export default async function Automation() {
               href="#booking"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] font-semibold text-sm transition-colors"
             >
-              Book Consultation
+              {t('cta')}
             </a>
           </div>
 

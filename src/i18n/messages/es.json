@@ -41,10 +41,26 @@
     "available": "Disponible para Proyectos",
     "photoAlt": "Ali Johar — Consultor de Marketing IA",
     "stats": {
-      "experience": { "val": "10 +",   "label": "Años de Experiencia",  "sub": "Marketing y Automatización" },
-      "roas":       { "val": "20 ×",   "label": "ROAS",                 "sub": "Curl by M · Suecia" },
-      "cpl":        { "val": "$1.23",  "label": "Coste por Lead",       "sub": "Build-A-Bear · Suecia" },
-      "leads":      { "val": "500 +",  "label": "Leads en 30 Días",     "sub": "The Joint · EE.UU." }
+      "experience": {
+        "val": "10 +",
+        "label": "Años de Experiencia",
+        "sub": "Marketing y Automatización"
+      },
+      "roas": {
+        "val": "20 ×",
+        "label": "ROAS",
+        "sub": "Curl by M · Suecia"
+      },
+      "cpl": {
+        "val": "$1.23",
+        "label": "Coste por Lead",
+        "sub": "Build-A-Bear · Suecia"
+      },
+      "leads": {
+        "val": "500 +",
+        "label": "Leads en 30 Días",
+        "sub": "The Joint · EE.UU."
+      }
     }
   },
   "marquee": {
@@ -76,17 +92,30 @@
       "3": "Embudo y CRO",
       "4": "Automatización GHL",
       "5": "Automatización Empresarial",
-      "6": "Estrategia IA"
+      "6": "Estrategia IA",
+      "7": "Automatización de Procesos"
     },
     "panels": {
       "1": {
         "h3": "Gestión de Publicidad de Pago con IA",
         "p": "Campañas en Google, Meta, TikTok y LinkedIn gestionadas por IA con pujas inteligentes, audiencias dinámicas y optimización creativa automatizada.",
         "features": [
-          { "name": "Segmentación Inteligente",      "desc": "Señales de intención multicapa con IA, expansión lookalike y exclusiones comportamentales" },
-          { "name": "Pruebas A/B Automatizadas",     "desc": "Más de 100 variantes creativas probadas simultáneamente con ganadores impulsados por IA" },
-          { "name": "Asignación Dinámica de Presupuesto", "desc": "Reasignación en tiempo real desde campañas de bajo rendimiento hacia las de mayor ROAS" },
-          { "name": "Informes de Rendimiento",       "desc": "Paneles semanales de Looker Studio con cifras claras y sin jerga" }
+          {
+            "name": "Segmentación Inteligente",
+            "desc": "Señales de intención multicapa con IA, expansión lookalike y exclusiones comportamentales"
+          },
+          {
+            "name": "Pruebas A/B Automatizadas",
+            "desc": "Más de 100 variantes creativas probadas simultáneamente con ganadores impulsados por IA"
+          },
+          {
+            "name": "Asignación Dinámica de Presupuesto",
+            "desc": "Reasignación en tiempo real desde campañas de bajo rendimiento hacia las de mayor ROAS"
+          },
+          {
+            "name": "Informes de Rendimiento",
+            "desc": "Paneles semanales de Looker Studio con cifras claras y sin jerga"
+          }
         ],
         "statVal": "20×",
         "statLabel": "ROAS"
@@ -95,10 +124,22 @@
         "h3": "Analítica, Seguimiento y Atribución",
         "p": "Visibilidad completa del embudo desde el primer clic hasta el cierre. Implementación de GA4, Tag Manager, paneles de Looker Studio y modelado de atribución.",
         "features": [
-          { "name": "Implementación Completa GA4",   "desc": "Eventos, conversiones, audiencias y seguimiento de e-commerce correctamente configurados" },
-          { "name": "Configuración Tag Manager",     "desc": "Gestión de píxeles, etiquetado server-side y cumplimiento de consentimiento" },
-          { "name": "Paneles Looker Studio",        "desc": "Tableros de informes automatizados en vivo actualizados en tiempo real" },
-          { "name": "Atribución Multi-Touch",       "desc": "Entiende qué canales generan ingresos realmente, no solo clics" }
+          {
+            "name": "Implementación Completa GA4",
+            "desc": "Eventos, conversiones, audiencias y seguimiento de e-commerce correctamente configurados"
+          },
+          {
+            "name": "Configuración Tag Manager",
+            "desc": "Gestión de píxeles, etiquetado server-side y cumplimiento de consentimiento"
+          },
+          {
+            "name": "Paneles Looker Studio",
+            "desc": "Tableros de informes automatizados en vivo actualizados en tiempo real"
+          },
+          {
+            "name": "Atribución Multi-Touch",
+            "desc": "Entiende qué canales generan ingresos realmente, no solo clics"
+          }
         ],
         "statVal": "100%",
         "statLabel": "Precisión de Datos"
@@ -107,10 +148,22 @@
         "h3": "Diseño de Embudos y Optimización de Conversiones",
         "p": "La mayoría de los embudos de PYMES pierden entre el 70 y el 90% del tráfico antes de la conversión. Audito todo el recorrido del cliente e implemento CRO que convierte visitantes en compradores.",
         "features": [
-          { "name": "Auditoría Completa del Embudo", "desc": "Mapeo completo de cada punto de contacto y barrera de conversión" },
-          { "name": "Optimización de Landing Pages", "desc": "Pruebas de copy, diseño y CTA guiadas por mapas de calor y datos de sesión" },
-          { "name": "Sistemas de Retargeting",      "desc": "Secuencias multi-etapa en Meta, Google y email" },
-          { "name": "Flujos de Automatización Email", "desc": "Flujos de Klaviyo y Mailchimp con contenido personalizado por IA y timing óptimo" }
+          {
+            "name": "Auditoría Completa del Embudo",
+            "desc": "Mapeo completo de cada punto de contacto y barrera de conversión"
+          },
+          {
+            "name": "Optimización de Landing Pages",
+            "desc": "Pruebas de copy, diseño y CTA guiadas por mapas de calor y datos de sesión"
+          },
+          {
+            "name": "Sistemas de Retargeting",
+            "desc": "Secuencias multi-etapa en Meta, Google y email"
+          },
+          {
+            "name": "Flujos de Automatización Email",
+            "desc": "Flujos de Klaviyo y Mailchimp con contenido personalizado por IA y timing óptimo"
+          }
         ],
         "statVal": "+28%",
         "statLabel": "Mejora CVR"
@@ -119,10 +172,22 @@
         "h3": "Go High Level (GHL) CRM y Automatización de Marketing",
         "p": "Construyo todo tu pipeline de ventas y marketing dentro de GHL para llevar a un lead desde el primer contacto hasta el cierre, completamente automatizado.",
         "features": [
-          { "name": "Construcción y Configuración GHL", "desc": "Pipelines, subcuentas, campos personalizados, roles de usuario y permisos" },
-          { "name": "Secuencias de Seguimiento IA",  "desc": "SMS, email y WhatsApp automatizados activados por el comportamiento del lead" },
-          { "name": "IA de Reservas y Citas",        "desc": "Embudos de reserva automática con confirmaciones, recordatorios y recuperación de no-shows" },
-          { "name": "Gestión de Reputación",        "desc": "Solicitudes automáticas de reseñas de Google activadas tras completar el servicio" }
+          {
+            "name": "Construcción y Configuración GHL",
+            "desc": "Pipelines, subcuentas, campos personalizados, roles de usuario y permisos"
+          },
+          {
+            "name": "Secuencias de Seguimiento IA",
+            "desc": "SMS, email y WhatsApp automatizados activados por el comportamiento del lead"
+          },
+          {
+            "name": "IA de Reservas y Citas",
+            "desc": "Embudos de reserva automática con confirmaciones, recordatorios y recuperación de no-shows"
+          },
+          {
+            "name": "Gestión de Reputación",
+            "desc": "Solicitudes automáticas de reseñas de Google activadas tras completar el servicio"
+          }
         ],
         "statVal": "1.000+",
         "statLabel": "Cuentas GHL"
@@ -131,10 +196,22 @@
         "h3": "Automatización de Procesos Empresariales",
         "p": "Mapeo y automatizo el trabajo manual repetitivo dentro de tu negocio — desde informes internos hasta onboarding de clientes — usando Make.com, AppSheet y agentes de IA.",
         "features": [
-          { "name": "Automatización Make.com",      "desc": "Flujos de trabajo multi-paso que conectan tus herramientas con automatización no-code" },
-          { "name": "Apps Personalizadas AppSheet", "desc": "Herramientas internas mobile-ready construidas para el flujo de trabajo exacto de tu equipo" },
-          { "name": "Flujos de Trabajo con Agentes IA", "desc": "Agentes de IA autónomos manejando investigación, redacción y tareas de decisión" },
-          { "name": "Automatización de Informes",   "desc": "Elimina la entrada de datos manual con paneles y alertas automatizados" }
+          {
+            "name": "Automatización Make.com",
+            "desc": "Flujos de trabajo multi-paso que conectan tus herramientas con automatización no-code"
+          },
+          {
+            "name": "Apps Personalizadas AppSheet",
+            "desc": "Herramientas internas mobile-ready construidas para el flujo de trabajo exacto de tu equipo"
+          },
+          {
+            "name": "Flujos de Trabajo con Agentes IA",
+            "desc": "Agentes de IA autónomos manejando investigación, redacción y tareas de decisión"
+          },
+          {
+            "name": "Automatización de Informes",
+            "desc": "Elimina la entrada de datos manual con paneles y alertas automatizados"
+          }
         ],
         "statVal": "15–25",
         "statLabel": "Horas Ahorradas/Semana"
@@ -143,26 +220,87 @@
         "h3": "Estrategia de Marketing IA y Hoja de Ruta",
         "p": "Una hoja de ruta de marketing y automatización con IA de 90 días construida para tu negocio, objetivos y presupuesto específicos — con victorias rápidas primero y un sistema de capitalización a largo plazo.",
         "features": [
-          { "name": "Auditoría IA Completa",        "desc": "Evalúa todo tu stack de marketing y operaciones en busca de oportunidades de IA" },
-          { "name": "Hoja de Ruta 90 Días",         "desc": "Plan priorizado con hitos semanales y requisitos de recursos" },
-          { "name": "Análisis Competitivo",         "desc": "Identifica dónde los competidores van por delante y cómo superarlos con IA" },
-          { "name": "Formación del Equipo",         "desc": "Capacita a tu equipo para mantener y ampliar los sistemas de IA a largo plazo" }
+          {
+            "name": "Auditoría IA Completa",
+            "desc": "Evalúa todo tu stack de marketing y operaciones en busca de oportunidades de IA"
+          },
+          {
+            "name": "Hoja de Ruta 90 Días",
+            "desc": "Plan priorizado con hitos semanales y requisitos de recursos"
+          },
+          {
+            "name": "Análisis Competitivo",
+            "desc": "Identifica dónde los competidores van por delante y cómo superarlos con IA"
+          },
+          {
+            "name": "Formación del Equipo",
+            "desc": "Capacita a tu equipo para mantener y ampliar los sistemas de IA a largo plazo"
+          }
         ],
         "statVal": "90",
         "statLabel": "Días de Plan"
+      },
+      "7": {
+        "h3": "Automatización de Procesos y Flujos de IA",
+        "p": "Construyo automatizaciones que ahorran horas a los equipos cada semana: generación de leads, pipelines de contratación, producción de contenido y flujos de datos — usando APIs, IA y herramientas sin código.",
+        "features": [
+          {
+            "name": "Automatización de Generación de Leads",
+            "desc": "Encuentra, califica y contacta a tomadores de decisiones automáticamente con cascadas de datos multi-herramienta"
+          },
+          {
+            "name": "Automatización del Pipeline de Contratación",
+            "desc": "Filtra candidatos, envía mensajes de WhatsApp y gestiona listas sin trabajo manual"
+          },
+          {
+            "name": "Automatización de Contenido y Redes Sociales",
+            "desc": "Posts generados por IA con flujos de revisión y autopublicación en plataformas"
+          },
+          {
+            "name": "Procesamiento de Video y Documentos",
+            "desc": "Transcribe, resume y reutiliza contenido de video de larga duración automáticamente"
+          }
+        ],
+        "statVal": "10+",
+        "statLabel": "Horas Ahorradas/Semana"
       }
-    }
+    },
+    "cta": "Comenzar"
   },
   "process": {
     "tag": "Cómo Funciona",
     "h2": "Un Camino Estructurado del Diagnóstico al <em>Crecimiento con IA</em>",
     "steps": [
-      { "num": "01", "title": "Auditoría de Negocio e IA", "desc": "Revisión profunda de tu marketing, stack tecnológico y procesos para encontrar las oportunidades de IA de mayor impacto." },
-      { "num": "02", "title": "Estrategia y Arquitectura",  "desc": "Plano personalizado de marketing IA y automatización alineado con tus objetivos de ingresos y capacidad del equipo." },
-      { "num": "03", "title": "Construcción y Despliegue",  "desc": "Campañas, automatizaciones CRM y flujos de trabajo construidos y lanzados, completamente configurados e integrados." },
-      { "num": "04", "title": "Optimizar y Escalar",        "desc": "La IA prueba y reasigna continuamente. Informes semanales claros que muestran el impacto en ingresos, no métricas de vanidad." },
-      { "num": "05", "title": "Transferir y Capitalizar",   "desc": "Tu equipo está formado, los sistemas documentados, y tú posees la máquina para un crecimiento compuesto a largo plazo." },
-      { "num": "06", "title": "Medir e Informar",           "desc": "Revisiones mensuales de rendimiento con informes de ROI claros para que cada decisión esté respaldada por datos, no suposiciones." }
+      {
+        "num": "01",
+        "title": "Auditoría de Negocio e IA",
+        "desc": "Revisión profunda de tu marketing, stack tecnológico y procesos para encontrar las oportunidades de IA de mayor impacto."
+      },
+      {
+        "num": "02",
+        "title": "Estrategia y Arquitectura",
+        "desc": "Plano personalizado de marketing IA y automatización alineado con tus objetivos de ingresos y capacidad del equipo."
+      },
+      {
+        "num": "03",
+        "title": "Construcción y Despliegue",
+        "desc": "Campañas, automatizaciones CRM y flujos de trabajo construidos y lanzados, completamente configurados e integrados."
+      },
+      {
+        "num": "04",
+        "title": "Optimizar y Escalar",
+        "desc": "La IA prueba y reasigna continuamente. Informes semanales claros que muestran el impacto en ingresos, no métricas de vanidad."
+      },
+      {
+        "num": "05",
+        "title": "Transferir y Capitalizar",
+        "desc": "Tu equipo está formado, los sistemas documentados, y tú posees la máquina para un crecimiento compuesto a largo plazo."
+      },
+      {
+        "num": "06",
+        "title": "Medir e Informar",
+        "desc": "Revisiones mensuales de rendimiento con informes de ROI claros para que cada decisión esté respaldada por datos, no suposiciones."
+      }
     ]
   },
   "results": {
@@ -172,7 +310,8 @@
   "automation": {
     "tag": "Impacto de la Automatización IA",
     "h2": "Automatizando el Trabajo <em>Dentro de Tu Empresa</em>",
-    "subtitle": "La automatización con IA elimina el trabajo manual en toda tu operación. Sistemas reales construidos para PYMES que ahorraron horas semanales y eliminaron errores costosos."
+    "subtitle": "La automatización con IA elimina el trabajo manual en toda tu operación. Sistemas reales construidos para PYMES que ahorraron horas semanales y eliminaron errores costosos.",
+    "cta": "Reservar consulta gratuita"
   },
   "beforeAfter": {
     "tag": "Transformación Empresarial",
@@ -182,14 +321,46 @@
     "colBefore": "Antes de la IA",
     "colAfter": "Después de la IA",
     "rows": [
-      { "metric": "Coste por Lead",              "before": "$40–$120",                 "after": "$1.23–$7.62" },
-      { "metric": "Volumen Mensual de Leads",    "before": "10–30 leads",              "after": "150–500+ leads" },
-      { "metric": "ROAS de Campaña",             "before": "0,8×–1,2×",               "after": "2,5×–3,2×" },
-      { "metric": "Velocidad de Seguimiento",    "before": "4–24 horas (manual)",      "after": "Instantáneo (completamente automático)" },
-      { "metric": "Horas de Operaciones/Semana", "before": "15–25 horas",              "after": "Solo 3–5 horas de revisión" },
-      { "metric": "Informes Internos",           "before": "4 h/semana entrada manual","after": "Cero. Totalmente automatizado." },
-      { "metric": "Previsibilidad de Ingresos",  "before": "Inconsistente, estacional","after": "Crecimiento mensual predecible" },
-      { "metric": "Posición Competitiva",        "before": "Rezagado frente a adoptantes de IA","after": "Ventaja de primer adoptante en IA" }
+      {
+        "metric": "Coste por Lead",
+        "before": "$40–$120",
+        "after": "$1.23–$7.62"
+      },
+      {
+        "metric": "Volumen Mensual de Leads",
+        "before": "10–30 leads",
+        "after": "150–500+ leads"
+      },
+      {
+        "metric": "ROAS de Campaña",
+        "before": "0,8×–1,2×",
+        "after": "2,5×–3,2×"
+      },
+      {
+        "metric": "Velocidad de Seguimiento",
+        "before": "4–24 horas (manual)",
+        "after": "Instantáneo (completamente automático)"
+      },
+      {
+        "metric": "Horas de Operaciones/Semana",
+        "before": "15–25 horas",
+        "after": "Solo 3–5 horas de revisión"
+      },
+      {
+        "metric": "Informes Internos",
+        "before": "4 h/semana entrada manual",
+        "after": "Cero. Totalmente automatizado."
+      },
+      {
+        "metric": "Previsibilidad de Ingresos",
+        "before": "Inconsistente, estacional",
+        "after": "Crecimiento mensual predecible"
+      },
+      {
+        "metric": "Posición Competitiva",
+        "before": "Rezagado frente a adoptantes de IA",
+        "after": "Ventaja de primer adoptante en IA"
+      }
     ]
   },
   "about": {
@@ -202,12 +373,30 @@
     "marketsTitle": "Mercados Atendidos",
     "certsTitle": "Certificaciones",
     "markets": [
-      { "flag": "🇺🇸", "label": "Estados Unidos" },
-      { "flag": "🇬🇧", "label": "Reino Unido" },
-      { "flag": "🇦🇪", "label": "EAU" },
-      { "flag": "🇩🇰", "label": "Dinamarca" },
-      { "flag": "🇵🇰", "label": "Canadá" },
-      { "flag": "🇲🇾", "label": "Malasia" }
+      {
+        "flag": "🇺🇸",
+        "label": "Estados Unidos"
+      },
+      {
+        "flag": "🇬🇧",
+        "label": "Reino Unido"
+      },
+      {
+        "flag": "🇦🇪",
+        "label": "EAU"
+      },
+      {
+        "flag": "🇩🇰",
+        "label": "Dinamarca"
+      },
+      {
+        "flag": "🇵🇰",
+        "label": "Canadá"
+      },
+      {
+        "flag": "🇲🇾",
+        "label": "Malasia"
+      }
     ],
     "certs": [
       "Certificación Google Search Ads",
@@ -234,18 +423,18 @@
     "step3Title": "¡Reserva confirmada!",
     "step3Body": "Revisa tu email para la invitación de calendario. Revisaré tus detalles antes de la llamada para que podamos ir directamente al grano.",
     "fields": {
-      "name":    "Nombre Completo *",
-      "email":   "Correo Electrónico *",
+      "name": "Nombre Completo *",
+      "email": "Correo Electrónico *",
       "company": "Empresa / Negocio *",
-      "phone":   "Teléfono (opcional)",
-      "goal":    "Objetivo Principal *",
+      "phone": "Teléfono (opcional)",
+      "goal": "Objetivo Principal *",
       "message": "¿Algo más que deba saber?"
     },
     "placeholders": {
-      "name":    "Tu nombre completo",
-      "email":   "tu@empresa.com",
+      "name": "Tu nombre completo",
+      "email": "tu@empresa.com",
       "company": "Nombre de tu empresa",
-      "phone":   "+60 xx xxxx xxxx",
+      "phone": "+60 xx xxxx xxxx",
       "message": "Situación actual, desafíos, rango de presupuesto, plazos…"
     },
     "goalDefault": "Selecciona tu objetivo principal",
@@ -291,11 +480,26 @@
       "Estrategia de Crecimiento IA"
     ],
     "links": [
-      { "label": "Inicio",     "href": "/" },
-      { "label": "Resultados", "href": "#results" },
-      { "label": "Acerca de",  "href": "#about" },
-      { "label": "Blog",       "href": "/blogs" },
-      { "label": "Contacto",   "href": "#booking" }
+      {
+        "label": "Inicio",
+        "href": "/"
+      },
+      {
+        "label": "Resultados",
+        "href": "#results"
+      },
+      {
+        "label": "Acerca de",
+        "href": "#about"
+      },
+      {
+        "label": "Blog",
+        "href": "/blogs"
+      },
+      {
+        "label": "Contacto",
+        "href": "#booking"
+      }
     ],
     "copy": "Ali Johar © 2025",
     "rights": "Todos los derechos reservados."
@@ -363,5 +567,177 @@
     "switchToEn": "Cambiar a inglés",
     "stay": "Continuar en Español",
     "close": "Cerrar"
+  },
+  "caseStudies": {
+    "tag": "Casos de Estudio de Automatización",
+    "h2": "Automatizaciones Reales. <em>Resultados Reales.</em>",
+    "subtitle": "Cuatro sistemas que he construido para eliminar el trabajo manual y escalar operaciones automáticamente.",
+    "ctaCard": "Ver caso completo",
+    "ctaPage": "Automatiza esto para tu negocio",
+    "problemLabel": "Problema",
+    "solutionLabel": "Solución",
+    "workflowLabel": "Cómo funciona",
+    "resultsLabel": "Resultados",
+    "stackLabel": "Stack tecnológico",
+    "exampleTag": "Ejemplo",
+    "cases": {
+      "agency-finder": {
+        "title": "Buscador de Agencias — Generación de Leads y Scraping de Datos",
+        "problem": "Encontrar las agencias locales adecuadas y los tomadores de decisiones manualmente tomaba días de investigación por campaña.",
+        "solution": "Un portal web que busca en Google Places en un radio establecido, escanea sitios web y encuentra emails verificados de tomadores de decisiones a través de una cascada de datos multi-herramienta.",
+        "workflow": [
+          "Establecer área y radio de búsqueda",
+          "Buscar en Google Places API",
+          "Limpiar y deduplicar listados",
+          "Encontrar contactos de decisores",
+          "Exportar lista de leads verificados"
+        ],
+        "stack": [
+          "Next.js",
+          "Vercel",
+          "Google Places API",
+          "Upstash Redis",
+          "Hunter.io",
+          "Snov.io",
+          "Serper.dev"
+        ],
+        "metrics": [
+          {
+            "value": "337",
+            "label": "Agencias encontradas en una búsqueda de 10 millas",
+            "verified": true
+          },
+          {
+            "value": "2,201",
+            "label": "Listados procesados y deduplicados automáticamente",
+            "verified": true
+          },
+          {
+            "value": "~90%",
+            "label": "Reducción en tiempo de prospección",
+            "verified": false
+          }
+        ]
+      },
+      "hiring-automation": {
+        "title": "Automatización de Contratación — Indeed → WhatsApp",
+        "problem": "Filtrar y responder manualmente a candidatos tomaba horas al día y causaba tiempos de respuesta lentos.",
+        "solution": "Los candidatos de Indeed fluyen a una hoja de Google, activando mensajes automáticos de WhatsApp y respuestas automáticas por palabras clave via Meta WhatsApp Cloud API.",
+        "workflow": [
+          "Candidato aplica en Indeed",
+          "Datos capturados en Google Sheet",
+          "Mensaje WhatsApp automático enviado",
+          "Respuestas automáticas gestionan preguntas",
+          "Lista corta compilada automáticamente"
+        ],
+        "stack": [
+          "Indeed",
+          "Google Forms",
+          "Google Sheets",
+          "Apps Script",
+          "Meta WhatsApp Cloud API"
+        ],
+        "metrics": [
+          {
+            "value": "0 min",
+            "label": "Tiempo de respuesta (antes 4–24 horas)",
+            "verified": false
+          },
+          {
+            "value": "100%",
+            "label": "Candidatos reciben confirmación instantánea",
+            "verified": false
+          },
+          {
+            "value": "POR DEFINIR",
+            "label": "Horas ahorradas por semana",
+            "verified": false
+          }
+        ]
+      },
+      "social-automation": {
+        "title": "Automatización de Redes Sociales",
+        "problem": "Producir posts consistentes y alineados con la marca para múltiples plataformas tomaba demasiado tiempo del equipo cada semana.",
+        "solution": "Posts estáticos y de video generados por IA con un flujo estructurado de revisión y aprobación, luego autopublicación en horario.",
+        "workflow": [
+          "Brief de contenido enviado",
+          "IA genera post y visuales",
+          "Revisión y aprobación del equipo",
+          "Programado para publicación",
+          "Autopublicado en las plataformas"
+        ],
+        "stack": [
+          "AI content generation",
+          "Approval workflow tool",
+          "Scheduling API",
+          "Meta API",
+          "LinkedIn API"
+        ],
+        "metrics": [
+          {
+            "value": "POR DEFINIR",
+            "label": "Posts automatizados por mes",
+            "verified": false
+          },
+          {
+            "value": "POR DEFINIR",
+            "label": "Horas ahorradas por semana",
+            "verified": false
+          },
+          {
+            "value": "POR DEFINIR",
+            "label": "Plataformas cubiertas",
+            "verified": false
+          }
+        ]
+      },
+      "video-processing": {
+        "title": "Procesamiento de Transcripciones de Video",
+        "problem": "Convertir videos largos en contenido útil (subtítulos, resúmenes, posts de blog) requería horas de trabajo manual.",
+        "solution": "Transcripción automática → resúmenes, subtítulos, posts de blog y versiones traducidas, entregadas listas para publicar.",
+        "workflow": [
+          "Subir archivo de video",
+          "IA transcribe el audio",
+          "LLM genera resumen y blog",
+          "Subtítulos exportados",
+          "Versiones traducidas creadas"
+        ],
+        "stack": [
+          "Speech-to-text AI",
+          "LLM summarisation",
+          "Translation API",
+          "Caption export tool"
+        ],
+        "metrics": [
+          {
+            "value": "POR DEFINIR",
+            "label": "Videos transcritos",
+            "verified": false
+          },
+          {
+            "value": "POR DEFINIR",
+            "label": "Horas ahorradas por video",
+            "verified": false
+          },
+          {
+            "value": "POR DEFINIR",
+            "label": "Formatos de salida por video",
+            "verified": false
+          }
+        ]
+      }
+    }
+  },
+  "achievements": {
+    "tag": "En Números",
+    "h2": "Lo que los Sistemas <em>Entregan</em>",
+    "stat": {
+      "agencies": "Agencias encontradas en una búsqueda",
+      "listings": "Listados procesados automáticamente",
+      "hoursSaved": "Horas ahorradas por semana",
+      "applicants": "Candidatos procesados automáticamente",
+      "posts": "Posts automatizados por mes",
+      "videos": "Videos transcritos"
+    }
   }
 }
