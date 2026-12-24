@@ -27,7 +27,7 @@ export default async function About() {
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--surface-2)] text-[var(--accent)] text-xs font-medium mb-4">
               {t('tag')}
             </div>
-            <h2 className="font-serif mb-4">{t('h2')}</h2>
+            <h2 className="font-serif mb-4" dangerouslySetInnerHTML={{ __html: t.raw('h2') as string }} />
             <p className="text-[var(--text-muted)] leading-relaxed mb-6">{t('body1')}</p>
             <p className="text-[var(--text-muted)] leading-relaxed mb-8">{t('body2')}</p>
 

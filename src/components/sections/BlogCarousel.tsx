@@ -29,7 +29,7 @@ export default async function BlogCarousel({ locale }: { locale: string }) {
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--surface-2)] text-[var(--accent)] text-xs font-medium mb-4">
               {t('tag')}
             </div>
-            <h2 className="font-serif">{t('h2')}</h2>
+            <h2 className="font-serif" dangerouslySetInnerHTML={{ __html: t.raw('h2') as string }} />
           </div>
           <Link href={blogHref} className="text-sm text-[var(--accent)] hover:underline hidden sm:block">
             {t('viewAll')} →
