@@ -97,12 +97,18 @@ export default function AdminPage() {
                 key={post.id}
                 className="flex items-center justify-between p-4 rounded-xl border border-[var(--border)] bg-[var(--bg3)]"
               >
-                <div>
-                  <div className="font-semibold text-[var(--text)]">{post.title}</div>
-                  <div className="flex items-center gap-3 mt-1">
+                <div className="flex-1 min-w-0">
+                  <div className="font-semibold text-[var(--text)] truncate">{post.title}</div>
+                  <div className="flex flex-wrap items-center gap-2 mt-1">
                     {post.date && <span className="text-xs text-[var(--muted)]">{post.date}</span>}
-                    {post.category && (
-                      <span className="text-xs px-2 py-0.5 rounded-md bg-[var(--bg4)] text-[var(--t2)]">{post.category}</span>
+                    {post.type && (
+                      <span className="text-xs px-2 py-0.5 rounded-md bg-[var(--bg4)] text-[var(--t2)]">{post.type}</span>
+                    )}
+                    {post.status && (
+                      <span className={`text-xs px-2 py-0.5 rounded-md ${post.status === 'published' ? 'bg-green-500/10 text-green-500' : 'bg-yellow-500/10 text-yellow-500'}`}>{post.status}</span>
+                    )}
+                    {post.target_keyword && (
+                      <span className="text-xs text-[var(--muted)] truncate max-w-[200px]" title={post.target_keyword}>🔑 {post.target_keyword}</span>
                     )}
                     {post.featured && (
                       <span className="text-xs px-2 py-0.5 rounded-md bg-[var(--accent)]/10 text-[var(--accent)]">Featured</span>

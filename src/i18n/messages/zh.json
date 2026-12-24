@@ -517,7 +517,9 @@
     "copy": "Ali Johar © 2025",
     "rights": "版权所有。",
     "emailInfo": "一般联系",
-    "emailDirect": "直接联系"
+    "emailDirect": "直接联系",
+    "admin": "管理员",
+    "dashboard": "仪表盘"
   },
   "blogs": {
     "eyebrow": "✍ 写作",
@@ -531,11 +533,14 @@
     "readMore": "阅读文章 →",
     "empty": {
       "title": "暂无发布文章",
-      "sub": "请稍后查看——文章、案例研究和洞见即将推出。"
+      "sub": "有关AI、广告和自动化的全新见解即将推出。",
+      "caseStudiesLink": "浏览案例研究",
+      "contactLink": "联系我们"
     },
     "footer": {
       "tagline": "AI营销与自动化专家 — 吉隆坡"
-    }
+    },
+    "catBlog": "博客"
   },
   "post": {
     "notFound": {

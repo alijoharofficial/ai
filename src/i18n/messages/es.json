@@ -517,7 +517,9 @@
     "copy": "Ali Johar © 2025",
     "rights": "Todos los derechos reservados.",
     "emailInfo": "General",
-    "emailDirect": "Directo"
+    "emailDirect": "Directo",
+    "admin": "Admin",
+    "dashboard": "Panel"
   },
   "blogs": {
     "eyebrow": "✍ Escritura",
@@ -531,11 +533,14 @@
     "readMore": "Leer artículo →",
     "empty": {
       "title": "Aún no hay artículos publicados",
-      "sub": "Vuelve pronto — artículos, casos de estudio y perspectivas están en camino."
+      "sub": "Próximamente nuevos insights sobre IA, anuncios y automatización.",
+      "caseStudiesLink": "Ver casos de estudio",
+      "contactLink": "Contáctanos"
     },
     "footer": {
       "tagline": "Especialista en Marketing IA y Automatización — Kuala Lumpur"
-    }
+    },
+    "catBlog": "Blogs"
   },
   "post": {
     "notFound": {

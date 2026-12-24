@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server'
+import AdminLink from '@/components/ui/AdminLink'
 
 export default async function Footer({ locale }: { locale: string }) {
   const t       = await getTranslations('footer')
@@ -80,9 +81,15 @@ export default async function Footer({ locale }: { locale: string }) {
 
         <div className="mt-12 pt-8 border-t border-[var(--border)] flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-xs text-[var(--text-muted)]">{t('copy')} {t('rights')}</p>
-          <p className="text-xs text-[var(--text-muted)]">
-            alijohar.work
-          </p>
+          <div className="flex items-center gap-4">
+            <p className="text-xs text-[var(--text-muted)]">alijohar.work</p>
+            <AdminLink
+              loginHref={locale === 'en' ? '/login' : `/${locale}/login`}
+              dashboardHref="/admin"
+              adminLabel={t('admin')}
+              dashboardLabel={t('dashboard')}
+            />
+          </div>
         </div>
       </div>
     </footer>
