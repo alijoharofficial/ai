@@ -8,13 +8,13 @@ export default function ThemeToggle() {
   const [theme, setTheme] = useState<Theme>('dark')
 
   useEffect(() => {
-    const stored = localStorage.getItem('theme') as Theme | null
+    const stored = localStorage.getItem('aj_theme') as Theme | null
     setTheme(stored ?? 'dark')
   }, [])
 
   function apply(t: Theme) {
     setTheme(t)
-    localStorage.setItem('theme', t)
+    localStorage.setItem('aj_theme', t)
     const root = document.documentElement
     if (t === 'system') {
       const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
