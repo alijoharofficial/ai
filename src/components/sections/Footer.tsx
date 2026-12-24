@@ -25,15 +25,7 @@ export default async function Footer({ locale }: { locale: string }) {
                 href="mailto:info@alijohar.work"
                 className="text-sm text-[var(--accent)] hover:underline"
               >
-                <span className="text-[var(--text-muted)] me-1">{t('emailInfo')}:</span>
                 info@alijohar.work
-              </a>
-              <a
-                href="mailto:ali@alijohar.work"
-                className="text-sm text-[var(--text-muted)] hover:text-[var(--accent)] hover:underline transition-colors"
-              >
-                <span className="me-1">{t('emailDirect')}:</span>
-                ali@alijohar.work
               </a>
             </div>
           </div>
