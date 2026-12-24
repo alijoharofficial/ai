@@ -4,11 +4,30 @@
   "private": true,
   "description": "Personal brand site for alijohar.work",
   "scripts": {
-    "build": "node scripts/build-i18n.js",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
     "translate:ui": "node scripts/translate-ui.js",
-    "translate:posts": "node scripts/translate-posts.js"
+    "translate:posts": "node scripts/translate-posts.js",
+    "check:colors": "node scripts/check-colors.js"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "next-intl": "3.26.3",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "19.0.1",
+    "@types/react-dom": "19.0.1",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.49",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.7.2"
   }
 }

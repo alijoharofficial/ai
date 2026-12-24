@@ -1,0 +1,118 @@
+.section {
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 5rem 0;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.header { margin-bottom: 2.5rem; }
+
+.tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+}
+
+.h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+}
+.h2 em { color: var(--hero-em); font-style: italic; font-family: var(--font-serif, Georgia, serif); }
+
+.desc { font-size: 0.95rem; color: var(--t2); max-width: 600px; line-height: 1.65; }
+
+/* Table */
+.table {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.tableHead {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background: var(--bg3);
+  border-bottom: 1px solid var(--border);
+  padding: 0.75rem 1.25rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.headBefore { color: var(--before-after-minus); }
+.headAfter  { color: var(--before-after-plus);  }
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+  align-items: center;
+  gap: 0.5rem;
+}
+.row:last-child { border-bottom: none; }
+.row:nth-child(odd) { background: var(--bg2); }
+
+.metric { font-weight: 700; color: var(--text); }
+
+.before {
+  color: var(--before-after-minus);
+  font-size: 0.8rem;
+}
+
+.after {
+  color: var(--before-after-plus);
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+/* Stat badges */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.stat {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.statVal {
+  font-size: 1.75rem;
+  font-weight: 900;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 0.4rem;
+}
+
+.statLabel {
+  font-size: 0.75rem;
+  color: var(--t2);
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .tableHead, .row { grid-template-columns: 1fr 1fr; }
+  .tableHead > :first-child, .row > .metric { display: none; }
+}
