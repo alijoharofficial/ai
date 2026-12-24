@@ -300,7 +300,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="fbot"><div class="fcp">&copy; 2026 Ali Johar. All rights reserved.</div><a href="login.html" style="font-size:0.75rem;color:rgba(255,255,255,0.35);text-decoration:none;border:1px solid rgba(255,255,255,0.1);padding:0.35rem 0.9rem;border-radius:100px;transition:all 0.2s;" onmouseover="this.style.color='#fff';this.style.borderColor='rgba(255,255,255,0.3)'" onmouseout="this.style.color='rgba(255,255,255,0.35)';this.style.borderColor='rgba(255,255,255,0.1)'">Login</a></div>
 </div></footer>
 <script>
-// ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ Web3Forms key ÃÂ¢ÃÂÃÂ get yours free at https://web3forms.com (enter info@alijohar.work)
+// ââ Web3Forms key â get yours free at https://web3forms.com (enter info@alijohar.work)
 var W3F_KEY="d3f1e51d-df9e-4937-b5bf-2e99a111f6ec";
 const nav=document.getElementById("nav");
 window.addEventListener("scroll",()=>nav.classList.toggle("sc",scrollY>50));
@@ -320,7 +320,7 @@ function goToCalendly(){
   // Store form data globally (used by Calendly listener for booked-slot update)
   window._ld={fn,em,co,ph,gl,msg};
 
-  // ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ Web3Forms: send YOU all form data the moment they click Next ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ
+  // ââ Web3Forms: send YOU all form data the moment they click Next ââââââââââ
   fetch("https://api.web3forms.com/submit",{
     method:"POST",
     headers:{"Content-Type":"application/json","Accept":"application/json"},
@@ -339,9 +339,9 @@ function goToCalendly(){
   }).then(function(r){return r.json();})
     .then(function(d){console.log("Web3Forms sent:",d);})
     .catch(function(err){console.error("Web3Forms failed:",err);});
-  // ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ
+  // ââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ
 
-  // Calendly widget ÃÂ¢ÃÂÃÂ clear and re-init with prefill
+  // Calendly widget â clear and re-init with prefill
   const widget=document.getElementById("cal-widget");
   widget.innerHTML="";
   const calendlyBase="https://calendly.com/alijohar36/30min";
@@ -361,7 +361,7 @@ function goBack(){
   document.getElementById("step1").style.display="block";
 }
 
-// When Calendly confirms booking ÃÂ¢ÃÂÃÂ send a follow-up email with the booked slot
+// When Calendly confirms booking â send a follow-up email with the booked slot
 window.addEventListener("message",function(e){
   if(e.origin!=="https://calendly.com")return;
   if(e.data&&e.data.event==="calendly.event_scheduled"){
@@ -370,7 +370,7 @@ window.addEventListener("message",function(e){
     const startTime=(payload.event&&payload.event.start_time)||"See Calendly";
     const evtUri=(payload.event&&payload.event.uri)||"See Calendly dashboard";
 
-    // Second Web3Forms email ÃÂ¢ÃÂÃÂ confirmed booking with slot details
+    // Second Web3Forms email â confirmed booking with slot details
     fetch("https://api.web3forms.com/submit",{
       method:"POST",
       headers:{"Content-Type":"application/json","Accept":"application/json"},
@@ -386,7 +386,7 @@ window.addEventListener("message",function(e){
         "Business Details":ld.msg||"Not provided",
         "Booked Slot" :startTime,
         "Calendly Link":evtUri,
-        "Status"      :"BOOKED ÃÂ¢ÃÂÃÂ"
+        "Status"      :"BOOKED â"
       })
     }).then(function(r){return r.json();})
       .then(function(d){console.log("Booking email sent:",d);})

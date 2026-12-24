@@ -1959,11 +1959,17 @@
   // ── Sidebar ──
   let editingId = null;
 
-  if (!sessionStorage.getItem('aj_auth')) {
-    window.location.href = 'login.html';
-  }
+  (async function checkSession() {
+    try {
+      const r = await fetch('/api/session', { credentials: 'same-origin' });
+      if (!r.ok) { window.location.href = '/login.html'; return; }
+    } catch (e) {
+      window.location.href = '/login.html'; return;
+    }
+    initPage();
+  })();
 
-  (function initPage() {
+  function initPage() {
     const params = new URLSearchParams(location.search);
     const editId = params.get('edit');
     if (editId) {
@@ -2000,7 +2006,7 @@
       document.getElementById('mainWrap').classList.add('collapsed');
       document.getElementById('sbToggle').innerHTML = '&#8250;';
     }
-  })();
+  }
 
   function toggleSidebar() {
     const sb  = document.getElementById('sidebar');
@@ -2014,7 +2020,7 @@
 
   function openMob()  { document.getElementById('sidebar').classList.add('mob-open');    document.getElementById('overlay').classList.add('on'); }
   function closeMob() { document.getElementById('sidebar').classList.remove('mob-open'); document.getElementById('overlay').classList.remove('on'); }
-  function logout()   { sessionStorage.removeItem('aj_auth'); window.location.href = 'login.html'; }
+  function logout()   { fetch('/api/logout', { method: 'POST', credentials: 'same-origin' }).finally(function(){ window.location.href = '/login.html'; }); }
 
   /* ── Theme toggle ── */
   const THEMES = ['system','light','dark'];
