@@ -517,7 +517,9 @@
     "copy": "Ali Johar © 2025",
     "rights": "Semua hak terpelihara.",
     "emailInfo": "Umum",
-    "emailDirect": "Terus"
+    "emailDirect": "Terus",
+    "admin": "Admin",
+    "dashboard": "Papan pemuka"
   },
   "blogs": {
     "eyebrow": "✍ Penulisan",
@@ -531,11 +533,14 @@
     "readMore": "Baca artikel →",
     "empty": {
       "title": "Tiada artikel diterbitkan lagi",
-      "sub": "Semak semula tidak lama lagi — artikel, kajian kes dan pandangan sedang dalam perjalanan."
+      "sub": "Pandangan baru tentang AI, iklan dan automasi akan hadir tidak lama lagi.",
+      "caseStudiesLink": "Lihat kajian kes",
+      "contactLink": "Hubungi kami"
     },
     "footer": {
       "tagline": "Pakar Pemasaran AI & Automasi — Kuala Lumpur"
-    }
+    },
+    "catBlog": "Blog"
   },
   "post": {
     "notFound": {

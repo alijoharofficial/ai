@@ -4,6 +4,7 @@ import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import Navbar from '@/components/nav/Navbar'
 import Footer from '@/components/sections/Footer'
+import BlogsGrid from '@/components/blogs/BlogsGrid'
 
 interface Post {
   id: string
@@ -36,6 +37,19 @@ export default async function BlogsPage({ params }: Props) {
   const t = await getTranslations({ locale, namespace: 'blogs' })
   const posts = await getPosts()
 
+  const labels = {
+    catAll:     t('catAll'),
+    catBlog:    t('catBlog'),
+    catArticle: t('catArticle'),
+    readMore:   t('readMore'),
+    empty: {
+      title:           t('empty.title'),
+      sub:             t('empty.sub'),
+      caseStudiesLink: t('empty.caseStudiesLink'),
+      contactLink:     t('empty.contactLink'),
+    },
+  }
+
   return (
     <>
       <Navbar locale={locale} />
@@ -52,45 +66,7 @@ export default async function BlogsPage({ params }: Props) {
             <p className="text-[var(--text-muted)] text-lg">{t('subtitle')}</p>
           </div>
 
-          {posts.length === 0 ? (
-            <div className="text-center py-16">
-              <p className="text-[var(--text)] font-semibold mb-2">{t('empty.title')}</p>
-              <p className="text-sm text-[var(--text-muted)]">{t('empty.sub')}</p>
-            </div>
-          ) : (
-            <div className="space-y-6">
-              {posts.map((post) => {
-                const href = locale === 'en' ? `/blogs/${post.id}` : `/${locale}/blogs/${post.id}`
-                return (
-                  <a
-                    key={post.id}
-                    href={href}
-                    className="group block p-6 rounded-2xl border border-[var(--border)] bg-[var(--surface-2)] hover:border-[var(--accent)]/40 transition-colors"
-                  >
-                    <div className="flex items-start justify-between gap-4">
-                      <div className="flex-1">
-                        {post.tags?.[0] && (
-                          <span className="inline-block px-2 py-0.5 rounded-md bg-[var(--accent)]/10 text-[var(--accent)] text-xs font-medium mb-2">
-                            {post.tags[0]}
-                          </span>
-                        )}
-                        <h2 className="text-xl font-bold text-[var(--text)] mb-2 group-hover:text-[var(--accent)] transition-colors">
-                          {post.title}
-                        </h2>
-                        {post.summary && (
-                          <p className="text-sm text-[var(--text-muted)] line-clamp-2">{post.summary}</p>
-                        )}
-                      </div>
-                      <span className="text-[var(--accent)] text-lg flex-shrink-0 mt-1">→</span>
-                    </div>
-                    {post.date && (
-                      <div className="mt-3 text-xs text-[var(--text-muted)]">{post.date}</div>
-                    )}
-                  </a>
-                )
-              })}
-            </div>
-          )}
+          <BlogsGrid posts={posts} locale={locale} labels={labels} />
         </div>
       </main>
       <Footer locale={locale} />

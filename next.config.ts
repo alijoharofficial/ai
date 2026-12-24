@@ -12,6 +12,9 @@ const nextConfig: NextConfig = {
   // 301 redirects for old static URLs
   async redirects() {
     return [
+      // /blog → /blogs (308 permanent, every locale)
+      { source: '/blog',                                   destination: '/blogs',       permanent: true },
+      { source: '/:locale(ms|zh|ta|ar|es|fr)/blog',       destination: '/:locale/blogs', permanent: true },
       { source: '/index.html',       destination: '/',         permanent: true },
       { source: '/blogs.html',       destination: '/blogs',    permanent: true },
       { source: '/post.html',        destination: '/blogs',    permanent: true },
