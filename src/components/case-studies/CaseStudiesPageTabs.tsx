@@ -49,6 +49,8 @@ interface CaseStudiesPageTabsProps {
     catAll: string
     catBlog: string
     catArticle: string
+    badgeBlog: string
+    badgeArticle: string
     readMore: string
     empty: string
   }
@@ -67,24 +69,36 @@ export default function CaseStudiesPageTabs({
 }: CaseStudiesPageTabsProps) {
   const [tab, setTab] = useState<'cases' | 'insights'>('cases')
 
-  // Open insights tab when URL contains #insights
   useEffect(() => {
-    if (window.location.hash === '#insights') {
-      setTab('insights')
+    // Set initial tab from hash
+    const setFromHash = () => {
+      setTab(window.location.hash === '#insights' ? 'insights' : 'cases')
     }
+    setFromHash()
+
+    // React to back/forward navigation changing the hash
+    window.addEventListener('hashchange', setFromHash)
+    return () => window.removeEventListener('hashchange', setFromHash)
   }, [])
 
   const handleTabClick = (next: 'cases' | 'insights') => {
     setTab(next)
-    const hash = next === 'insights' ? '#insights' : ''
-    history.replaceState(null, '', window.location.pathname + hash)
+    history.replaceState(null, '', window.location.pathname + (next === 'insights' ? '#insights' : ''))
   }
 
   return (
     <>
-      {/* Tab bar */}
-      <div className="flex gap-1 p-1 rounded-xl bg-[var(--surface-2)] border border-[var(--border)] mb-10 w-fit">
+      {/* Invisible scroll anchor so #insights deep-links land below the sticky header */}
+      <div id="insights-anchor" style={{ scrollMarginTop: '88px' }} />
+
+      {/* Tab bar — static flow, never fixed/absolute */}
+      <div
+        role="tablist"
+        className="flex gap-1 p-1 rounded-xl bg-[var(--surface-2)] border border-[var(--border)] mb-10 w-fit"
+      >
         <button
+          role="tab"
+          aria-selected={tab === 'cases'}
           onClick={() => handleTabClick('cases')}
           className={`px-5 py-2.5 rounded-lg text-sm font-semibold transition-colors ${
             tab === 'cases'
@@ -95,8 +109,9 @@ export default function CaseStudiesPageTabs({
           {tabCaseStudies}
         </button>
         <button
+          role="tab"
+          aria-selected={tab === 'insights'}
           onClick={() => handleTabClick('insights')}
-          id="insights"
           className={`px-5 py-2.5 rounded-lg text-sm font-semibold transition-colors ${
             tab === 'insights'
               ? 'bg-[var(--tab-active-bg)] text-[var(--text)] shadow-sm'

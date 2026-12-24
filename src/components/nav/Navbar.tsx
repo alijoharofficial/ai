@@ -17,13 +17,14 @@ export default function Navbar({ locale }: { locale: string }) {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  const caseHref = locale === 'en' ? '/case-studies' : `/${locale}/case-studies`
+  const homeHref   = locale === 'en' ? '/'             : `/${locale}`
+  const caseHref   = locale === 'en' ? '/case-studies' : `/${locale}/case-studies`
 
   const NAV_LINKS = [
-    { label: t('services'),    href: '#services' },
-    { label: t('results'),     href: '#results' },
+    { label: t('services'),    href: `${homeHref}#services` },
+    { label: t('results'),     href: `${homeHref}#results`  },
     { label: t('caseStudies'), href: caseHref },
-    { label: t('about'),       href: '#about' },
+    { label: t('about'),       href: `${homeHref}#about`    },
   ]
 
   return (
@@ -63,7 +64,7 @@ export default function Navbar({ locale }: { locale: string }) {
             <ThemeToggle />
             <LanguageSwitcher />
             <a
-              href="#booking"
+              href={`${homeHref}#booking`}
               className="hidden sm:flex items-center gap-1 px-4 py-2 rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] text-sm font-semibold transition-colors"
             >
               {t('cta')}
@@ -97,7 +98,7 @@ export default function Navbar({ locale }: { locale: string }) {
             </a>
           ))}
           <a
-            href="#booking"
+            href={`${homeHref}#booking`}
             onClick={() => setOpen(false)}
             className="block mt-4 px-4 py-3 rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] text-sm font-semibold text-center transition-colors"
           >

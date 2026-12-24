@@ -22,7 +22,7 @@ export default async function Process() {
             style={{ top: '20px', left: 'calc(100% / 12)', right: 'calc(100% / 12)' }}
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 lg:gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8 lg:gap-4">
             {steps.map((step, i) => (
               <div
                 key={step.num}

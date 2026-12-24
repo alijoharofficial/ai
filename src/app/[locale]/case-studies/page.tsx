@@ -85,11 +85,13 @@ export default async function CaseStudiesPage({ params }: Props) {
   }
 
   const insightLabels = {
-    catAll:     tBlogs('catAll'),
-    catBlog:    tBlogs('catBlog'),
-    catArticle: tBlogs('catArticle'),
-    readMore:   tBlogs('readMore'),
-    empty:      tBlogs('empty.title'),
+    catAll:       tBlogs('catAll'),
+    catBlog:      tBlogs('catBlog'),
+    catArticle:   tBlogs('catArticle'),
+    badgeBlog:    tBlogs('badgeBlog'),
+    badgeArticle: tBlogs('badgeArticle'),
+    readMore:     tBlogs('readMore'),
+    empty:        tBlogs('empty.title'),
   }
 
   return (
@@ -98,7 +100,7 @@ export default async function CaseStudiesPage({ params }: Props) {
       <main className="pt-24 pb-20 min-h-screen">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="mb-12 text-center">
-            <h1 className="mb-3">Case Studies &amp; Insights</h1>
+            <h1 className="mb-3">{t('h1')}</h1>
             <p className="text-[var(--text-muted)] text-lg">{t('subtitle')}</p>
           </div>
 
@@ -108,8 +110,8 @@ export default async function CaseStudiesPage({ params }: Props) {
             locale={locale}
             caseLabels={caseLabels}
             insightLabels={insightLabels}
-            tabCaseStudies="Case Studies"
-            tabInsights="Insights"
+            tabCaseStudies={t('tabCaseStudies')}
+            tabInsights={t('tabInsights')}
           />
         </div>
       </main>

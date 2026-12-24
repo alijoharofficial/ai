@@ -536,7 +536,9 @@
     "footer": {
       "tagline": "Especialista en Marketing IA y Automatización — Kuala Lumpur"
     },
-    "catBlog": "Blogs"
+    "catBlog": "Blogs",
+    "badgeBlog": "Blog",
+    "badgeArticle": "Artículo"
   },
   "post": {
     "notFound": {
@@ -597,7 +599,6 @@
     "workflowLabel": "Cómo funciona",
     "resultsLabel": "Resultados",
     "stackLabel": "Stack tecnológico",
-    "exampleTag": "Ejemplo",
     "cases": {
       "agency-finder": {
         "title": "Buscador de Agencias — Generación de Leads y Scraping de Datos",
@@ -767,7 +768,10 @@
     "nextCase": "Siguiente caso de estudio",
     "metaTitle": "Casos de Estudio — Ali Johar",
     "metaDesc": "Diez proyectos reales en publicidad de pago, automatización y web — con el enfoque, resultados y stack tecnológico de cada uno.",
-    "back": "← Casos de Estudio"
+    "back": "← Casos de Estudio",
+    "h1": "Casos de estudio e ideas",
+    "tabCaseStudies": "Casos de estudio",
+    "tabInsights": "Ideas"
   },
   "highlightsSection": {
     "tag": "Destacados",

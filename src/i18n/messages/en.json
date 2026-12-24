@@ -536,7 +536,9 @@
     "footer": {
       "tagline": "AI Marketing & Automation Specialist — Kuala Lumpur"
     },
-    "catBlog": "Blogs"
+    "catBlog": "Blogs",
+    "badgeBlog": "Blog",
+    "badgeArticle": "Article"
   },
   "post": {
     "notFound": {
@@ -597,7 +599,6 @@
     "workflowLabel": "How it works",
     "resultsLabel": "Results",
     "stackLabel": "Tech stack",
-    "exampleTag": "Example",
     "cases": {
       "agency-finder": {
         "title": "Agency Finder — Lead Generation & Data Scraping",
@@ -767,7 +768,10 @@
     "nextCase": "Next case study",
     "metaTitle": "Case Studies — Ali Johar",
     "metaDesc": "Ten real projects across paid media, automation and web — with the approach, results and tech stack for each.",
-    "back": "← Case Studies"
+    "back": "← Case Studies",
+    "h1": "Case studies & insights",
+    "tabCaseStudies": "Case studies",
+    "tabInsights": "Insights"
   },
   "highlightsSection": {
     "tag": "Highlights",

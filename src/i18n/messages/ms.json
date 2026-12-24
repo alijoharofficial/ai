@@ -536,7 +536,9 @@
     "footer": {
       "tagline": "Pakar Pemasaran AI & Automasi — Kuala Lumpur"
     },
-    "catBlog": "Blog"
+    "catBlog": "Blog",
+    "badgeBlog": "Blog",
+    "badgeArticle": "Artikel"
   },
   "post": {
     "notFound": {
@@ -597,7 +599,6 @@
     "workflowLabel": "Cara ia berfungsi",
     "resultsLabel": "Keputusan",
     "stackLabel": "Tindanan teknologi",
-    "exampleTag": "Contoh",
     "cases": {
       "agency-finder": {
         "title": "Pencari Agensi — Penjanaan Petunjuk & Pengikisan Data",
@@ -767,7 +768,10 @@
     "nextCase": "Kajian kes seterusnya",
     "metaTitle": "Kajian Kes — Ali Johar",
     "metaDesc": "Sepuluh projek sebenar merangkumi media berbayar, automasi dan web — dengan pendekatan, keputusan dan tumpukan teknologi untuk setiap satu.",
-    "back": "← Kajian Kes"
+    "back": "← Kajian Kes",
+    "h1": "Kajian kes & pandangan",
+    "tabCaseStudies": "Kajian kes",
+    "tabInsights": "Pandangan"
   },
   "highlightsSection": {
     "tag": "Sorotan",

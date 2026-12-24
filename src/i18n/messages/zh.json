@@ -536,7 +536,9 @@
     "footer": {
       "tagline": "AI营销与自动化专家 — 吉隆坡"
     },
-    "catBlog": "博客"
+    "catBlog": "博客",
+    "badgeBlog": "博客",
+    "badgeArticle": "文章"
   },
   "post": {
     "notFound": {
@@ -597,7 +599,6 @@
     "workflowLabel": "工作原理",
     "resultsLabel": "成果",
     "stackLabel": "技术栈",
-    "exampleTag": "示例",
     "cases": {
       "agency-finder": {
         "title": "代理商查找器 — 潜在客户生成与数据抓取",
@@ -767,7 +768,10 @@
     "nextCase": "下一个案例研究",
     "metaTitle": "案例研究 — Ali Johar",
     "metaDesc": "十个涵盖付费媒体、自动化和网页的真实项目——每个项目都有方法、成果和技术栈。",
-    "back": "← 案例研究"
+    "back": "← 案例研究",
+    "h1": "案例研究与见解",
+    "tabCaseStudies": "案例研究",
+    "tabInsights": "见解"
   },
   "highlightsSection": {
     "tag": "亮点",
