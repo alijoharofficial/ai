@@ -563,10 +563,12 @@
     "cta": "Retour à l'Accueil"
   },
   "langPrompt": {
-    "viewing": "Vous consultez cette page en Français.",
+    "viewing": "Site en anglais — aussi disponible en {lang}",
     "switchToEn": "Passer à l'anglais",
     "stay": "Rester en Français",
-    "close": "Fermer"
+    "close": "Fermer",
+    "switch": "Passer en {lang}",
+    "stayEn": "Rester en anglais"
   },
   "caseStudies": {
     "tag": "Études de Cas d'Automatisation",

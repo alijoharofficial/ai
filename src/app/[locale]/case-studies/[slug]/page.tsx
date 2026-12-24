@@ -19,7 +19,7 @@ type CaseData = {
 }
 
 export async function generateStaticParams() {
-  const locales = ['en', 'zh', 'es', 'ar', 'fr', 'ms']
+  const locales = ['en', 'zh', 'es', 'ar', 'fr', 'ms', 'ta']
   return locales.flatMap(locale =>
     VALID_SLUGS.map(slug => ({ locale, slug }))
   )

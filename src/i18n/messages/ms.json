@@ -563,10 +563,12 @@
     "cta": "Kembali ke Laman Utama"
   },
   "langPrompt": {
-    "viewing": "Anda melihat laman ini dalam Bahasa Melayu.",
+    "viewing": "Laman ini dalam Bahasa Inggeris — juga tersedia dalam {lang}",
     "switchToEn": "Tukar ke Bahasa Inggeris",
     "stay": "Kekal dalam Melayu",
-    "close": "Tutup"
+    "close": "Tutup",
+    "switch": "Tukar ke {lang}",
+    "stayEn": "Kekal dalam Bahasa Inggeris"
   },
   "caseStudies": {
     "tag": "Kajian Kes Automasi",
