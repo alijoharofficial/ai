@@ -1,20 +1,12 @@
 import type { Metadata } from 'next'
-import { Fraunces, Inter } from 'next/font/google'
+import { Inter } from 'next/font/google'
 import Script from 'next/script'
 import { THEME_SCRIPT } from '@/lib/theme-script'
 import '@/styles/globals.css'
 
-const fraunces = Fraunces({
-  subsets: ['latin'],
-  axes: ['opsz', 'SOFT', 'WONK'],
-  style: ['normal', 'italic'],
-  variable: '--font-fraunces',
-  display: 'swap',
-})
-
 const inter = Inter({
   subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
+  weight: ['400', '500', '600', '700'],
   variable: '--font-inter',
   display: 'swap',
 })
@@ -41,7 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Non-Latin script fonts via preconnect for performance */}
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </head>
-      <body className={`${fraunces.variable} ${inter.variable}`}>
+      <body className={inter.variable}>
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-T34JZK4Z"

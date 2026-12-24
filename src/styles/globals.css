@@ -26,24 +26,29 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* ── Headings — Fraunces ── */
+/* ── Headings — Inter ── */
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-fraunces), 'Fraunces', Georgia, serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   line-height: 1.15;
   color: var(--text);
   font-weight: 700;
 }
 
-h1 { font-size: clamp(2.5rem, 5vw, 4.25rem); }
-h2 { font-size: clamp(1.9rem, 3.5vw, 2.75rem); }
-h3 { font-size: clamp(1.25rem, 2.5vw, 1.625rem); }
-h4 { font-size: 1.125rem; }
+h1 { font-size: clamp(2.4rem, 5vw, 3.75rem);   letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.8rem, 3.5vw, 2.5rem);  letter-spacing: -0.02em; }
+h3 { font-size: 1.35rem;                        letter-spacing: -0.01em; font-weight: 600; }
+h4 { font-size: 1.125rem;                       letter-spacing: -0.01em; font-weight: 600; }
 
-/* Italic emphasis in headings uses optical size */
+/* Emphasis in headings = accent colour, no italics */
 h1 em, h2 em, h3 em {
-  font-style: italic;
+  font-style: normal;
   color: var(--hero-em);
-  font-optical-sizing: auto;
+  font-weight: inherit;
+}
+
+/* Smooth scroll offset for sticky header */
+section[id], div[id] {
+  scroll-margin-top: 80px;
 }
 
 /* ── Links ── */
