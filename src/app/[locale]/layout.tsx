@@ -41,8 +41,22 @@ export default async function LocaleLayout({ children, params }: Props) {
   const messages = await getMessages()
   const isRtl    = locale === 'ar'
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: 'Ali Johar',
+    url: 'https://alijohar.work',
+    email: 'info@alijohar.work',
+    jobTitle: 'AI Marketing & Automation Specialist',
+    sameAs: ['https://www.linkedin.com/in/ali-johar-the-ai-expert/'],
+  }
+
   return (
     <NextIntlClientProvider messages={messages}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <HtmlLocale />
       {locale === 'ar' && (
         <link

@@ -20,12 +20,22 @@ export default async function Footer({ locale }: { locale: string }) {
             <p className="text-sm text-[var(--text-muted)] max-w-sm leading-relaxed mb-4">
               {t('tagline')}
             </p>
-            <a
-              href="mailto:ali@alijohar.work"
-              className="text-sm text-[var(--accent)] hover:underline"
-            >
-              ali@alijohar.work
-            </a>
+            <div className="flex flex-col gap-1">
+              <a
+                href="mailto:info@alijohar.work"
+                className="text-sm text-[var(--accent)] hover:underline"
+              >
+                <span className="text-[var(--text-muted)] me-1">{t('emailInfo')}:</span>
+                info@alijohar.work
+              </a>
+              <a
+                href="mailto:ali@alijohar.work"
+                className="text-sm text-[var(--text-muted)] hover:text-[var(--accent)] hover:underline transition-colors"
+              >
+                <span className="me-1">{t('emailDirect')}:</span>
+                ali@alijohar.work
+              </a>
+            </div>
           </div>
 
           {/* Services */}
