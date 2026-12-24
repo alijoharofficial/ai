@@ -1,41 +1,367 @@
 {
-  "lang": "es",
-  "nav.brand": "Ali Johar",
-  "nav.back": "← Volver al portafolio",
-  "nav.backBlogs": "← Todos los artículos",
-  "nav.theme.dark": "Oscuro",
-  "nav.theme.light": "Claro",
-  "nav.theme.system": "Sistema",
-
-  "blogs.eyebrow": "✍ Escritura",
-  "blogs.title": "Ideas que vale la pena <em>compartir</em>",
-  "blogs.subtitle": "Análisis profundos sobre marketing con IA, sistemas de automatización y las estrategias detrás del crecimiento empresarial real.",
-  "blogs.catAll": "Todos",
-  "blogs.catArticle": "Artículos",
-  "blogs.catCase": "Casos de Estudio",
-  "blogs.catInsight": "Perspectivas",
-  "blogs.featuredLabel": "Artículo Destacado",
-  "blogs.readMore": "Leer artículo →",
-  "blogs.sectionAll": "Todos los artículos",
-  "blogs.sectionArticle": "Artículos",
-  "blogs.sectionCase": "Casos de Estudio",
-  "blogs.sectionInsight": "Perspectivas",
-  "blogs.empty.title": "Aún no hay artículos publicados",
-  "blogs.empty.sub": "Vuelve pronto — artículos, casos de estudio y perspectivas están en camino.",
-  "blogs.footer.tagline": "Especialista en Marketing IA y Automatización — Kuala Lumpur",
-
-  "post.notFound.title": "Artículo no encontrado",
-  "post.notFound.sub": "Este artículo puede haberse movido o eliminado.",
-  "post.notFound.btn": "← Volver al blog",
-  "post.readMore": "Leer artículo →",
-  "post.backLink": "← Volver a todos los artículos",
-  "post.minRead": "min de lectura",
-
-  "index.navBlog": "Blog",
-  "index.navContact": "Contacto",
-  "index.hero.eyebrow": "Especialista en Marketing IA y Automatización",
-  "index.hero.cta1": "Ver mi trabajo",
-  "index.hero.cta2": "Contactar",
-  "index.footer.copy": "Ali Johar © 2025",
-  "index.footer.tagline": "Especialista en Marketing IA y Automatización — Kuala Lumpur"
+  "meta": {
+    "home": {
+      "title": "Ali Johar — Consultor de Marketing y Automatización con IA | Kuala Lumpur",
+      "description": "Sistemas de marketing impulsados por IA que reducen el CPL, aumentan los leads y maximizan el ROAS. Con sede en Kuala Lumpur. Reserva una llamada estratégica gratuita."
+    },
+    "blogs": {
+      "title": "Blog — Ali Johar",
+      "description": "Perspectivas sobre marketing con IA, automatización y crecimiento de Ali Johar."
+    },
+    "login": {
+      "title": "Acceso Admin — Ali Johar"
+    }
+  },
+  "nav": {
+    "brand": "Ali Johar",
+    "services": "Servicios",
+    "results": "Resultados",
+    "automation": "Automatización IA",
+    "about": "Acerca de",
+    "blog": "Blog",
+    "contact": "Contacto",
+    "cta": "Consulta Gratuita",
+    "back": "← Volver al Portfolio",
+    "backBlogs": "← Todos los Artículos",
+    "theme": {
+      "dark": "Oscuro",
+      "light": "Claro",
+      "system": "Sistema",
+      "toggle": "Cambiar tema"
+    },
+    "menu": "Menú",
+    "close": "Cerrar menú"
+  },
+  "hero": {
+    "eyebrow": "Consultor de Marketing y Automatización con IA · Kuala Lumpur",
+    "h1": "Ayudo a las Empresas a Crecer con <em>Marketing IA y Automatización Más Inteligente</em>",
+    "body": "Ya sea que necesites publicidad de pago más precisa, generación de leads más inteligente, o un sistema de automatización completo desde cero, ayudo a empresas en crecimiento a operar con mayor eficiencia y gastar menos para adquirir más clientes. No necesitas un presupuesto empresarial para obtener resultados empresariales.",
+    "cta1": "Reservar Consulta Gratuita",
+    "cta2": "Ver Resultados",
+    "available": "Disponible para Proyectos",
+    "photoAlt": "Ali Johar — Consultor de Marketing IA",
+    "stats": {
+      "experience": { "val": "10 +",   "label": "Años de Experiencia",  "sub": "Marketing y Automatización" },
+      "roas":       { "val": "20 ×",   "label": "ROAS",                 "sub": "Curl by M · Suecia" },
+      "cpl":        { "val": "$1.23",  "label": "Coste por Lead",       "sub": "Build-A-Bear · Suecia" },
+      "leads":      { "val": "500 +",  "label": "Leads en 30 Días",     "sub": "The Joint · EE.UU." }
+    }
+  },
+  "marquee": {
+    "ariaLabel": "Carrusel de habilidades",
+    "items": [
+      "Meta Ads",
+      "Google Ads",
+      "TikTok Ads",
+      "LinkedIn Ads",
+      "Marketing con IA",
+      "Automatización de Marketing",
+      "Go High Level",
+      "Sistemas CRM",
+      "Analítica y Atribución",
+      "Optimización de Conversiones",
+      "Estrategia de IA",
+      "Automatización Empresarial",
+      "AppSheet",
+      "Looker Studio",
+      "Make.com"
+    ]
+  },
+  "services": {
+    "tag": "Lo Que Hago",
+    "h2": "Servicios Creados para el <em>Crecimiento Real del Negocio</em>",
+    "tabs": {
+      "1": "Publicidad IA",
+      "2": "Analítica",
+      "3": "Embudo y CRO",
+      "4": "Automatización GHL",
+      "5": "Automatización Empresarial",
+      "6": "Estrategia IA"
+    },
+    "panels": {
+      "1": {
+        "h3": "Gestión de Publicidad de Pago con IA",
+        "p": "Campañas en Google, Meta, TikTok y LinkedIn gestionadas por IA con pujas inteligentes, audiencias dinámicas y optimización creativa automatizada.",
+        "features": [
+          { "name": "Segmentación Inteligente",      "desc": "Señales de intención multicapa con IA, expansión lookalike y exclusiones comportamentales" },
+          { "name": "Pruebas A/B Automatizadas",     "desc": "Más de 100 variantes creativas probadas simultáneamente con ganadores impulsados por IA" },
+          { "name": "Asignación Dinámica de Presupuesto", "desc": "Reasignación en tiempo real desde campañas de bajo rendimiento hacia las de mayor ROAS" },
+          { "name": "Informes de Rendimiento",       "desc": "Paneles semanales de Looker Studio con cifras claras y sin jerga" }
+        ],
+        "statVal": "20×",
+        "statLabel": "ROAS"
+      },
+      "2": {
+        "h3": "Analítica, Seguimiento y Atribución",
+        "p": "Visibilidad completa del embudo desde el primer clic hasta el cierre. Implementación de GA4, Tag Manager, paneles de Looker Studio y modelado de atribución.",
+        "features": [
+          { "name": "Implementación Completa GA4",   "desc": "Eventos, conversiones, audiencias y seguimiento de e-commerce correctamente configurados" },
+          { "name": "Configuración Tag Manager",     "desc": "Gestión de píxeles, etiquetado server-side y cumplimiento de consentimiento" },
+          { "name": "Paneles Looker Studio",        "desc": "Tableros de informes automatizados en vivo actualizados en tiempo real" },
+          { "name": "Atribución Multi-Touch",       "desc": "Entiende qué canales generan ingresos realmente, no solo clics" }
+        ],
+        "statVal": "100%",
+        "statLabel": "Precisión de Datos"
+      },
+      "3": {
+        "h3": "Diseño de Embudos y Optimización de Conversiones",
+        "p": "La mayoría de los embudos de PYMES pierden entre el 70 y el 90% del tráfico antes de la conversión. Audito todo el recorrido del cliente e implemento CRO que convierte visitantes en compradores.",
+        "features": [
+          { "name": "Auditoría Completa del Embudo", "desc": "Mapeo completo de cada punto de contacto y barrera de conversión" },
+          { "name": "Optimización de Landing Pages", "desc": "Pruebas de copy, diseño y CTA guiadas por mapas de calor y datos de sesión" },
+          { "name": "Sistemas de Retargeting",      "desc": "Secuencias multi-etapa en Meta, Google y email" },
+          { "name": "Flujos de Automatización Email", "desc": "Flujos de Klaviyo y Mailchimp con contenido personalizado por IA y timing óptimo" }
+        ],
+        "statVal": "+28%",
+        "statLabel": "Mejora CVR"
+      },
+      "4": {
+        "h3": "Go High Level (GHL) CRM y Automatización de Marketing",
+        "p": "Construyo todo tu pipeline de ventas y marketing dentro de GHL para llevar a un lead desde el primer contacto hasta el cierre, completamente automatizado.",
+        "features": [
+          { "name": "Construcción y Configuración GHL", "desc": "Pipelines, subcuentas, campos personalizados, roles de usuario y permisos" },
+          { "name": "Secuencias de Seguimiento IA",  "desc": "SMS, email y WhatsApp automatizados activados por el comportamiento del lead" },
+          { "name": "IA de Reservas y Citas",        "desc": "Embudos de reserva automática con confirmaciones, recordatorios y recuperación de no-shows" },
+          { "name": "Gestión de Reputación",        "desc": "Solicitudes automáticas de reseñas de Google activadas tras completar el servicio" }
+        ],
+        "statVal": "1.000+",
+        "statLabel": "Cuentas GHL"
+      },
+      "5": {
+        "h3": "Automatización de Procesos Empresariales",
+        "p": "Mapeo y automatizo el trabajo manual repetitivo dentro de tu negocio — desde informes internos hasta onboarding de clientes — usando Make.com, AppSheet y agentes de IA.",
+        "features": [
+          { "name": "Automatización Make.com",      "desc": "Flujos de trabajo multi-paso que conectan tus herramientas con automatización no-code" },
+          { "name": "Apps Personalizadas AppSheet", "desc": "Herramientas internas mobile-ready construidas para el flujo de trabajo exacto de tu equipo" },
+          { "name": "Flujos de Trabajo con Agentes IA", "desc": "Agentes de IA autónomos manejando investigación, redacción y tareas de decisión" },
+          { "name": "Automatización de Informes",   "desc": "Elimina la entrada de datos manual con paneles y alertas automatizados" }
+        ],
+        "statVal": "15–25",
+        "statLabel": "Horas Ahorradas/Semana"
+      },
+      "6": {
+        "h3": "Estrategia de Marketing IA y Hoja de Ruta",
+        "p": "Una hoja de ruta de marketing y automatización con IA de 90 días construida para tu negocio, objetivos y presupuesto específicos — con victorias rápidas primero y un sistema de capitalización a largo plazo.",
+        "features": [
+          { "name": "Auditoría IA Completa",        "desc": "Evalúa todo tu stack de marketing y operaciones en busca de oportunidades de IA" },
+          { "name": "Hoja de Ruta 90 Días",         "desc": "Plan priorizado con hitos semanales y requisitos de recursos" },
+          { "name": "Análisis Competitivo",         "desc": "Identifica dónde los competidores van por delante y cómo superarlos con IA" },
+          { "name": "Formación del Equipo",         "desc": "Capacita a tu equipo para mantener y ampliar los sistemas de IA a largo plazo" }
+        ],
+        "statVal": "90",
+        "statLabel": "Días de Plan"
+      }
+    }
+  },
+  "process": {
+    "tag": "Cómo Funciona",
+    "h2": "Un Camino Estructurado del Diagnóstico al <em>Crecimiento con IA</em>",
+    "steps": [
+      { "num": "01", "title": "Auditoría de Negocio e IA", "desc": "Revisión profunda de tu marketing, stack tecnológico y procesos para encontrar las oportunidades de IA de mayor impacto." },
+      { "num": "02", "title": "Estrategia y Arquitectura",  "desc": "Plano personalizado de marketing IA y automatización alineado con tus objetivos de ingresos y capacidad del equipo." },
+      { "num": "03", "title": "Construcción y Despliegue",  "desc": "Campañas, automatizaciones CRM y flujos de trabajo construidos y lanzados, completamente configurados e integrados." },
+      { "num": "04", "title": "Optimizar y Escalar",        "desc": "La IA prueba y reasigna continuamente. Informes semanales claros que muestran el impacto en ingresos, no métricas de vanidad." },
+      { "num": "05", "title": "Transferir y Capitalizar",   "desc": "Tu equipo está formado, los sistemas documentados, y tú posees la máquina para un crecimiento compuesto a largo plazo." },
+      { "num": "06", "title": "Medir e Informar",           "desc": "Revisiones mensuales de rendimiento con informes de ROI claros para que cada decisión esté respaldada por datos, no suposiciones." }
+    ]
+  },
+  "results": {
+    "tag": "Resultados de Clientes",
+    "h2": "Cifras Reales de <em>Campañas Reales</em>"
+  },
+  "automation": {
+    "tag": "Impacto de la Automatización IA",
+    "h2": "Automatizando el Trabajo <em>Dentro de Tu Empresa</em>",
+    "subtitle": "La automatización con IA elimina el trabajo manual en toda tu operación. Sistemas reales construidos para PYMES que ahorraron horas semanales y eliminaron errores costosos."
+  },
+  "beforeAfter": {
+    "tag": "Transformación Empresarial",
+    "h2": "Tu PYME, Antes y Después de la <em>IA</em>",
+    "subtitle": "Cómo es el cambio real cuando una PYME implementa marketing con IA y automatización juntos.",
+    "colMetric": "Métrica",
+    "colBefore": "Antes de la IA",
+    "colAfter": "Después de la IA",
+    "rows": [
+      { "metric": "Coste por Lead",              "before": "$40–$120",                 "after": "$1.23–$7.62" },
+      { "metric": "Volumen Mensual de Leads",    "before": "10–30 leads",              "after": "150–500+ leads" },
+      { "metric": "ROAS de Campaña",             "before": "0,8×–1,2×",               "after": "2,5×–3,2×" },
+      { "metric": "Velocidad de Seguimiento",    "before": "4–24 horas (manual)",      "after": "Instantáneo (completamente automático)" },
+      { "metric": "Horas de Operaciones/Semana", "before": "15–25 horas",              "after": "Solo 3–5 horas de revisión" },
+      { "metric": "Informes Internos",           "before": "4 h/semana entrada manual","after": "Cero. Totalmente automatizado." },
+      { "metric": "Previsibilidad de Ingresos",  "before": "Inconsistente, estacional","after": "Crecimiento mensual predecible" },
+      { "metric": "Posición Competitiva",        "before": "Rezagado frente a adoptantes de IA","after": "Ventaja de primer adoptante en IA" }
+    ]
+  },
+  "about": {
+    "tag": "La Persona Detrás de la Estrategia",
+    "h2": "Ali Johar — Tu <em>Socio de Crecimiento con IA</em>",
+    "photo2Alt": "Ali Johar — Acerca de",
+    "yearsExp": "Años de Experiencia",
+    "body1": "Soy Ali Johar, Especialista en Automatización de Marketing con IA con más de 10 años de experiencia trabajando con marcas en EE.UU., UK, EAU, Dinamarca y Canadá. Mi trabajo se encuentra en la intersección del marketing de rendimiento y la automatización inteligente.",
+    "body2": "He construido ecosistemas CRM en Go High Level para más de 1.000 ubicaciones de clínicas, gestionado más de 1.000 cuentas publicitarias en Google, Meta y TikTok, y diseñado automatización multicanal que funciona por email, SMS y WhatsApp. He liderado equipos de más de 20 especialistas y tengo el hábito de convertir datos brutos de rendimiento en estrategia que realmente mueve la aguja.",
+    "marketsTitle": "Mercados Atendidos",
+    "certsTitle": "Certificaciones",
+    "markets": [
+      { "flag": "🇺🇸", "label": "Estados Unidos" },
+      { "flag": "🇬🇧", "label": "Reino Unido" },
+      { "flag": "🇦🇪", "label": "EAU" },
+      { "flag": "🇩🇰", "label": "Dinamarca" },
+      { "flag": "🇵🇰", "label": "Canadá" },
+      { "flag": "🇲🇾", "label": "Malasia" }
+    ],
+    "certs": [
+      "Certificación Google Search Ads",
+      "Certificación Google Display Ads",
+      "Certificación Google Video Ads",
+      "Certificación Google Shopping",
+      "Fundamentos de Marketing Digital por Google",
+      "IA Generativa para Educadores por Google"
+    ]
+  },
+  "blogCarousel": {
+    "tag": "Últimas Perspectivas",
+    "h2": "Lo Último del <em>Blog</em>",
+    "readMore": "Leer artículo →",
+    "viewAll": "Ver todos los artículos →",
+    "empty": "Aún no hay artículos — vuelve pronto."
+  },
+  "booking": {
+    "tag": "Trabaja Conmigo",
+    "h2": "Reserva una <em>Llamada Estratégica</em> Gratuita",
+    "subtitle": "30 minutos. Sin pitch de ventas. Te vas con un plan claro.",
+    "step1Title": "Cuéntame sobre tu negocio",
+    "step2Title": "Elige un horario que te vaya bien",
+    "step3Title": "¡Reserva confirmada!",
+    "step3Body": "Revisa tu email para la invitación de calendario. Revisaré tus detalles antes de la llamada para que podamos ir directamente al grano.",
+    "fields": {
+      "name":    "Nombre Completo *",
+      "email":   "Correo Electrónico *",
+      "company": "Empresa / Negocio *",
+      "phone":   "Teléfono (opcional)",
+      "goal":    "Objetivo Principal *",
+      "message": "¿Algo más que deba saber?"
+    },
+    "placeholders": {
+      "name":    "Tu nombre completo",
+      "email":   "tu@empresa.com",
+      "company": "Nombre de tu empresa",
+      "phone":   "+60 xx xxxx xxxx",
+      "message": "Situación actual, desafíos, rango de presupuesto, plazos…"
+    },
+    "goalDefault": "Selecciona tu objetivo principal",
+    "goals": [
+      "Generar más leads cualificados con IA",
+      "Reducir el coste por lead / adquisición",
+      "Escalar publicidad de pago rentablemente (Google / Meta / TikTok)",
+      "Configurar analítica y atribución correctamente",
+      "Mejorar las tasas de conversión y el rendimiento del embudo",
+      "Construir sistema CRM GHL y automatización",
+      "Automatizar flujos de trabajo internos e informes",
+      "Construir una app AppSheet personalizada para mi equipo",
+      "Automatizar el seguimiento y la nutrición de leads",
+      "Estrategia combinada de Marketing IA + Automatización IA",
+      "Hoja de ruta de IA de 90 días para mi negocio"
+    ],
+    "cta": "Confirmar y Elegir Horario",
+    "ctaBusy": "Enviando…",
+    "errorRequired": "Por favor, rellena todos los campos obligatorios.",
+    "bullets": [
+      "Revisar tu marketing actual e identificar las mayores fugas",
+      "Mapear tus procesos internos listos para la automatización con IA",
+      "Mostrar exactamente qué es posible dentro de tu presupuesto y plazo",
+      "Darte una lista priorizada de victorias rápidas para empezar de inmediato",
+      "Sin obligación. Te vas con valor real de todas formas"
+    ],
+    "assurances": [
+      "Gratuito · Sin compromiso",
+      "Videollamada de 30 min",
+      "Estrategia real, no un pitch de ventas"
+    ]
+  },
+  "footer": {
+    "tagline": "Marketing IA y Automatización para PYMES. Publicidad de pago de precisión, automatización CRM y sistemas de IA que impulsan un crecimiento medible.",
+    "servicesTitle": "Servicios",
+    "linksTitle": "Enlaces Rápidos",
+    "contactTitle": "Contacto",
+    "services": [
+      "Publicidad IA",
+      "Analítica y Atribución",
+      "Automatización GHL",
+      "Automatización Empresarial",
+      "Estrategia de Crecimiento IA"
+    ],
+    "links": [
+      { "label": "Inicio",     "href": "/" },
+      { "label": "Resultados", "href": "#results" },
+      { "label": "Acerca de",  "href": "#about" },
+      { "label": "Blog",       "href": "/blogs" },
+      { "label": "Contacto",   "href": "#booking" }
+    ],
+    "copy": "Ali Johar © 2025",
+    "rights": "Todos los derechos reservados."
+  },
+  "blogs": {
+    "eyebrow": "✍ Escritura",
+    "title": "Ideas que merecen <em>compartirse</em>",
+    "subtitle": "Análisis profundos sobre marketing con IA, sistemas de automatización y las estrategias detrás del crecimiento empresarial real.",
+    "catAll": "Todos los Artículos",
+    "catArticle": "Artículos",
+    "catCase": "Casos de Estudio",
+    "catInsight": "Perspectivas",
+    "featuredLabel": "Artículo Destacado",
+    "readMore": "Leer artículo →",
+    "empty": {
+      "title": "Aún no hay artículos publicados",
+      "sub": "Vuelve pronto — artículos, casos de estudio y perspectivas están en camino."
+    },
+    "footer": {
+      "tagline": "Especialista en Marketing IA y Automatización — Kuala Lumpur"
+    }
+  },
+  "post": {
+    "notFound": {
+      "title": "Artículo no encontrado",
+      "sub": "Este artículo puede haberse movido o eliminado.",
+      "btn": "← Volver al Blog"
+    },
+    "readMore": "Leer artículo →",
+    "backLink": "← Volver a todos los artículos",
+    "minRead": "min de lectura"
+  },
+  "login": {
+    "title": "Acceso Admin",
+    "passwordLabel": "Contraseña",
+    "passwordPlaceholder": "Introduce la contraseña de admin",
+    "submit": "Iniciar Sesión",
+    "submitting": "Verificando…",
+    "errorTooMany": "Demasiados intentos. Espera e inténtalo de nuevo.",
+    "errorWrong": "Contraseña incorrecta.",
+    "errorNetwork": "Error de red. Inténtalo de nuevo."
+  },
+  "admin": {
+    "title": "Admin del Blog",
+    "newPost": "Nuevo Artículo",
+    "logout": "Cerrar Sesión",
+    "loading": "Cargando artículos…",
+    "noPosts": "Aún no hay artículos.",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "deleteConfirm": "¿Eliminar este artículo?",
+    "deleteError": "Error al eliminar.",
+    "networkError": "Error de red.",
+    "featured": "Destacado",
+    "published": "Publicado",
+    "draft": "Borrador"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "sub": "La página que buscas no existe o ha sido movida.",
+    "cta": "Volver al Inicio"
+  },
+  "langPrompt": {
+    "viewing": "Estás viendo esta página en Español.",
+    "switchToEn": "Cambiar a inglés",
+    "stay": "Continuar en Español",
+    "close": "Cerrar"
+  }
 }

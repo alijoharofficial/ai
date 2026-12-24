@@ -1,36 +1,31 @@
-import SectionHeader from '@/components/ui/SectionHeader'
+import { getTranslations } from 'next-intl/server'
 
-const STEPS = [
-  { num: '01', title: 'Business & AI Audit',       desc: 'Deep review of your marketing, tech stack, and processes to find the highest-impact AI opportunities.' },
-  { num: '02', title: 'Strategy & Architecture',   desc: 'Custom AI marketing and automation blueprint aligned to your revenue goals and team capacity.' },
-  { num: '03', title: 'Build & Deploy',            desc: 'Campaigns, CRM automations, and workflows built and launched, fully configured and integrated.' },
-  { num: '04', title: 'Optimize & Scale',          desc: 'AI continuously tests and reallocates. Clear weekly reports showing revenue impact, not vanity metrics.' },
-  { num: '05', title: 'Transfer & Compound',       desc: 'Your team is trained, systems documented, and you own the machine for long-term compounding growth.' },
-  { num: '06', title: 'Measure & Report',          desc: 'Monthly performance reviews with clear ROI reporting so every decision is backed by data, not guesswork.' },
-]
+export default async function Process() {
+  const t     = await getTranslations('process')
+  const steps = t.raw('steps') as Array<{ num: string; title: string; desc: string }>
 
-export default function Process() {
   return (
-    <section id="process" className="py-24 bg-[var(--bg2)]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeader
-          tag="How It Works"
-          h2="A Structured Path from Audit to AI-Powered Growth"
-        />
+    <section id="process" className="py-24 bg-[var(--section-alt)]">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+        <div className="text-center mb-14 reveal">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--surface-2)] text-[var(--accent)] text-xs font-medium mb-4">
+            {t('tag')}
+          </div>
+          <h2 className="font-serif" dangerouslySetInnerHTML={{ __html: t.raw('h2') }} />
+        </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {STEPS.map((step, i) => (
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {steps.map((step, i) => (
             <div
               key={step.num}
-              className="relative p-6 rounded-2xl border border-[var(--border)] bg-[var(--bg3)] hover:border-[var(--accent)]/40 transition-colors"
+              className="reveal card-lift bg-[var(--card-bg)] border border-[var(--card-border)] rounded-2xl p-7"
+              style={{ animationDelay: `${i * 0.07}s` }}
             >
-              <div className="text-4xl font-black text-[var(--accent)]/20 absolute top-4 right-6">{step.num}</div>
-              <div className="text-xs font-bold text-[var(--accent)] uppercase tracking-wider mb-3">{step.num}</div>
-              <h4 className="text-lg font-bold text-[var(--text)] mb-2">{step.title}</h4>
-              <p className="text-sm text-[var(--muted)] leading-relaxed">{step.desc}</p>
-              {i < STEPS.length - 1 && (
-                <div className="hidden lg:block absolute top-1/2 -right-3 w-6 h-px bg-[var(--border)]" />
-              )}
+              <div className="w-10 h-10 rounded-xl bg-[var(--accent-soft)] flex items-center justify-center text-[var(--accent)] font-bold font-serif text-lg mb-4">
+                {step.num}
+              </div>
+              <h3 className="font-semibold font-serif text-[var(--text)] mb-2">{step.title}</h3>
+              <p className="text-sm text-[var(--text-muted)] leading-relaxed">{step.desc}</p>
             </div>
           ))}
         </div>

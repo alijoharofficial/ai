@@ -1,41 +1,367 @@
 {
-  "lang": "en",
-  "nav.brand": "Ali Johar",
-  "nav.back": "← Back to Portfolio",
-  "nav.backBlogs": "← All Posts",
-  "nav.theme.dark": "Dark",
-  "nav.theme.light": "Light",
-  "nav.theme.system": "System",
-
-  "blogs.eyebrow": "✍ Writing",
-  "blogs.title": "Ideas worth <em>sharing</em>",
-  "blogs.subtitle": "Deep dives on AI marketing, automation systems, and the strategies behind real business growth.",
-  "blogs.catAll": "All Posts",
-  "blogs.catArticle": "Articles",
-  "blogs.catCase": "Case Studies",
-  "blogs.catInsight": "Insights",
-  "blogs.featuredLabel": "Featured Post",
-  "blogs.readMore": "Read article →",
-  "blogs.sectionAll": "All Posts",
-  "blogs.sectionArticle": "Articles",
-  "blogs.sectionCase": "Case Studies",
-  "blogs.sectionInsight": "Insights",
-  "blogs.empty.title": "No posts published yet",
-  "blogs.empty.sub": "Check back soon — articles, case studies and insights are on the way.",
-  "blogs.footer.tagline": "AI Marketing &amp; Automation Specialist — Kuala Lumpur",
-
-  "post.notFound.title": "Post not found",
-  "post.notFound.sub": "This post may have moved or been removed.",
-  "post.notFound.btn": "← Back to Blog",
-  "post.readMore": "Read article →",
-  "post.backLink": "← Back to all posts",
-  "post.minRead": "min read",
-
-  "index.navBlog": "Blog",
-  "index.navContact": "Contact",
-  "index.hero.eyebrow": "AI Marketing & Automation Specialist",
-  "index.hero.cta1": "View My Work",
-  "index.hero.cta2": "Get in Touch",
-  "index.footer.copy": "Ali Johar © 2025",
-  "index.footer.tagline": "AI Marketing & Automation Specialist — Kuala Lumpur"
+  "meta": {
+    "home": {
+      "title": "Ali Johar — AI Marketing & Automation Consultant | Kuala Lumpur",
+      "description": "AI-powered marketing systems that cut CPL, grow leads and maximise ROAS. Based in Kuala Lumpur. Book a free strategy call."
+    },
+    "blogs": {
+      "title": "Blog — Ali Johar",
+      "description": "AI marketing, automation, and growth insights from Ali Johar."
+    },
+    "login": {
+      "title": "Admin Login — Ali Johar"
+    }
+  },
+  "nav": {
+    "brand": "Ali Johar",
+    "services": "Services",
+    "results": "Results",
+    "automation": "AI Automation",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact",
+    "cta": "Free Consultation",
+    "back": "← Back to Portfolio",
+    "backBlogs": "← All Posts",
+    "theme": {
+      "dark": "Dark",
+      "light": "Light",
+      "system": "System",
+      "toggle": "Toggle theme"
+    },
+    "menu": "Menu",
+    "close": "Close menu"
+  },
+  "hero": {
+    "eyebrow": "AI Marketing & Automation Consultant · Kuala Lumpur",
+    "h1": "I Help Businesses Grow with <em>AI Marketing and Smarter Automation</em>",
+    "body": "Whether you need sharper paid media, smarter lead generation, or a full automation system built from the ground up, I help growing businesses run more efficiently and spend less to acquire more customers. You don't need an enterprise budget to get enterprise results.",
+    "cta1": "Book Free Consultation",
+    "cta2": "View Results",
+    "available": "Available for Projects",
+    "photoAlt": "Ali Johar — AI Marketing Consultant",
+    "stats": {
+      "experience": { "val": "10 +",   "label": "Years Experience", "sub": "Marketing & Automation" },
+      "roas":       { "val": "20 ×",   "label": "ROAS",             "sub": "Curl by M · Sweden" },
+      "cpl":        { "val": "$1.23",  "label": "Cost per Lead",    "sub": "Build-A-Bear · Sweden" },
+      "leads":      { "val": "500 +",  "label": "Leads in 30 Days", "sub": "The Joint · USA" }
+    }
+  },
+  "marquee": {
+    "ariaLabel": "Skills ticker",
+    "items": [
+      "Meta Ads",
+      "Google Ads",
+      "TikTok Ads",
+      "LinkedIn Ads",
+      "AI Marketing",
+      "Marketing Automation",
+      "Go High Level",
+      "CRM Systems",
+      "Analytics & Attribution",
+      "Conversion Rate Optimisation",
+      "AI Strategy",
+      "Business Automation",
+      "AppSheet",
+      "Looker Studio",
+      "Make.com"
+    ]
+  },
+  "services": {
+    "tag": "What I Do",
+    "h2": "Services Built Around <em>Real Business Growth</em>",
+    "tabs": {
+      "1": "AI Paid Media",
+      "2": "Analytics",
+      "3": "Funnel & CRO",
+      "4": "GHL Automation",
+      "5": "Business Automation",
+      "6": "AI Strategy"
+    },
+    "panels": {
+      "1": {
+        "h3": "AI-Powered Paid Media Management",
+        "p": "Campaigns on Google, Meta, TikTok and LinkedIn managed by AI with smart bidding, dynamic audiences, and automated creative optimisation.",
+        "features": [
+          { "name": "Smart Audience Targeting",  "desc": "AI-layered intent signals, lookalike expansion, and behavioral exclusions" },
+          { "name": "Automated A/B Testing",     "desc": "100+ creative variants tested simultaneously with AI-driven winners" },
+          { "name": "Dynamic Budget Allocation", "desc": "Real-time reallocation from underperformers to top-ROAS campaigns" },
+          { "name": "Performance Reporting",     "desc": "Weekly Looker Studio dashboards with clear numbers and no jargon" }
+        ],
+        "statVal": "20×",
+        "statLabel": "ROAS"
+      },
+      "2": {
+        "h3": "Analytics, Tracking & Attribution",
+        "p": "Full-funnel visibility from first click to closed deal. GA4 implementation, Tag Manager, Looker Studio dashboards, and attribution modelling.",
+        "features": [
+          { "name": "GA4 Full Implementation",  "desc": "Events, conversions, audiences, and ecommerce tracking configured correctly" },
+          { "name": "Tag Manager Setup",        "desc": "Pixel management, server-side tagging, and consent compliance" },
+          { "name": "Looker Studio Dashboards", "desc": "Live automated reporting boards refreshed in real time" },
+          { "name": "Multi-Touch Attribution",  "desc": "Understand which channels actually drive revenue, not just clicks" }
+        ],
+        "statVal": "100%",
+        "statLabel": "Data Accuracy"
+      },
+      "3": {
+        "h3": "Funnel Design & Conversion Rate Optimization",
+        "p": "Most SME funnels lose 70–90% of traffic before conversion. I audit your entire customer journey and implement CRO that turns visitors into buyers.",
+        "features": [
+          { "name": "Full Funnel Audit",         "desc": "Complete mapping of every customer touchpoint and conversion barrier" },
+          { "name": "Landing Page Optimization", "desc": "Copy, layout, and CTA testing guided by heatmap and session data" },
+          { "name": "Retargeting Systems",       "desc": "Multi-stage sequences across Meta, Google, and email" },
+          { "name": "Email Automation Flows",    "desc": "Klaviyo and Mailchimp flows with AI-personalized content and timing" }
+        ],
+        "statVal": "+28%",
+        "statLabel": "CVR Improvement"
+      },
+      "4": {
+        "h3": "Go High Level (GHL) CRM & Marketing Automation",
+        "p": "I build your entire sales and marketing pipeline inside GHL that takes a lead from first contact to closed deal, fully automated.",
+        "features": [
+          { "name": "GHL Full Build & Setup",    "desc": "Pipelines, sub-accounts, custom fields, user roles and permissions" },
+          { "name": "AI Follow-Up Sequences",    "desc": "Automated SMS, email, and WhatsApp triggered by lead behavior" },
+          { "name": "Booking & Appointment AI",  "desc": "Auto-booking funnels with confirmations, reminders, and no-show recovery" },
+          { "name": "Reputation Management",     "desc": "Automated Google review requests triggered post-service completion" }
+        ],
+        "statVal": "1,000+",
+        "statLabel": "GHL Accounts"
+      },
+      "5": {
+        "h3": "Business Process Automation",
+        "p": "I map and automate the repetitive manual work inside your business — from internal reporting to client onboarding — using Make.com, AppSheet, and AI agents.",
+        "features": [
+          { "name": "Make.com Automation",       "desc": "Multi-step workflows connecting your tools with no-code automation" },
+          { "name": "AppSheet Custom Apps",      "desc": "Mobile-ready internal tools built for your team's exact workflow" },
+          { "name": "AI Agent Workflows",        "desc": "Autonomous AI agents handling research, writing, and decision tasks" },
+          { "name": "Reporting Automation",      "desc": "Eliminate manual data entry with automated dashboards and alerts" }
+        ],
+        "statVal": "15–25",
+        "statLabel": "Hours Saved/Week"
+      },
+      "6": {
+        "h3": "AI Marketing Strategy & Roadmap",
+        "p": "A 90-day AI marketing and automation roadmap built for your specific business, goals, and budget — with quick wins first and a long-term compounding system.",
+        "features": [
+          { "name": "Full AI Audit",             "desc": "Assess your entire marketing and operations stack for AI opportunities" },
+          { "name": "90-Day Roadmap",            "desc": "Prioritised plan with week-by-week milestones and resource requirements" },
+          { "name": "Competitive Analysis",      "desc": "Identify where competitors are ahead and how to leapfrog them with AI" },
+          { "name": "Team Training",             "desc": "Upskill your team to maintain and expand AI systems long-term" }
+        ],
+        "statVal": "90",
+        "statLabel": "Day Blueprint"
+      }
+    }
+  },
+  "process": {
+    "tag": "How It Works",
+    "h2": "A Structured Path from Audit to <em>AI-Powered Growth</em>",
+    "steps": [
+      { "num": "01", "title": "Business & AI Audit",     "desc": "Deep review of your marketing, tech stack, and processes to find the highest-impact AI opportunities." },
+      { "num": "02", "title": "Strategy & Architecture", "desc": "Custom AI marketing and automation blueprint aligned to your revenue goals and team capacity." },
+      { "num": "03", "title": "Build & Deploy",          "desc": "Campaigns, CRM automations, and workflows built and launched, fully configured and integrated." },
+      { "num": "04", "title": "Optimize & Scale",        "desc": "AI continuously tests and reallocates. Clear weekly reports showing revenue impact, not vanity metrics." },
+      { "num": "05", "title": "Transfer & Compound",     "desc": "Your team is trained, systems documented, and you own the machine for long-term compounding growth." },
+      { "num": "06", "title": "Measure & Report",        "desc": "Monthly performance reviews with clear ROI reporting so every decision is backed by data, not guesswork." }
+    ]
+  },
+  "results": {
+    "tag": "Client Results",
+    "h2": "Real Numbers from <em>Real Campaigns</em>"
+  },
+  "automation": {
+    "tag": "AI Automation Impact",
+    "h2": "Automating the Work <em>Inside Your Business</em>",
+    "subtitle": "AI automation eliminates manual work across your entire operation. Real systems built for SMEs that saved hours weekly and eliminated costly errors."
+  },
+  "beforeAfter": {
+    "tag": "Business Transformation",
+    "h2": "Your SME, Before & After <em>AI</em>",
+    "subtitle": "What the real shift looks like when an SME implements AI marketing and automation together.",
+    "colMetric": "Metric",
+    "colBefore": "Before AI",
+    "colAfter": "After AI",
+    "rows": [
+      { "metric": "Cost per Lead",            "before": "$40–$120",                  "after": "$1.23–$7.62" },
+      { "metric": "Monthly Lead Volume",      "before": "10–30 leads",               "after": "150–500+ leads" },
+      { "metric": "Campaign ROAS",            "before": "0.8×–1.2×",                 "after": "2.5×–3.2×" },
+      { "metric": "Lead Follow-up Speed",     "before": "4–24 hours (manual)",       "after": "Instant (fully automated)" },
+      { "metric": "Marketing Ops Hours/Week", "before": "15–25 hours",               "after": "3–5 hours review only" },
+      { "metric": "Internal Reporting",       "before": "4 hrs/week manual entry",   "after": "Zero. Fully automated." },
+      { "metric": "Revenue Predictability",   "before": "Inconsistent, seasonal",    "after": "Predictable monthly growth" },
+      { "metric": "Competitive Position",     "before": "Falling behind AI adopters","after": "First-mover AI advantage" }
+    ]
+  },
+  "about": {
+    "tag": "The Person Behind the Strategy",
+    "h2": "Ali Johar — Your <em>AI Growth Partner</em>",
+    "photo2Alt": "Ali Johar — About",
+    "yearsExp": "Years Experience",
+    "body1": "I'm Ali Johar, an AI Marketing Automation Specialist with over 10 years of experience working with brands across the US, UK, UAE, Denmark, and Canada. My work sits at the crossroads of performance marketing and intelligent automation.",
+    "body2": "I've built CRM ecosystems in Go High Level for over 1,000 clinic locations, managed more than 1,000 ad accounts across Google, Meta, and TikTok, and designed multi-channel automation that runs across email, SMS, and WhatsApp. I've led teams of over 20 specialists and have a habit of turning raw performance data into strategy that actually moves the needle.",
+    "marketsTitle": "Markets Served",
+    "certsTitle": "Certifications",
+    "markets": [
+      { "flag": "🇺🇸", "label": "United States" },
+      { "flag": "🇬🇧", "label": "United Kingdom" },
+      { "flag": "🇦🇪", "label": "UAE" },
+      { "flag": "🇩🇰", "label": "Denmark" },
+      { "flag": "🇵🇰", "label": "Canada" },
+      { "flag": "🇲🇾", "label": "Malaysia" }
+    ],
+    "certs": [
+      "Google Search Ads Certified",
+      "Google Display Ads Certified",
+      "Google Video Ads Certified",
+      "Google Shopping Certified",
+      "Fundamentals of Digital Marketing by Google",
+      "Generative AI for Educators by Google"
+    ]
+  },
+  "blogCarousel": {
+    "tag": "Latest Insights",
+    "h2": "Latest from the <em>Blog</em>",
+    "readMore": "Read article →",
+    "viewAll": "View all posts →",
+    "empty": "No posts yet — check back soon."
+  },
+  "booking": {
+    "tag": "Work With Me",
+    "h2": "Book a Free <em>Strategy Call</em>",
+    "subtitle": "30 minutes. No sales pitch. Walk away with a clear plan.",
+    "step1Title": "Tell me about your business",
+    "step2Title": "Pick a time that works",
+    "step3Title": "You're booked!",
+    "step3Body": "Check your email for the calendar invite. I'll review your details before we speak so we can hit the ground running.",
+    "fields": {
+      "name":    "Full Name *",
+      "email":   "Email Address *",
+      "company": "Company / Business *",
+      "phone":   "Phone (optional)",
+      "goal":    "Primary Goal *",
+      "message": "Anything else I should know?"
+    },
+    "placeholders": {
+      "name":    "Your full name",
+      "email":   "you@company.com",
+      "company": "Your company name",
+      "phone":   "+60 xx xxxx xxxx",
+      "message": "Current situation, challenges, budget range, timeline…"
+    },
+    "goalDefault": "Select your primary goal",
+    "goals": [
+      "Generate more qualified leads with AI",
+      "Reduce cost per lead / acquisition",
+      "Scale paid ads profitably (Google / Meta / TikTok)",
+      "Set up analytics and attribution properly",
+      "Improve conversion rates and funnel performance",
+      "Build GHL CRM and automation system",
+      "Automate internal workflows and reporting",
+      "Build a custom AppSheet app for my team",
+      "Automate lead follow-up and nurturing",
+      "AI Marketing + AI Automation combined strategy",
+      "90-day AI roadmap for my business"
+    ],
+    "cta": "Confirm & Pick a Time",
+    "ctaBusy": "Sending…",
+    "errorRequired": "Please fill all required fields.",
+    "bullets": [
+      "Review your current marketing and identify the biggest leaks",
+      "Map your internal processes ready for AI automation",
+      "Show exactly what's possible within your budget and timeline",
+      "Give you a prioritized list of quick wins to start immediately",
+      "No obligation. You walk away with real value either way"
+    ],
+    "assurances": [
+      "Free · No commitment",
+      "30 min video call",
+      "Real strategy, not a sales pitch"
+    ]
+  },
+  "footer": {
+    "tagline": "AI Marketing & Automation for SMEs. Precision paid media, CRM automation & AI systems that drive measurable growth.",
+    "servicesTitle": "Services",
+    "linksTitle": "Quick Links",
+    "contactTitle": "Contact",
+    "services": [
+      "AI Paid Media",
+      "Analytics & Attribution",
+      "GHL Automation",
+      "Business Automation",
+      "AI Growth Strategy"
+    ],
+    "links": [
+      { "label": "Home",    "href": "/" },
+      { "label": "Results", "href": "#results" },
+      { "label": "About",   "href": "#about" },
+      { "label": "Blog",    "href": "/blogs" },
+      { "label": "Contact", "href": "#booking" }
+    ],
+    "copy": "Ali Johar © 2025",
+    "rights": "All rights reserved."
+  },
+  "blogs": {
+    "eyebrow": "✍ Writing",
+    "title": "Ideas worth <em>sharing</em>",
+    "subtitle": "Deep dives on AI marketing, automation systems, and the strategies behind real business growth.",
+    "catAll": "All Posts",
+    "catArticle": "Articles",
+    "catCase": "Case Studies",
+    "catInsight": "Insights",
+    "featuredLabel": "Featured Post",
+    "readMore": "Read article →",
+    "empty": {
+      "title": "No posts published yet",
+      "sub": "Check back soon — articles, case studies and insights are on the way."
+    },
+    "footer": {
+      "tagline": "AI Marketing & Automation Specialist — Kuala Lumpur"
+    }
+  },
+  "post": {
+    "notFound": {
+      "title": "Post not found",
+      "sub": "This post may have moved or been removed.",
+      "btn": "← Back to Blog"
+    },
+    "readMore": "Read article →",
+    "backLink": "← Back to all posts",
+    "minRead": "min read"
+  },
+  "login": {
+    "title": "Admin Login",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter admin password",
+    "submit": "Sign In",
+    "submitting": "Verifying…",
+    "errorTooMany": "Too many attempts. Please wait and try again.",
+    "errorWrong": "Incorrect password.",
+    "errorNetwork": "Network error. Please try again."
+  },
+  "admin": {
+    "title": "Blog Admin",
+    "newPost": "New Post",
+    "logout": "Logout",
+    "loading": "Loading posts…",
+    "noPosts": "No posts yet.",
+    "delete": "Delete",
+    "edit": "Edit",
+    "deleteConfirm": "Delete this post?",
+    "deleteError": "Delete failed.",
+    "networkError": "Network error.",
+    "featured": "Featured",
+    "published": "Published",
+    "draft": "Draft"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "sub": "The page you're looking for doesn't exist or has been moved.",
+    "cta": "Back to Home"
+  },
+  "langPrompt": {
+    "viewing": "Viewing in {lang} — prefer English?",
+    "switchToEn": "Switch to English",
+    "stay": "Stay in {lang}",
+    "close": "Close"
+  }
 }

@@ -1,5 +1,5 @@
 import { NextIntlClientProvider } from 'next-intl'
-import { getMessages, getLocale } from 'next-intl/server'
+import { getMessages } from 'next-intl/server'
 import { notFound } from 'next/navigation'
 import { routing } from '@/i18n/routing'
 import type { Metadata } from 'next'
@@ -15,15 +15,15 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params
-  const isRtl = locale === 'ar'
   return {
     alternates: {
       languages: {
-        en: 'https://alijohar.work',
-        zh: 'https://alijohar.work/zh',
-        es: 'https://alijohar.work/es',
-        ar: 'https://alijohar.work/ar',
-        fr: 'https://alijohar.work/fr',
+        en:   'https://alijohar.work',
+        zh:   'https://alijohar.work/zh',
+        es:   'https://alijohar.work/es',
+        ar:   'https://alijohar.work/ar',
+        fr:   'https://alijohar.work/fr',
+        ms:   'https://alijohar.work/ms',
       },
     },
   }
@@ -41,7 +41,8 @@ export default async function LocaleLayout({ children, params }: Props) {
 
   return (
     <NextIntlClientProvider messages={messages}>
-      <div lang={locale} dir={isRtl ? 'rtl' : 'ltr'}>
+      {/* lang/dir injected on <html> via script — this wrapper handles layout only */}
+      <div id="locale-root" lang={locale} dir={isRtl ? 'rtl' : 'ltr'} style={{ display: 'contents' }}>
         {children}
       </div>
     </NextIntlClientProvider>

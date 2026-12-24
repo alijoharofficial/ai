@@ -1,41 +1,367 @@
 {
-  "lang": "zh",
-  "nav.brand": "Ali Johar",
-  "nav.back": "← 返回作品集",
-  "nav.backBlogs": "← 所有文章",
-  "nav.theme.dark": "深色",
-  "nav.theme.light": "浅色",
-  "nav.theme.system": "跟随系统",
-
-  "blogs.eyebrow": "✍ 写作",
-  "blogs.title": "值得<em>分享</em>的想法",
-  "blogs.subtitle": "深入探讨 AI 营销、自动化系统以及真实业务增长背后的策略。",
-  "blogs.catAll": "全部文章",
-  "blogs.catArticle": "文章",
-  "blogs.catCase": "案例研究",
-  "blogs.catInsight": "洞见",
-  "blogs.featuredLabel": "精选文章",
-  "blogs.readMore": "阅读文章 →",
-  "blogs.sectionAll": "全部文章",
-  "blogs.sectionArticle": "文章",
-  "blogs.sectionCase": "案例研究",
-  "blogs.sectionInsight": "洞见",
-  "blogs.empty.title": "暂无发布文章",
-  "blogs.empty.sub": "请稍后查看——文章、案例研究和洞见即将发布。",
-  "blogs.footer.tagline": "AI 营销与自动化专家 — Kuala Lumpur",
-
-  "post.notFound.title": "文章未找到",
-  "post.notFound.sub": "该文章可能已被移动或删除。",
-  "post.notFound.btn": "← 返回博客",
-  "post.readMore": "阅读文章 →",
-  "post.backLink": "← 返回所有文章",
-  "post.minRead": "分钟阅读",
-
-  "index.navBlog": "博客",
-  "index.navContact": "联系",
-  "index.hero.eyebrow": "AI 营销与自动化专家",
-  "index.hero.cta1": "查看我的作品",
-  "index.hero.cta2": "联系我",
-  "index.footer.copy": "Ali Johar © 2025",
-  "index.footer.tagline": "AI 营销与自动化专家 — Kuala Lumpur"
+  "meta": {
+    "home": {
+      "title": "Ali Johar — AI营销与自动化顾问 | 吉隆坡",
+      "description": "AI驱动的营销系统，降低获客成本，增加潜在客户，最大化广告投资回报。总部位于吉隆坡。预约免费策略咨询。"
+    },
+    "blogs": {
+      "title": "博客 — Ali Johar",
+      "description": "来自Ali Johar关于AI营销、自动化和增长的洞见。"
+    },
+    "login": {
+      "title": "管理员登录 — Ali Johar"
+    }
+  },
+  "nav": {
+    "brand": "Ali Johar",
+    "services": "服务",
+    "results": "成果",
+    "automation": "AI自动化",
+    "about": "关于",
+    "blog": "博客",
+    "contact": "联系",
+    "cta": "免费咨询",
+    "back": "← 返回作品集",
+    "backBlogs": "← 所有文章",
+    "theme": {
+      "dark": "深色",
+      "light": "浅色",
+      "system": "系统",
+      "toggle": "切换主题"
+    },
+    "menu": "菜单",
+    "close": "关闭菜单"
+  },
+  "hero": {
+    "eyebrow": "AI营销与自动化顾问 · 吉隆坡",
+    "h1": "我帮助企业通过<em>AI营销和更智能的自动化</em>实现增长",
+    "body": "无论您需要更精准的付费广告、更智能的潜在客户生成，还是从零开始构建完整的自动化系统，我都能帮助成长型企业提高运营效率，以更低成本获取更多客户。您不需要企业级预算就能获得企业级成果。",
+    "cta1": "预约免费咨询",
+    "cta2": "查看成果",
+    "available": "接受项目",
+    "photoAlt": "Ali Johar — AI营销顾问",
+    "stats": {
+      "experience": { "val": "10+",    "label": "年经验",        "sub": "营销与自动化" },
+      "roas":       { "val": "20×",    "label": "广告投资回报",  "sub": "Curl by M · 瑞典" },
+      "cpl":        { "val": "$1.23",  "label": "每个潜在客户成本", "sub": "Build-A-Bear · 瑞典" },
+      "leads":      { "val": "500+",   "label": "30天潜在客户",  "sub": "The Joint · 美国" }
+    }
+  },
+  "marquee": {
+    "ariaLabel": "技能展示",
+    "items": [
+      "Meta广告",
+      "Google广告",
+      "TikTok广告",
+      "LinkedIn广告",
+      "AI营销",
+      "营销自动化",
+      "Go High Level",
+      "CRM系统",
+      "数据分析与归因",
+      "转化率优化",
+      "AI战略",
+      "业务自动化",
+      "AppSheet",
+      "Looker Studio",
+      "Make.com"
+    ]
+  },
+  "services": {
+    "tag": "我的服务",
+    "h2": "为<em>真实业务增长</em>打造的服务",
+    "tabs": {
+      "1": "AI付费广告",
+      "2": "数据分析",
+      "3": "漏斗与CRO",
+      "4": "GHL自动化",
+      "5": "业务自动化",
+      "6": "AI战略"
+    },
+    "panels": {
+      "1": {
+        "h3": "AI驱动的付费广告管理",
+        "p": "在Google、Meta、TikTok和LinkedIn上运行由AI管理的广告活动，配备智能出价、动态受众和自动创意优化。",
+        "features": [
+          { "name": "智能受众定位",     "desc": "AI多层次意图信号、相似受众扩展和行为排除" },
+          { "name": "自动化A/B测试",    "desc": "同时测试100+种创意变体，AI驱动筛选胜出方案" },
+          { "name": "动态预算分配",     "desc": "从低效活动到高ROAS活动的实时重新分配" },
+          { "name": "绩效报告",        "desc": "每周Looker Studio仪表板，数字清晰无术语" }
+        ],
+        "statVal": "20×",
+        "statLabel": "广告投资回报"
+      },
+      "2": {
+        "h3": "数据分析、追踪与归因",
+        "p": "从第一次点击到成交的全漏斗可见性。GA4实施、Tag Manager、Looker Studio仪表板和归因建模。",
+        "features": [
+          { "name": "GA4完整实施",     "desc": "事件、转化、受众和电商跟踪正确配置" },
+          { "name": "Tag Manager设置", "desc": "像素管理、服务器端标记和同意合规" },
+          { "name": "Looker Studio仪表板", "desc": "实时自动更新的报告板" },
+          { "name": "多触点归因",      "desc": "了解哪些渠道真正驱动收入，而不仅仅是点击" }
+        ],
+        "statVal": "100%",
+        "statLabel": "数据准确性"
+      },
+      "3": {
+        "h3": "漏斗设计与转化率优化",
+        "p": "大多数中小企业漏斗在转化前流失70-90%的流量。我审计您的整个客户旅程并实施将访客转化为买家的CRO。",
+        "features": [
+          { "name": "完整漏斗审计",     "desc": "每个客户接触点和转化障碍的完整映射" },
+          { "name": "着陆页优化",      "desc": "由热图和会话数据指导的文案、布局和CTA测试" },
+          { "name": "再营销系统",      "desc": "跨Meta、Google和电子邮件的多阶段序列" },
+          { "name": "邮件自动化流程",  "desc": "具有AI个性化内容和时机的Klaviyo和Mailchimp流程" }
+        ],
+        "statVal": "+28%",
+        "statLabel": "CVR提升"
+      },
+      "4": {
+        "h3": "Go High Level (GHL) CRM与营销自动化",
+        "p": "我在GHL内构建您的整个销售和营销管道，将潜在客户从首次接触到成交全程自动化。",
+        "features": [
+          { "name": "GHL完整构建与设置", "desc": "管道、子账户、自定义字段、用户角色和权限" },
+          { "name": "AI跟进序列",       "desc": "由潜在客户行为触发的自动短信、电子邮件和WhatsApp" },
+          { "name": "预约与AI助手",     "desc": "具有确认、提醒和未出席恢复的自动预约漏斗" },
+          { "name": "声誉管理",        "desc": "服务完成后触发的自动Google评论请求" }
+        ],
+        "statVal": "1,000+",
+        "statLabel": "GHL账户"
+      },
+      "5": {
+        "h3": "业务流程自动化",
+        "p": "我使用Make.com、AppSheet和AI代理映射并自动化您业务中重复的手动工作——从内部报告到客户入职。",
+        "features": [
+          { "name": "Make.com自动化",   "desc": "连接您工具的多步骤工作流程，无代码自动化" },
+          { "name": "AppSheet定制应用", "desc": "为团队精确工作流程构建的移动就绪内部工具" },
+          { "name": "AI代理工作流程",  "desc": "处理研究、写作和决策任务的自主AI代理" },
+          { "name": "报告自动化",      "desc": "通过自动化仪表板和警报消除手动数据输入" }
+        ],
+        "statVal": "15–25",
+        "statLabel": "节省时间/周"
+      },
+      "6": {
+        "h3": "AI营销战略与路线图",
+        "p": "为您的特定业务、目标和预算量身定制的90天AI营销和自动化路线图——快速见效优先，长期复利系统随后。",
+        "features": [
+          { "name": "完整AI审计",      "desc": "评估整个营销和运营工具栈的AI机会" },
+          { "name": "90天路线图",      "desc": "按周里程碑和资源需求排序的优先计划" },
+          { "name": "竞争分析",       "desc": "识别竞争对手领先之处以及如何用AI超越他们" },
+          { "name": "团队培训",       "desc": "提升团队技能，长期维护和扩展AI系统" }
+        ],
+        "statVal": "90",
+        "statLabel": "天蓝图"
+      }
+    }
+  },
+  "process": {
+    "tag": "运作方式",
+    "h2": "从审计到<em>AI驱动增长</em>的结构化路径",
+    "steps": [
+      { "num": "01", "title": "业务与AI审计",   "desc": "深度审查您的营销、技术栈和流程，找出最高影响的AI机会。" },
+      { "num": "02", "title": "战略与架构",     "desc": "与您的收入目标和团队能力对齐的定制AI营销和自动化蓝图。" },
+      { "num": "03", "title": "构建与部署",     "desc": "广告活动、CRM自动化和工作流程构建并启动，完全配置和集成。" },
+      { "num": "04", "title": "优化与扩展",     "desc": "AI持续测试和重新分配。清晰的周报展示收入影响，而非虚荣指标。" },
+      { "num": "05", "title": "交接与复利",     "desc": "您的团队经过培训，系统已记录在案，您拥有长期复利增长的机器。" },
+      { "num": "06", "title": "衡量与报告",     "desc": "每月绩效审查，清晰的ROI报告，确保每个决策都有数据支持，而非猜测。" }
+    ]
+  },
+  "results": {
+    "tag": "客户成果",
+    "h2": "来自<em>真实活动</em>的真实数字"
+  },
+  "automation": {
+    "tag": "AI自动化影响",
+    "h2": "自动化<em>业务内部</em>的工作",
+    "subtitle": "AI自动化消除整个运营中的手动工作。为中小企业构建的真实系统每周节省数小时并消除代价高昂的错误。"
+  },
+  "beforeAfter": {
+    "tag": "业务转型",
+    "h2": "您的中小企业，AI前后<em>对比</em>",
+    "subtitle": "当中小企业同时实施AI营销和自动化时真正的转变是什么样的。",
+    "colMetric": "指标",
+    "colBefore": "AI之前",
+    "colAfter": "AI之后",
+    "rows": [
+      { "metric": "每个潜在客户成本",   "before": "$40–$120",           "after": "$1.23–$7.62" },
+      { "metric": "月度潜在客户量",     "before": "10–30个潜在客户",    "after": "150–500+个潜在客户" },
+      { "metric": "活动广告投资回报",   "before": "0.8×–1.2×",          "after": "2.5×–3.2×" },
+      { "metric": "潜在客户跟进速度",   "before": "4–24小时（手动）",    "after": "即时（全自动）" },
+      { "metric": "营销运营时间/周",    "before": "15–25小时",           "after": "仅3–5小时审查" },
+      { "metric": "内部报告",          "before": "每周4小时手动录入",   "after": "零。全自动。" },
+      { "metric": "收入可预测性",      "before": "不稳定，季节性",      "after": "可预测的月度增长" },
+      { "metric": "竞争定位",         "before": "落后于AI采用者",      "after": "AI先行者优势" }
+    ]
+  },
+  "about": {
+    "tag": "战略背后的人",
+    "h2": "Ali Johar — 您的<em>AI增长伙伴</em>",
+    "photo2Alt": "Ali Johar — 关于",
+    "yearsExp": "年经验",
+    "body1": "我是Ali Johar，AI营销自动化专家，拥有超过10年与美国、英国、阿联酋、丹麦和加拿大品牌合作的经验。我的工作处于效果营销与智能自动化的交叉点。",
+    "body2": "我在Go High Level为1,000多个诊所地点构建了CRM生态系统，管理了Google、Meta和TikTok上的1,000多个广告账户，并设计了跨电子邮件、短信和WhatsApp运行的多渠道自动化。我带领过20多位专家团队，擅长将原始绩效数据转化为真正推动变革的策略。",
+    "marketsTitle": "服务市场",
+    "certsTitle": "认证",
+    "markets": [
+      { "flag": "🇺🇸", "label": "美国" },
+      { "flag": "🇬🇧", "label": "英国" },
+      { "flag": "🇦🇪", "label": "阿联酋" },
+      { "flag": "🇩🇰", "label": "丹麦" },
+      { "flag": "🇵🇰", "label": "加拿大" },
+      { "flag": "🇲🇾", "label": "马来西亚" }
+    ],
+    "certs": [
+      "Google搜索广告认证",
+      "Google展示广告认证",
+      "Google视频广告认证",
+      "Google购物广告认证",
+      "Google数字营销基础",
+      "Google生成式AI教育认证"
+    ]
+  },
+  "blogCarousel": {
+    "tag": "最新洞见",
+    "h2": "博客<em>最新文章</em>",
+    "readMore": "阅读文章 →",
+    "viewAll": "查看全部文章 →",
+    "empty": "暂无文章——请稍后查看。"
+  },
+  "booking": {
+    "tag": "与我合作",
+    "h2": "预约免费<em>策略电话</em>",
+    "subtitle": "30分钟。无销售推介。带着清晰的计划离开。",
+    "step1Title": "告诉我您的业务",
+    "step2Title": "选择合适的时间",
+    "step3Title": "预约成功！",
+    "step3Body": "请查收日历邀请邮件。我会在通话前审阅您的详情，以便我们立即切入主题。",
+    "fields": {
+      "name":    "全名 *",
+      "email":   "电子邮箱 *",
+      "company": "公司/企业 *",
+      "phone":   "电话（可选）",
+      "goal":    "主要目标 *",
+      "message": "还有什么我需要了解的？"
+    },
+    "placeholders": {
+      "name":    "您的全名",
+      "email":   "you@company.com",
+      "company": "您的公司名称",
+      "phone":   "+60 xx xxxx xxxx",
+      "message": "当前状况、挑战、预算范围、时间表…"
+    },
+    "goalDefault": "选择您的主要目标",
+    "goals": [
+      "用AI生成更多合格潜在客户",
+      "降低每个潜在客户/获客成本",
+      "盈利性扩展付费广告（Google/Meta/TikTok）",
+      "正确设置分析和归因",
+      "提高转化率和漏斗绩效",
+      "构建GHL CRM和自动化系统",
+      "自动化内部工作流程和报告",
+      "为我的团队构建定制AppSheet应用",
+      "自动化潜在客户跟进和培育",
+      "AI营销+AI自动化组合策略",
+      "为我的业务制定90天AI路线图"
+    ],
+    "cta": "确认并选择时间",
+    "ctaBusy": "发送中…",
+    "errorRequired": "请填写所有必填字段。",
+    "bullets": [
+      "审查您当前的营销并找出最大漏洞",
+      "绘制内部流程图，为AI自动化做好准备",
+      "在您的预算和时间表内展示具体可实现的目标",
+      "给您一份优先快速见效事项的清单",
+      "无任何义务。无论如何您都能获得真正的价值"
+    ],
+    "assurances": [
+      "免费·无承诺",
+      "30分钟视频通话",
+      "真实战略，非销售推介"
+    ]
+  },
+  "footer": {
+    "tagline": "面向中小企业的AI营销与自动化。精准付费广告、CRM自动化和推动可量化增长的AI系统。",
+    "servicesTitle": "服务",
+    "linksTitle": "快速链接",
+    "contactTitle": "联系方式",
+    "services": [
+      "AI付费广告",
+      "数据分析与归因",
+      "GHL自动化",
+      "业务自动化",
+      "AI增长战略"
+    ],
+    "links": [
+      { "label": "首页",   "href": "/" },
+      { "label": "成果",   "href": "#results" },
+      { "label": "关于",   "href": "#about" },
+      { "label": "博客",   "href": "/blogs" },
+      { "label": "联系",   "href": "#booking" }
+    ],
+    "copy": "Ali Johar © 2025",
+    "rights": "版权所有。"
+  },
+  "blogs": {
+    "eyebrow": "✍ 写作",
+    "title": "值得<em>分享</em>的想法",
+    "subtitle": "深入探讨AI营销、自动化系统以及真实业务增长背后的策略。",
+    "catAll": "全部文章",
+    "catArticle": "文章",
+    "catCase": "案例研究",
+    "catInsight": "洞见",
+    "featuredLabel": "精选文章",
+    "readMore": "阅读文章 →",
+    "empty": {
+      "title": "暂无发布文章",
+      "sub": "请稍后查看——文章、案例研究和洞见即将推出。"
+    },
+    "footer": {
+      "tagline": "AI营销与自动化专家 — 吉隆坡"
+    }
+  },
+  "post": {
+    "notFound": {
+      "title": "未找到文章",
+      "sub": "此文章可能已移动或删除。",
+      "btn": "← 返回博客"
+    },
+    "readMore": "阅读文章 →",
+    "backLink": "← 返回全部文章",
+    "minRead": "分钟阅读"
+  },
+  "login": {
+    "title": "管理员登录",
+    "passwordLabel": "密码",
+    "passwordPlaceholder": "输入管理员密码",
+    "submit": "登录",
+    "submitting": "验证中…",
+    "errorTooMany": "尝试次数过多。请等待后重试。",
+    "errorWrong": "密码不正确。",
+    "errorNetwork": "网络错误。请重试。"
+  },
+  "admin": {
+    "title": "博客管理",
+    "newPost": "新文章",
+    "logout": "退出",
+    "loading": "加载文章中…",
+    "noPosts": "暂无文章。",
+    "delete": "删除",
+    "edit": "编辑",
+    "deleteConfirm": "删除此文章？",
+    "deleteError": "删除失败。",
+    "networkError": "网络错误。",
+    "featured": "精选",
+    "published": "已发布",
+    "draft": "草稿"
+  },
+  "notFound": {
+    "title": "页面未找到",
+    "sub": "您查找的页面不存在或已移动。",
+    "cta": "返回首页"
+  },
+  "langPrompt": {
+    "viewing": "您正在以中文浏览此页面。",
+    "switchToEn": "切换到英语",
+    "stay": "留在中文",
+    "close": "关闭"
+  }
 }

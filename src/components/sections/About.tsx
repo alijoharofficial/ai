@@ -1,93 +1,59 @@
 import Image from 'next/image'
-import SectionHeader from '@/components/ui/SectionHeader'
+import { getTranslations } from 'next-intl/server'
 
-const MARKETS = [
-  { flag: '🇺🇸', label: 'United States' },
-  { flag: '🇬🇧', label: 'United Kingdom' },
-  { flag: '🇦🇪', label: 'UAE' },
-  { flag: '🇩🇰', label: 'Denmark' },
-  { flag: '🇵🇰', label: 'Canada' },
-  { flag: '🇲🇾', label: 'Malaysia' },
-]
+export default async function About() {
+  const t       = await getTranslations('about')
+  const markets = t.raw('markets') as Array<{ flag: string; label: string }>
+  const certs   = t.raw('certs')   as Array<{ label: string }>
 
-const CERTS = [
-  'Google Search Ads Certified',
-  'Google Display Ads Certified',
-  'Google Video Ads Certified',
-  'Google Shopping Certified',
-  'Fundamentals of Digital Marketing by Google',
-  'Generative AI for Educators by Google',
-]
-
-export default function About() {
   return (
-    <section id="about" className="py-24 bg-[var(--bg2)]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 items-start">
+    <section id="about" className="py-24 bg-[var(--section-alt)]">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+        <div className="lg:flex lg:gap-16 items-center">
           {/* Photo */}
-          <div className="relative">
-            <div className="relative w-full aspect-[4/5] max-w-sm rounded-2xl overflow-hidden border border-[var(--accent)]/20 bg-[var(--bg3)]">
+          <div className="lg:w-2/5 mb-12 lg:mb-0 reveal">
+            <div className="relative aspect-[4/5] max-w-sm mx-auto rounded-2xl overflow-hidden border border-[var(--border)] shadow-[var(--shadow)]">
               <Image
                 src="/images/ali-johar-photo-2.jpg"
-                alt="Ali Johar"
+                alt={t('photo2Alt')}
                 fill
-                className="object-cover object-top"
+                className="object-cover"
               />
-            </div>
-            <div className="absolute top-6 right-0 lg:-right-6 px-4 py-3 rounded-xl bg-[var(--bg3)] border border-[var(--border)] shadow-xl">
-              <div className="text-3xl font-black text-[var(--accent)]">10+</div>
-              <div className="text-xs text-[var(--muted)]">Years Experience</div>
             </div>
           </div>
 
-          {/* Text */}
-          <div>
-            <SectionHeader
-              tag="The Person Behind the Strategy"
-              h2="Ali Johar — Your AI Growth Partner"
-            />
-
-            <p className="text-[var(--t2)] leading-relaxed mb-6">
-              I&apos;m Ali Johar, an AI Marketing Automation Specialist with over 10 years of experience working with brands across the US, UK, UAE, Denmark, and Canada. My work sits at the crossroads of performance marketing and intelligent automation.
-            </p>
-            <p className="text-[var(--t2)] leading-relaxed mb-8">
-              I&apos;ve built CRM ecosystems in Go High Level for over 1,000 clinic locations, managed more than 1,000 ad accounts across Google, Meta, and TikTok, and designed multi-channel automation that runs across email, SMS, and WhatsApp. I&apos;ve led teams of over 20 specialists and have a habit of turning raw performance data into strategy that actually moves the needle.
-            </p>
+          {/* Copy */}
+          <div className="lg:w-3/5 reveal" style={{ animationDelay: '0.1s' }}>
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--surface-2)] text-[var(--accent)] text-xs font-medium mb-4">
+              {t('tag')}
+            </div>
+            <h2 className="font-serif mb-4">{t('h2')}</h2>
+            <p className="text-[var(--text-muted)] leading-relaxed mb-6">{t('body1')}</p>
+            <p className="text-[var(--text-muted)] leading-relaxed mb-8">{t('body2')}</p>
 
             {/* Markets */}
-            <div className="flex flex-wrap gap-2 mb-8">
-              {MARKETS.map(m => (
-                <span
-                  key={m.label}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--bg3)] text-sm text-[var(--t2)]"
-                >
-                  <span>{m.flag}</span>
-                  {m.label}
-                </span>
-              ))}
-            </div>
-
-            {/* Certifications */}
-            <div className="border-t border-[var(--border)] pt-6">
-              <div className="text-xs font-semibold text-[var(--muted)] uppercase tracking-wider mb-3">Certifications</div>
+            <div className="mb-6">
+              <h3 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-3">{t('marketsTitle')}</h3>
               <div className="flex flex-wrap gap-2">
-                {CERTS.map(cert => (
-                  <span
-                    key={cert}
-                    className="inline-flex px-2.5 py-1 rounded-md bg-[var(--bg4)] text-xs text-[var(--t2)]"
-                  >
-                    {cert}
+                {markets.map(m => (
+                  <span key={m.label} className="px-3 py-1 rounded-full bg-[var(--surface-2)] border border-[var(--border)] text-xs font-medium text-[var(--text)]">
+                    {m.label}
                   </span>
                 ))}
               </div>
             </div>
 
-            <a
-              href="#booking"
-              className="mt-8 inline-flex px-6 py-3 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-h)] text-white font-semibold transition-colors"
-            >
-              Book Free Consultation
-            </a>
+            {/* Certs */}
+            <div>
+              <h3 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-3">{t('certsTitle')}</h3>
+              <div className="flex flex-wrap gap-2">
+                {certs.map(c => (
+                  <span key={c.label} className="px-3 py-1 rounded-full bg-[var(--accent-soft)] text-[var(--accent)] text-xs font-medium">
+                    {c.label}
+                  </span>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </div>

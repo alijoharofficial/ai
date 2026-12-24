@@ -1,77 +1,70 @@
-import { promises as fs } from 'fs'
-import path from 'path'
+import { getTranslations } from 'next-intl/server'
 import Link from 'next/link'
+import fs from 'fs'
+import path from 'path'
 
-interface Post {
-  id: string
-  title: string
-  excerpt?: string
-  content?: string
-  date?: string
-  tags?: string[]
-}
+type Post = { id: string; title: string; date: string; summary?: string; tags?: string[] }
 
-async function getRecentPosts(locale: string): Promise<Post[]> {
+function getPosts(): Post[] {
   try {
-    const dataPath = path.join(process.cwd(), 'data', 'posts.json')
-    const raw  = await fs.readFile(dataPath, 'utf-8')
-    const all  = JSON.parse(raw) as Post[]
-    return all.slice(0, 3)
+    const f = path.join(process.cwd(), 'data', 'posts.json')
+    return JSON.parse(fs.readFileSync(f, 'utf8')) as Post[]
   } catch {
     return []
   }
 }
 
 export default async function BlogCarousel({ locale }: { locale: string }) {
-  const posts    = await getRecentPosts(locale)
+  const t     = await getTranslations('blogCarousel')
+  const posts = getPosts().slice(0, 6)
   const blogHref = locale === 'en' ? '/blogs' : `/${locale}/blogs`
 
   if (posts.length === 0) return null
 
   return (
-    <section id="blog" className="py-24 bg-[var(--bg)]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-end justify-between mb-10">
+    <section id="blog" className="py-24">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+        <div className="flex items-end justify-between mb-10 reveal">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[var(--border)] bg-[var(--bg3)] text-[var(--muted)] text-xs font-medium uppercase tracking-wider mb-3">
-              Blog
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--surface-2)] text-[var(--accent)] text-xs font-medium mb-4">
+              {t('tag')}
             </div>
-            <h2 className="text-3xl font-bold text-[var(--text)]">Latest Insights</h2>
+            <h2 className="font-serif">{t('h2')}</h2>
           </div>
-          <Link
-            href={blogHref}
-            className="text-sm font-semibold text-[var(--accent)] hover:underline"
-          >
-            All Posts →
+          <Link href={blogHref} className="text-sm text-[var(--accent)] hover:underline hidden sm:block">
+            {t('viewAll')} →
           </Link>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {posts.map((post) => {
-            const postHref = locale === 'en'
-              ? `/blogs/${post.id}`
-              : `/${locale}/blogs/${post.id}`
-            return (
-              <Link
-                key={post.id}
-                href={postHref}
-                className="group p-6 rounded-2xl border border-[var(--border)] bg-[var(--bg3)] hover:border-[var(--accent)]/40 transition-colors block"
-              >
-                {post.tags?.[0] && (
-                  <span className="inline-block px-2 py-0.5 rounded-md bg-[var(--accent)]/10 text-[var(--accent)] text-xs font-medium mb-3">
-                    {post.tags[0]}
-                  </span>
-                )}
-                <h3 className="font-bold text-[var(--text)] mb-2 group-hover:text-[var(--accent)] transition-colors line-clamp-2">
-                  {post.title}
-                </h3>
-                {post.excerpt && (
-                  <p className="text-sm text-[var(--muted)] line-clamp-3 mb-4">{post.excerpt}</p>
-                )}
-                <div className="text-xs text-[var(--muted)]">{post.date || ''}</div>
-              </Link>
-            )
-          })}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal" style={{ animationDelay: '0.1s' }}>
+          {posts.map(post => (
+            <Link
+              key={post.id}
+              href={`${blogHref}/${post.id}`}
+              className="card-lift bg-[var(--card-bg)] border border-[var(--card-border)] rounded-2xl p-6 flex flex-col"
+            >
+              {post.tags?.[0] && (
+                <span className="inline-flex self-start px-2.5 py-1 rounded-full bg-[var(--accent-soft)] text-[var(--accent)] text-xs font-medium mb-3">
+                  {post.tags[0]}
+                </span>
+              )}
+              <h3 className="font-semibold font-serif text-[var(--text)] mb-2 line-clamp-2 flex-1">
+                {post.title}
+              </h3>
+              {post.summary && (
+                <p className="text-xs text-[var(--text-muted)] line-clamp-2 mb-4">{post.summary}</p>
+              )}
+              <div className="text-xs text-[var(--text-muted)] mt-auto">
+                {new Date(post.date).toLocaleDateString(locale, { year: 'numeric', month: 'short', day: 'numeric' })}
+              </div>
+            </Link>
+          ))}
+        </div>
+
+        <div className="text-center mt-8 sm:hidden reveal">
+          <Link href={blogHref} className="text-sm text-[var(--accent)] hover:underline">
+            {t('viewAll')} →
+          </Link>
         </div>
       </div>
     </section>

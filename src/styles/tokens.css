@@ -1,121 +1,158 @@
 /*
- * Design token file — single source of truth for all colours.
- * Components and CSS modules MUST use these vars; never hardcode hex/rgb/hsl.
- * The CI check (npm run check:colors) will fail if raw colours appear elsewhere.
+ * Editorial Warm — design token file.
+ * LIGHT is the default (:root). DARK under [data-theme="dark"] or media query.
+ * Never use hardcoded hex/rgb/hsl in components — always reference these vars.
+ * CI check: npm run check:colors
  */
 
-/* ── Dark theme (default) ── */
-:root,
-:root[data-theme="dark"] {
-  --bg:      #09090b;
-  --bg2:     #111113;
-  --bg3:     #18181b;
-  --bg4:     #27272a;
-  --border:  #2e2e33;
-  --text:    #fafafa;
-  --muted:   #71717a;
-  --soft:    #a1a1aa;
-  --t2:      #a1a1aa;
-  --t3:      #71717a;
-  --accent:  #2563eb;
-  --accent-h:#1d4ed8;
-  --gold:    #d97706;
-  --green:   #059669;
+/* ── Light (default) ── */
+:root {
+  --bg:               #FAF8F5;
+  --surface:          #FFFFFF;
+  --surface-2:        #F3EFE8;
+  --text:             #1C1917;
+  --text-muted:       #57534E;
+  --border:           #E7E2DA;
+  --accent:           #C2410C;
+  --accent-hover:     #9A3412;
+  --accent-contrast:  #FFFFFF;
+  --accent-soft:      #FFEDD5;
+  --ring:             #C2410C;
+  --shadow:           0 1px 2px rgba(28,25,23,.06), 0 8px 24px rgba(28,25,23,.06);
+
+  /* Nav */
+  --nav-bg:           #FAF8F5;
+  --nav-border:       rgba(28,25,23,.08);
+
+  /* Cards / inputs */
+  --card-bg:          #FFFFFF;
+  --card-border:      #E7E2DA;
+  --input-bg:         #FFFFFF;
+  --input-border:     #E7E2DA;
+
+  /* Section alternating */
+  --section-alt:      #F3EFE8;
+
+  /* Badges */
+  --badge-article:    rgba(194,65,12,.08);
+  --badge-article-t:  #9A3412;
+  --badge-case:       rgba(146,52,18,.08);
+  --badge-case-t:     #7C2D12;
+  --badge-insight:    rgba(28,25,23,.06);
+  --badge-insight-t:  #57534E;
 
   /* Section-specific */
-  --nav-bg:         #09090b;
-  --nav-border:     rgba(255,255,255,0.06);
-  --card-bg:        #111113;
-  --card-border:    #2e2e33;
-  --input-bg:       #18181b;
-  --badge-article:  rgba(37,99,235,0.15);
-  --badge-article-t:#93c5fd;
-  --badge-case:     rgba(217,119,6,0.15);
-  --badge-case-t:   #fcd34d;
-  --badge-insight:  rgba(5,150,105,0.15);
-  --badge-insight-t:#6ee7b7;
-  --hero-em:        #2563eb;
-  --marquee-bg:     #111113;
-  --tab-active-bg:  #18181b;
-  --before-after-plus: #059669;
-  --before-after-minus:#ef4444;
-  --overlay-bg:     rgba(9,9,11,0.7);
+  --hero-em:          #C2410C;
+  --marquee-bg:       #F3EFE8;
+  --tab-active-bg:    #FFFFFF;
+  --before-after-plus:#15803D;
+  --before-after-minus:#B91C1C;
+  --overlay-bg:       rgba(28,25,23,.55);
+
+  /* Automation accent (warm amber) */
+  --gold:             #B45309;
+  --gold-soft:        rgba(180,83,9,.08);
 }
 
-/* ── Light theme ── */
-:root[data-theme="light"],
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
-    --bg:      #ffffff;
-    --bg2:     #f4f4f5;
-    --bg3:     #f1f1f4;
-    --bg4:     #e4e4e7;
-    --border:  #d4d4d8;
-    --text:    #09090b;
-    --muted:   #71717a;
-    --soft:    #52525b;
-    --t2:      #52525b;
-    --t3:      #71717a;
-    --accent:  #2563eb;
-    --accent-h:#1d4ed8;
-    --gold:    #d97706;
-    --green:   #059669;
+/* ── Dark ── */
+:root[data-theme="dark"],
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg:               #171412;
+    --surface:          #1F1B18;
+    --surface-2:        #2A2420;
+    --text:             #F5F0EA;
+    --text-muted:       #A8A29E;
+    --border:           #2E2925;
+    --accent:           #FB923C;
+    --accent-hover:     #FDBA74;
+    --accent-contrast:  #171412;
+    --accent-soft:      #3B2416;
+    --ring:             #FB923C;
+    --shadow:           none;
 
-    --nav-bg:         #ffffff;
-    --nav-border:     rgba(0,0,0,0.07);
-    --card-bg:        #ffffff;
-    --card-border:    #d4d4d8;
-    --input-bg:       #f4f4f5;
-    --badge-article:  rgba(37,99,235,0.1);
-    --badge-article-t:#1d4ed8;
-    --badge-case:     rgba(217,119,6,0.1);
-    --badge-case-t:   #b45309;
-    --badge-insight:  rgba(5,150,105,0.1);
-    --badge-insight-t:#047857;
-    --hero-em:        #2563eb;
-    --marquee-bg:     #f4f4f5;
-    --tab-active-bg:  #ffffff;
-    --before-after-plus: #059669;
-    --before-after-minus:#dc2626;
-    --overlay-bg:     rgba(0,0,0,0.5);
+    --nav-bg:           #171412;
+    --nav-border:       rgba(245,240,234,.06);
+
+    --card-bg:          #1F1B18;
+    --card-border:      #2E2925;
+    --input-bg:         #2A2420;
+    --input-border:     #3D3530;
+
+    --section-alt:      #1F1B18;
+
+    --badge-article:    rgba(251,146,60,.12);
+    --badge-article-t:  #FDBA74;
+    --badge-case:       rgba(251,146,60,.10);
+    --badge-case-t:     #FED7AA;
+    --badge-insight:    rgba(245,240,234,.06);
+    --badge-insight-t:  #A8A29E;
+
+    --hero-em:          #FB923C;
+    --marquee-bg:       #1F1B18;
+    --tab-active-bg:    #1F1B18;
+    --before-after-plus:#4ADE80;
+    --before-after-minus:#F87171;
+    --overlay-bg:       rgba(23,20,18,.75);
+
+    --gold:             #FCD34D;
+    --gold-soft:        rgba(252,211,77,.08);
   }
 }
 
-:root[data-theme="light"] {
-  --bg:      #ffffff;
-  --bg2:     #f4f4f5;
-  --bg3:     #f1f1f4;
-  --bg4:     #e4e4e7;
-  --border:  #d4d4d8;
-  --text:    #09090b;
-  --muted:   #71717a;
-  --soft:    #52525b;
-  --t2:      #52525b;
-  --t3:      #71717a;
-  --accent:  #2563eb;
-  --accent-h:#1d4ed8;
-  --gold:    #d97706;
-  --green:   #059669;
+:root[data-theme="dark"] {
+  --bg:               #171412;
+  --surface:          #1F1B18;
+  --surface-2:        #2A2420;
+  --text:             #F5F0EA;
+  --text-muted:       #A8A29E;
+  --border:           #2E2925;
+  --accent:           #FB923C;
+  --accent-hover:     #FDBA74;
+  --accent-contrast:  #171412;
+  --accent-soft:      #3B2416;
+  --ring:             #FB923C;
+  --shadow:           none;
 
-  --nav-bg:         #ffffff;
-  --nav-border:     rgba(0,0,0,0.07);
-  --card-bg:        #ffffff;
-  --card-border:    #d4d4d8;
-  --input-bg:       #f4f4f5;
-  --badge-article:  rgba(37,99,235,0.1);
-  --badge-article-t:#1d4ed8;
-  --badge-case:     rgba(217,119,6,0.1);
-  --badge-case-t:   #b45309;
-  --badge-insight:  rgba(5,150,105,0.1);
-  --badge-insight-t:#047857;
-  --hero-em:        #2563eb;
-  --marquee-bg:     #f4f4f5;
-  --tab-active-bg:  #ffffff;
-  --before-after-plus: #059669;
-  --before-after-minus:#dc2626;
-  --overlay-bg:     rgba(0,0,0,0.5);
+  --nav-bg:           #171412;
+  --nav-border:       rgba(245,240,234,.06);
+
+  --card-bg:          #1F1B18;
+  --card-border:      #2E2925;
+  --input-bg:         #2A2420;
+  --input-border:     #3D3530;
+
+  --section-alt:      #1F1B18;
+
+  --badge-article:    rgba(251,146,60,.12);
+  --badge-article-t:  #FDBA74;
+  --badge-case:       rgba(251,146,60,.10);
+  --badge-case-t:     #FED7AA;
+  --badge-insight:    rgba(245,240,234,.06);
+  --badge-insight-t:  #A8A29E;
+
+  --hero-em:          #FB923C;
+  --marquee-bg:       #1F1B18;
+  --tab-active-bg:    #1F1B18;
+  --before-after-plus:#4ADE80;
+  --before-after-minus:#F87171;
+  --overlay-bg:       rgba(23,20,18,.75);
+
+  --gold:             #FCD34D;
+  --gold-soft:        rgba(252,211,77,.08);
+}
+
+/* Transitions — only enabled after theme-ready class (set by theme-script) */
+html.theme-ready *,
+html.theme-ready *::before,
+html.theme-ready *::after {
+  transition: color 200ms ease, background-color 200ms ease,
+              border-color 200ms ease, box-shadow 200ms ease;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition: none !important; animation: none !important; }
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
 }

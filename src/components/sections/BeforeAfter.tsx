@@ -1,48 +1,37 @@
-import SectionHeader from '@/components/ui/SectionHeader'
+import { getTranslations } from 'next-intl/server'
 
-const ROWS = [
-  { metric: 'Cost per Lead',             before: '$40–$120',                  after: '$1.23–$7.62' },
-  { metric: 'Monthly Lead Volume',       before: '10–30 leads',               after: '150–500+ leads' },
-  { metric: 'Campaign ROAS',             before: '0.8×–1.2×',                 after: '2.5×–3.2×' },
-  { metric: 'Lead Follow-up Speed',      before: '4–24 hours (manual)',        after: 'Instant (fully automated)' },
-  { metric: 'Marketing Ops Hours/Week',  before: '15–25 hours',                after: '3–5 hours review only' },
-  { metric: 'Internal Reporting',        before: '4 hrs/week manual entry',    after: 'Zero. Fully automated.' },
-  { metric: 'Revenue Predictability',    before: 'Inconsistent, seasonal',     after: 'Predictable monthly growth' },
-  { metric: 'Competitive Position',      before: 'Falling behind AI adopters', after: 'First-mover AI advantage' },
-]
+export default async function BeforeAfter() {
+  const t    = await getTranslations('beforeAfter')
+  const rows = t.raw('rows') as Array<{ metric: string; before: string; after: string }>
 
-export default function BeforeAfter() {
   return (
-    <section id="before-after" className="py-24 bg-[var(--bg)]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeader
-          tag="Business Transformation"
-          h2="Your SME, Before &amp; After AI"
-          subtitle="What the real shift looks like when an SME implements AI marketing and automation together."
-        />
+    <section id="before-after" className="py-24">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+        <div className="text-center mb-14 reveal">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--surface-2)] text-[var(--accent)] text-xs font-medium mb-4">
+            {t('tag')}
+          </div>
+          <h2 className="font-serif">{t('h2')}</h2>
+        </div>
 
-        <div className="overflow-x-auto rounded-2xl border border-[var(--border)]">
-          <table className="w-full text-sm">
-            <thead>
-              <tr className="bg-[var(--bg3)]">
-                <th className="text-left px-6 py-4 font-semibold text-[var(--text)]">Metric</th>
-                <th className="text-left px-6 py-4 font-semibold text-[var(--before-after-minus)]">Before AI</th>
-                <th className="text-left px-6 py-4 font-semibold text-[var(--before-after-plus)]">After AI</th>
-              </tr>
-            </thead>
-            <tbody>
-              {ROWS.map((row, i) => (
-                <tr
-                  key={row.metric}
-                  className={`border-t border-[var(--border)] ${i % 2 === 0 ? 'bg-[var(--bg)]' : 'bg-[var(--bg2)]'}`}
-                >
-                  <td className="px-6 py-4 font-medium text-[var(--text)]">{row.metric}</td>
-                  <td className="px-6 py-4 text-[var(--muted)]">{row.before}</td>
-                  <td className="px-6 py-4 font-semibold text-[var(--before-after-plus)]">{row.after}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div className="reveal overflow-hidden rounded-2xl border border-[var(--border)]">
+          {/* Header */}
+          <div className="grid grid-cols-[1fr_1fr_1fr] bg-[var(--surface-2)] px-6 py-3 border-b border-[var(--border)]">
+            <span className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)]">{t('colMetric')}</span>
+            <span className="text-xs font-semibold uppercase tracking-widest text-[var(--before-after-minus)]">{t('colBefore')}</span>
+            <span className="text-xs font-semibold uppercase tracking-widest text-[var(--before-after-plus)]">{t('colAfter')}</span>
+          </div>
+
+          {rows.map((row, i) => (
+            <div
+              key={row.metric}
+              className={`grid grid-cols-[1fr_1fr_1fr] px-6 py-4 ${i % 2 === 0 ? 'bg-[var(--bg)]' : 'bg-[var(--surface)]'} border-b border-[var(--border)] last:border-0`}
+            >
+              <span className="text-sm font-medium text-[var(--text)] pe-4">{row.metric}</span>
+              <span className="text-sm text-[var(--before-after-minus)] pe-4">{row.before}</span>
+              <span className="text-sm text-[var(--before-after-plus)] font-medium">{row.after}</span>
+            </div>
+          ))}
         </div>
       </div>
     </section>

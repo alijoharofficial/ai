@@ -1,28 +1,41 @@
-const ITEMS = [
-  'Google Ads', 'Meta Ads', 'AI Automation', 'GHL · Go High Level',
-  'Lead Generation', 'GA4 & Attribution', 'Workflow Automation', 'CRM Systems',
-  'AppSheet Apps', 'Zapier & Make', 'Funnel Optimization', 'AI Strategy', 'SME Growth',
-]
+import { getTranslations } from 'next-intl/server'
 
-export default function Marquee() {
-  const doubled = [...ITEMS, ...ITEMS]
+export default async function Marquee() {
+  const t     = await getTranslations('marquee')
+  const items = t.raw('items') as string[]
+  const all   = [...items, ...items] // doubled for seamless loop
 
   return (
-    <div className="bg-[var(--marquee-bg)] border-y border-[var(--border)] overflow-hidden py-4">
-      <div className="flex gap-8 w-max animate-[marquee_30s_linear_infinite]">
-        {doubled.map((item, i) => (
-          <span key={i} className="flex items-center gap-4 whitespace-nowrap text-sm font-medium text-[var(--muted)]">
-            {item}
-            <span className="w-1 h-1 rounded-full bg-[var(--accent)] inline-block" />
-          </span>
-        ))}
-      </div>
+    <section aria-label={t('ariaLabel')} className="py-6 overflow-hidden bg-[var(--surface-2)] border-y border-[var(--border)]">
       <style>{`
-        @keyframes marquee {
-          from { transform: translateX(0); }
-          to   { transform: translateX(-50%); }
+        @keyframes marqueeScroll {
+          0%   { transform: translateX(0); }
+          100% { transform: translateX(-50%); }
+        }
+        .marquee-track {
+          display: flex;
+          width: max-content;
+          animation: marqueeScroll 30s linear infinite;
+        }
+        .marquee-track:hover { animation-play-state: paused; }
+        @media (prefers-reduced-motion: reduce) {
+          .marquee-track { animation: none; }
         }
       `}</style>
-    </div>
+
+      <div className="relative">
+        <div className="marquee-track">
+          {all.map((item, i) => (
+            <span
+              key={i}
+              className="flex items-center gap-6 mx-6 text-sm font-medium text-[var(--text-muted)] whitespace-nowrap"
+            >
+              <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent)] inline-block flex-shrink-0" aria-hidden />
+              {item}
+            </span>
+          ))}
+        </div>
+      </div>
+    </section>
   )
 }

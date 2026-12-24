@@ -1,24 +1,30 @@
 import type { Metadata } from 'next'
-import Navbar         from '@/components/nav/Navbar'
-import Hero           from '@/components/sections/Hero'
-import Marquee        from '@/components/sections/Marquee'
-import Services       from '@/components/sections/Services'
-import Process        from '@/components/sections/Process'
-import Results        from '@/components/sections/Results'
-import Automation     from '@/components/sections/Automation'
-import BeforeAfter    from '@/components/sections/BeforeAfter'
-import About          from '@/components/sections/About'
-import BlogCarousel   from '@/components/sections/BlogCarousel'
-import Booking        from '@/components/sections/Booking'
-import Footer         from '@/components/sections/Footer'
-
-export const metadata: Metadata = {
-  title: 'Ali Johar — AI Marketing & Automation Consultant | Kuala Lumpur',
-  description: 'AI-powered marketing systems that cut CPL, grow leads and maximise ROAS. Based in Kuala Lumpur. Book a free strategy call.',
-}
+import { getTranslations } from 'next-intl/server'
+import Navbar          from '@/components/nav/Navbar'
+import Hero            from '@/components/sections/Hero'
+import Marquee         from '@/components/sections/Marquee'
+import Services        from '@/components/sections/Services'
+import Process         from '@/components/sections/Process'
+import Results         from '@/components/sections/Results'
+import Automation      from '@/components/sections/Automation'
+import BeforeAfter     from '@/components/sections/BeforeAfter'
+import About           from '@/components/sections/About'
+import BlogCarousel    from '@/components/sections/BlogCarousel'
+import Booking         from '@/components/sections/Booking'
+import Footer          from '@/components/sections/Footer'
+import LanguagePrompt  from '@/components/ui/LanguagePrompt'
 
 type Props = {
   params: Promise<{ locale: string }>
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: 'meta' })
+  return {
+    title:       t('home.title'),
+    description: t('home.description'),
+  }
 }
 
 export default async function HomePage({ params }: Props) {
@@ -40,6 +46,7 @@ export default async function HomePage({ params }: Props) {
         <Booking />
       </main>
       <Footer locale={locale} />
+      <LanguagePrompt />
     </>
   )
 }
