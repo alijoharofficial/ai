@@ -141,6 +141,29 @@ a {
   font-style: normal;
 }
 
+/* ── Tamil — Noto Sans Tamil ── */
+:lang(ta) {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+}
+
+:lang(ta) h1,
+:lang(ta) h2,
+:lang(ta) h3,
+:lang(ta) h4 {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0;
+}
+
+:lang(ta) body,
+:lang(ta) p,
+:lang(ta) span {
+  font-family: 'Noto Sans Tamil', 'Latha', sans-serif;
+  line-height: 1.9;
+  font-style: normal;
+}
+
 /* ── Prose styles (blog posts) ── */
 .prose {
   max-width: 68ch;

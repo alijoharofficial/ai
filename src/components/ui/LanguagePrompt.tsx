@@ -2,50 +2,49 @@
 
 import { useEffect, useState } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
-import { useRouter, usePathname } from 'next/navigation'
+import { useRouter, usePathname } from '@/i18n/navigation'
 
+const SUPPORTED_NON_EN = ['ms', 'zh', 'ta', 'ar', 'es', 'fr']
 const NATIVE_NAMES: Record<string, string> = {
-  zh: '中文', es: 'Español', ar: 'العربية', fr: 'Français', ms: 'Melayu',
+  ms: 'Bahasa Melayu',
+  zh: '中文',
+  ta: 'தமிழ்',
+  ar: 'العربية',
+  es: 'Español',
+  fr: 'Français',
 }
 
 function getCookie(name: string): string | undefined {
   if (typeof document === 'undefined') return undefined
   return document.cookie.split('; ').find(r => r.startsWith(name + '='))?.split('=')[1]
 }
+
 function setCookie(name: string, days: number) {
   const d = new Date(); d.setDate(d.getDate() + days)
   document.cookie = `${name}=1; expires=${d.toUTCString()}; path=/; SameSite=Lax`
 }
 
-function isBot(): boolean {
-  if (typeof navigator === 'undefined') return false
-  return /bot|crawl|spider|slurp|mediapartners/i.test(navigator.userAgent)
-}
-
 export default function LanguagePrompt() {
-  const locale  = useLocale()
-  const t       = useTranslations('langPrompt')
-  const router  = useRouter()
+  const locale   = useLocale()
+  const t        = useTranslations('langPrompt')
+  const router   = useRouter()
   const pathname = usePathname()
   const [show, setShow] = useState(false)
 
   useEffect(() => {
-    // Only show on non-English pages
-    if (locale === 'en') return
-    // Skip bots
-    if (isBot()) return
+    // Only show on English pages
+    if (locale !== 'en') return
+    // Skip if already dismissed
+    if (getCookie('lang_prompt_dismissed')) return
 
-    const isDebug = typeof window !== 'undefined' &&
-      new URLSearchParams(window.location.search).get('debugLang') === '1'
+    // Check if any browser language matches a supported non-English locale
+    const browserLangs = navigator.languages ?? [navigator.language]
+    const match = browserLangs
+      .map(l => l.split('-')[0].toLowerCase())
+      .find(l => SUPPORTED_NON_EN.includes(l))
 
-    if (!isDebug) {
-      // Skip if already dismissed
-      if (getCookie('lang_prompt_dismissed')) return
-      // Skip if language was manually chosen
-      if (localStorage.getItem('aj_locale_manual')) return
-    }
+    if (!match) return
 
-    // Show after 1.5s delay
     const timer = setTimeout(() => setShow(true), 1500)
     return () => clearTimeout(timer)
   }, [locale])
@@ -55,21 +54,22 @@ export default function LanguagePrompt() {
     setCookie('lang_prompt_dismissed', 30)
   }
 
-  function switchToEn() {
+  function switchLocale(code: string) {
     dismiss()
-    localStorage.setItem('aj_locale', 'en')
-    const withoutLocale = pathname.replace(/^\/(zh|es|ar|fr|ms)/, '') || '/'
-    router.push(withoutLocale)
+    router.replace(pathname, { locale: code })
   }
 
   if (!show) return null
 
-  const isRtl = locale === 'ar'
-  const nativeName = NATIVE_NAMES[locale] ?? locale
+  // Find the first browser language that matches
+  const browserLangs = typeof navigator !== 'undefined' ? (navigator.languages ?? [navigator.language]) : []
+  const matchedCode = browserLangs
+    .map(l => l.split('-')[0].toLowerCase())
+    .find(l => SUPPORTED_NON_EN.includes(l)) ?? 'en'
+  const nativeName = NATIVE_NAMES[matchedCode] ?? matchedCode
 
   return (
     <>
-      {/* Slide-up animation */}
       <style>{`
         @keyframes slideUpPrompt {
           from { opacity: 0; transform: translateY(16px); }
@@ -86,19 +86,15 @@ export default function LanguagePrompt() {
       <div
         role="dialog"
         aria-modal="false"
-        aria-label={isRtl ? 'خيار اللغة' : 'Language preference'}
-        dir={isRtl ? 'rtl' : 'ltr'}
+        aria-label="Language preference"
         className="lang-prompt-enter fixed bottom-4 z-[9999] w-[calc(100%-2rem)] max-w-sm
           mx-4 sm:mx-0 sm:w-[380px]
           sm:bottom-6 sm:end-6
           bg-[var(--surface)] border border-[var(--border)]
           rounded-xl p-5
-          shadow-[var(--shadow)]
-          [data-theme=dark]:shadow-none [data-theme=dark]:ring-1 [data-theme=dark]:ring-[var(--accent)]/10"
-        style={{ insetInlineEnd: undefined, left: undefined, right: undefined }}
+          shadow-[var(--shadow)]"
         onKeyDown={e => { if (e.key === 'Escape') dismiss() }}
       >
-        {/* Close button */}
         <button
           onClick={dismiss}
           className="absolute top-3 end-3 w-7 h-7 flex items-center justify-center rounded-lg text-[var(--text-muted)] hover:text-[var(--text)] hover:bg-[var(--surface-2)] transition-colors"
@@ -115,16 +111,16 @@ export default function LanguagePrompt() {
 
         <div className="flex gap-2 flex-wrap">
           <button
-            onClick={switchToEn}
+            onClick={() => switchLocale(matchedCode)}
             className="px-4 py-2 rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] text-sm font-semibold transition-colors"
           >
-            {t('switchToEn')}
+            Switch to {nativeName}
           </button>
           <button
             onClick={dismiss}
             className="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-2)] hover:bg-[var(--border)] text-[var(--text)] text-sm font-medium transition-colors"
           >
-            {t('stay', { lang: nativeName })}
+            Stay in English
           </button>
         </div>
       </div>

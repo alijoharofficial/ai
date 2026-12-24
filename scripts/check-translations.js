@@ -10,7 +10,7 @@ const fs   = require('fs')
 const path = require('path')
 
 const MESSAGES_DIR = path.join(__dirname, '..', 'src', 'i18n', 'messages')
-const LOCALES      = ['ms', 'zh', 'es', 'ar', 'fr']
+const LOCALES      = ['ms', 'zh', 'es', 'ar', 'fr', 'ta']
 
 function flattenKeys(obj, prefix = '') {
   const keys = []

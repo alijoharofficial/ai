@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
 import ThemeToggle from '@/components/ui/ThemeToggle'
-import LanguageSwitcher from '@/components/ui/LanguageSwitcher'
+import LanguageSwitcher from '@/components/nav/LanguageSwitcher'
 
 export default function Navbar({ locale }: { locale: string }) {
   const t       = useTranslations('nav')

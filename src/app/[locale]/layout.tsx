@@ -2,6 +2,7 @@ import { NextIntlClientProvider } from 'next-intl'
 import { getMessages } from 'next-intl/server'
 import { notFound } from 'next/navigation'
 import { routing } from '@/i18n/routing'
+import HtmlLocale from '@/components/ui/HtmlLocale'
 import type { Metadata } from 'next'
 
 type Props = {
@@ -14,16 +15,17 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { locale } = await params
   return {
     alternates: {
       languages: {
-        en:   'https://alijohar.work',
-        zh:   'https://alijohar.work/zh',
-        es:   'https://alijohar.work/es',
-        ar:   'https://alijohar.work/ar',
-        fr:   'https://alijohar.work/fr',
-        ms:   'https://alijohar.work/ms',
+        'x-default': 'https://alijohar.work',
+        en: 'https://alijohar.work',
+        ms: 'https://alijohar.work/ms',
+        zh: 'https://alijohar.work/zh',
+        ta: 'https://alijohar.work/ta',
+        ar: 'https://alijohar.work/ar',
+        es: 'https://alijohar.work/es',
+        fr: 'https://alijohar.work/fr',
       },
     },
   }
@@ -41,6 +43,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 
   return (
     <NextIntlClientProvider messages={messages}>
+      <HtmlLocale />
       {locale === 'ar' && (
         <link
           rel="stylesheet"
@@ -53,7 +56,12 @@ export default async function LocaleLayout({ children, params }: Props) {
           href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600&display=swap"
         />
       )}
-      {/* lang/dir injected on <html> via script — this wrapper handles layout only */}
+      {locale === 'ta' && (
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600&display=swap"
+        />
+      )}
       <div id="locale-root" lang={locale} dir={isRtl ? 'rtl' : 'ltr'} style={{ display: 'contents' }}>
         {children}
       </div>
