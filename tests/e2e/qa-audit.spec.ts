@@ -253,8 +253,9 @@ test('B9 – No "Example" labels visible on home page', async ({ page }) => {
   await page.goto(BASE)
   await page.waitForLoadState('networkidle')
 
-  const pageText = await page.locator('body').textContent()
-  expect(pageText, '"Example" label found').not.toMatch(/\bExample\b/)
+  // Use innerText to check only rendered visible text (excludes <script> JSON)
+  const visibleText = await page.evaluate(() => document.body.innerText)
+  expect(visibleText, '"Example" label found in visible text').not.toMatch(/\bExample\b/)
 })
 
 // ─── B11: Blog redirects ──────────────────────────────────────────────────

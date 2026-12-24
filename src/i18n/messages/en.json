@@ -599,7 +599,6 @@
     "workflowLabel": "How it works",
     "resultsLabel": "Results",
     "stackLabel": "Tech stack",
-    "exampleTag": "Example",
     "cases": {
       "agency-finder": {
         "title": "Agency Finder — Lead Generation & Data Scraping",

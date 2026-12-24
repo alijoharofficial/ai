@@ -599,7 +599,6 @@
     "workflowLabel": "Cara ia berfungsi",
     "resultsLabel": "Keputusan",
     "stackLabel": "Tindanan teknologi",
-    "exampleTag": "Contoh",
     "cases": {
       "agency-finder": {
         "title": "Pencari Agensi — Penjanaan Petunjuk & Pengikisan Data",

@@ -599,7 +599,6 @@
     "workflowLabel": "Cómo funciona",
     "resultsLabel": "Resultados",
     "stackLabel": "Stack tecnológico",
-    "exampleTag": "Ejemplo",
     "cases": {
       "agency-finder": {
         "title": "Buscador de Agencias — Generación de Leads y Scraping de Datos",

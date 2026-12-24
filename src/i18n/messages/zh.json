@@ -599,7 +599,6 @@
     "workflowLabel": "工作原理",
     "resultsLabel": "成果",
     "stackLabel": "技术栈",
-    "exampleTag": "示例",
     "cases": {
       "agency-finder": {
         "title": "代理商查找器 — 潜在客户生成与数据抓取",

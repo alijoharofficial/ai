@@ -599,7 +599,6 @@
     "workflowLabel": "كيف يعمل",
     "resultsLabel": "النتائج",
     "stackLabel": "التقنيات المستخدمة",
-    "exampleTag": "مثال",
     "cases": {
       "agency-finder": {
         "title": "باحث الوكالات — توليد العملاء المحتملين واستخراج البيانات",
