@@ -70,13 +70,15 @@
   "services": {
     "tag": "What I Do",
     "h2": "Services Built Around <em>Real Business Growth</em>",
+    "cta": "Get Started",
     "tabs": {
       "1": "AI Paid Media",
       "2": "Analytics",
       "3": "Funnel & CRO",
       "4": "GHL Automation",
       "5": "Business Automation",
-      "6": "AI Strategy"
+      "6": "AI Strategy",
+      "7": "Process Automation"
     },
     "panels": {
       "1": {
@@ -150,6 +152,18 @@
         ],
         "statVal": "90",
         "statLabel": "Day Blueprint"
+      },
+      "7": {
+        "h3": "Process Automation & AI Workflows",
+        "p": "I build automations that save teams hours every week: lead generation, hiring pipelines, content production and data workflows — using APIs, AI and no-code tools.",
+        "features": [
+          { "name": "Lead Generation Automation", "desc": "Find, qualify and contact decision-makers automatically with multi-tool data waterfalls" },
+          { "name": "Hiring Pipeline Automation", "desc": "Screen applicants, send WhatsApp messages and manage shortlists without manual work" },
+          { "name": "Content & Social Automation", "desc": "AI-generated posts with review workflows and auto-publishing across platforms" },
+          { "name": "Video & Document Processing", "desc": "Transcribe, summarise and repurpose long-form video content automatically" }
+        ],
+        "statVal": "10+",
+        "statLabel": "Hours Saved/Week"
       }
     }
   },
@@ -172,7 +186,8 @@
   "automation": {
     "tag": "AI Automation Impact",
     "h2": "Automating the Work <em>Inside Your Business</em>",
-    "subtitle": "AI automation eliminates manual work across your entire operation. Real systems built for SMEs that saved hours weekly and eliminated costly errors."
+    "subtitle": "AI automation eliminates manual work across your entire operation. Real systems built for SMEs that saved hours weekly and eliminated costly errors.",
+    "cta": "Book a Free Consultation"
   },
   "beforeAfter": {
     "tag": "Business Transformation",
@@ -363,5 +378,80 @@
     "switchToEn": "Switch to English",
     "stay": "Stay in {lang}",
     "close": "Close"
+  },
+  "caseStudies": {
+    "tag": "Automation Case Studies",
+    "h2": "Real Automations. <em>Real Results.</em>",
+    "subtitle": "Four systems I've built that eliminate manual work and scale operations automatically.",
+    "ctaCard": "View Full Case Study",
+    "ctaPage": "Automate this for your business",
+    "problemLabel": "Problem",
+    "solutionLabel": "Solution",
+    "workflowLabel": "How it works",
+    "resultsLabel": "Results",
+    "stackLabel": "Tech stack",
+    "exampleTag": "Example",
+    "cases": {
+      "agency-finder": {
+        "title": "Agency Finder — Lead Generation & Data Scraping",
+        "problem": "Finding the right local agencies and decision-makers manually took days of research per campaign.",
+        "solution": "A web portal that searches Google Places in a set radius, scans websites and finds verified decision-maker emails through a multi-tool data waterfall.",
+        "workflow": ["Set search area & radius", "Search Google Places API", "Clean & deduplicate listings", "Find decision-maker contacts", "Export verified lead list"],
+        "stack": ["Next.js", "Vercel", "Google Places API", "Upstash Redis", "Hunter.io", "Snov.io", "Serper.dev"],
+        "metrics": [
+          { "value": "337", "label": "Agencies found in one 10-mile search", "verified": true },
+          { "value": "2,201", "label": "Listings processed & deduplicated automatically", "verified": true },
+          { "value": "~90%", "label": "Reduction in prospecting time", "verified": false }
+        ]
+      },
+      "hiring-automation": {
+        "title": "Hiring Automation — Indeed → WhatsApp",
+        "problem": "Screening and replying to job applicants manually took hours per day and caused slow response times.",
+        "solution": "Indeed applicants flow into a Google Sheet, triggering automatic WhatsApp messages and keyword-based auto-replies via Meta WhatsApp Cloud API.",
+        "workflow": ["Applicant applies on Indeed", "Data captured in Google Sheet", "Auto WhatsApp message sent", "Keyword auto-replies handle FAQs", "Shortlist compiled automatically"],
+        "stack": ["Indeed", "Google Forms", "Google Sheets", "Apps Script", "Meta WhatsApp Cloud API"],
+        "metrics": [
+          { "value": "0 min", "label": "Response time (was 4–24 hours)", "verified": false },
+          { "value": "100%", "label": "Applicants receive instant acknowledgement", "verified": false },
+          { "value": "TBD", "label": "Hours saved per week", "verified": false }
+        ]
+      },
+      "social-automation": {
+        "title": "Social Media Automation",
+        "problem": "Producing consistent, on-brand posts for multiple platforms took too much team time each week.",
+        "solution": "AI-generated static and video posts with a structured review and approval workflow, then auto-publishing on schedule.",
+        "workflow": ["Content brief submitted", "AI drafts post & visuals", "Team review & approval", "Scheduled for publishing", "Auto-published across platforms"],
+        "stack": ["AI content generation", "Approval workflow tool", "Scheduling API", "Meta API", "LinkedIn API"],
+        "metrics": [
+          { "value": "TBD", "label": "Posts automated per month", "verified": false },
+          { "value": "TBD", "label": "Hours saved per week", "verified": false },
+          { "value": "TBD", "label": "Platforms covered", "verified": false }
+        ]
+      },
+      "video-processing": {
+        "title": "Video Transcript Processing",
+        "problem": "Turning long-form videos into usable content (captions, summaries, blog posts) required hours of manual work.",
+        "solution": "Automatic transcription → summaries, captions, blog posts and translated versions, delivered ready to publish.",
+        "workflow": ["Upload video file", "AI transcribes audio", "LLM generates summary & blog", "Captions exported", "Translated versions created"],
+        "stack": ["Speech-to-text AI", "LLM summarisation", "Translation API", "Caption export tool"],
+        "metrics": [
+          { "value": "TBD", "label": "Videos transcribed", "verified": false },
+          { "value": "TBD", "label": "Hours saved per video", "verified": false },
+          { "value": "TBD", "label": "Output formats per video", "verified": false }
+        ]
+      }
+    }
+  },
+  "achievements": {
+    "tag": "By the Numbers",
+    "h2": "What the Systems <em>Deliver</em>",
+    "stat": {
+      "agencies":   "Agencies found in one search",
+      "listings":   "Listings processed automatically",
+      "hoursSaved": "Hours saved per week",
+      "applicants": "Applicants processed automatically",
+      "posts":      "Posts automated per month",
+      "videos":     "Videos transcribed"
+    }
   }
 }

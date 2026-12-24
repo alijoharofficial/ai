@@ -75,8 +75,32 @@ a {
 @media (min-width: 640px)  { .container { padding-inline: 1.5rem; } }
 @media (min-width: 1024px) { .container { padding-inline: 2rem; } }
 
-/* ── Arabic / RTL fallback font ── */
-:lang(ar) body,
+/* ── Arabic / RTL — IBM Plex Sans Arabic ── */
+:lang(ar),
+[dir="rtl"] {
+  font-family: 'IBM Plex Sans Arabic', 'Noto Sans Arabic', Tahoma, sans-serif;
+  font-size-adjust: none;
+  letter-spacing: 0;
+  font-style: normal;
+}
+
+:lang(ar) h1,
+:lang(ar) h2,
+:lang(ar) h3,
+:lang(ar) h4,
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4 {
+  font-family: 'IBM Plex Sans Arabic', 'Noto Kufi Arabic', sans-serif;
+  font-weight: 600;
+  line-height: 1.4;
+  font-style: normal;
+  text-transform: none;
+  letter-spacing: 0;
+  font-feature-settings: normal;
+}
+
 :lang(ar) p,
 :lang(ar) span,
 :lang(ar) a,
@@ -84,23 +108,37 @@ a {
 :lang(ar) label,
 :lang(ar) input,
 :lang(ar) textarea,
-:lang(ar) select {
-  font-family: var(--font-inter), 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+:lang(ar) select,
+[dir="rtl"] p,
+[dir="rtl"] span {
+  font-family: 'IBM Plex Sans Arabic', 'Noto Sans Arabic', Tahoma, sans-serif;
+  font-size: 1.0625em;
+  line-height: 1.9;
+  font-style: normal;
+  letter-spacing: 0;
 }
 
-:lang(ar) h1,
-:lang(ar) h2,
-:lang(ar) h3,
-:lang(ar) h4 {
-  font-family: 'Noto Sans Arabic', 'Noto Naskh Arabic', serif;
+/* ── Chinese — Noto Sans SC ── */
+:lang(zh) {
+  font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
 }
 
-/* ── Chinese fallback ── */
-:lang(zh) body,
 :lang(zh) h1,
 :lang(zh) h2,
-:lang(zh) h3 {
-  font-family: var(--font-inter), 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+:lang(zh) h3,
+:lang(zh) h4 {
+  font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0;
+}
+
+:lang(zh) body,
+:lang(zh) p,
+:lang(zh) span {
+  font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  line-height: 1.8;
+  font-style: normal;
 }
 
 /* ── Prose styles (blog posts) ── */

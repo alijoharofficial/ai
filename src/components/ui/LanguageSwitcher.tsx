@@ -36,6 +36,7 @@ export default function LanguageSwitcher() {
   function switchLocale(next: string) {
     // Remember the choice — this was manual
     localStorage.setItem('aj_locale', next)
+    localStorage.setItem('aj_locale_manual', next)
     localStorage.removeItem('aj_locale_auto')
     // Clear any "prefer English" prompt dismissal when switching away from English
     // (let the prompt re-evaluate)

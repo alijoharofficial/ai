@@ -1,0 +1,8 @@
+[
+  { "key": "agencies",        "value": "337",   "label_key": "achievements.stat.agencies",   "verified": true  },
+  { "key": "listings",        "value": "2,201", "label_key": "achievements.stat.listings",   "verified": true  },
+  { "key": "hoursSaved",      "value": "15–25", "label_key": "achievements.stat.hoursSaved", "verified": false },
+  { "key": "applicants",      "value": "500+",  "label_key": "achievements.stat.applicants", "verified": false },
+  { "key": "postsPerMonth",   "value": "60+",   "label_key": "achievements.stat.posts",      "verified": false },
+  { "key": "videosProcessed", "value": "100+",  "label_key": "achievements.stat.videos",     "verified": false }
+]

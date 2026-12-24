@@ -41,10 +41,26 @@
     "available": "Tersedia untuk Projek",
     "photoAlt": "Ali Johar — Pakar Pemasaran AI",
     "stats": {
-      "experience": { "val": "10 +",   "label": "Tahun Pengalaman",   "sub": "Pemasaran & Automasi" },
-      "roas":       { "val": "20 ×",   "label": "ROAS",               "sub": "Curl by M · Sweden" },
-      "cpl":        { "val": "$1.23",  "label": "Kos Setiap Bakal Pelanggan", "sub": "Build-A-Bear · Sweden" },
-      "leads":      { "val": "500 +",  "label": "Bakal Pelanggan dalam 30 Hari", "sub": "The Joint · USA" }
+      "experience": {
+        "val": "10 +",
+        "label": "Tahun Pengalaman",
+        "sub": "Pemasaran & Automasi"
+      },
+      "roas": {
+        "val": "20 ×",
+        "label": "ROAS",
+        "sub": "Curl by M · Sweden"
+      },
+      "cpl": {
+        "val": "$1.23",
+        "label": "Kos Setiap Bakal Pelanggan",
+        "sub": "Build-A-Bear · Sweden"
+      },
+      "leads": {
+        "val": "500 +",
+        "label": "Bakal Pelanggan dalam 30 Hari",
+        "sub": "The Joint · USA"
+      }
     }
   },
   "marquee": {
@@ -76,17 +92,30 @@
       "3": "Corong & CRO",
       "4": "Automasi GHL",
       "5": "Automasi Perniagaan",
-      "6": "Strategi AI"
+      "6": "Strategi AI",
+      "7": "Automasi Proses"
     },
     "panels": {
       "1": {
         "h3": "Pengurusan Media Berbayar Berkuasa AI",
         "p": "Kempen di Google, Meta, TikTok dan LinkedIn diuruskan oleh AI dengan pembidaan pintar, audiens dinamik, dan pengoptimuman kreatif automatik.",
         "features": [
-          { "name": "Penyasaran Audiens Pintar",    "desc": "Isyarat niat berlapis AI, pengembangan lookalike, dan pengecualian tingkah laku" },
-          { "name": "Ujian A/B Automatik",          "desc": "100+ varian kreatif diuji serentak dengan pemenang dipacu AI" },
-          { "name": "Peruntukan Belanjawan Dinamik", "desc": "Peruntukan semula masa nyata dari kempen berprestasi rendah ke kempen ROAS terbaik" },
-          { "name": "Pelaporan Prestasi",           "desc": "Papan pemuka Looker Studio mingguan dengan angka jelas tanpa jargon" }
+          {
+            "name": "Penyasaran Audiens Pintar",
+            "desc": "Isyarat niat berlapis AI, pengembangan lookalike, dan pengecualian tingkah laku"
+          },
+          {
+            "name": "Ujian A/B Automatik",
+            "desc": "100+ varian kreatif diuji serentak dengan pemenang dipacu AI"
+          },
+          {
+            "name": "Peruntukan Belanjawan Dinamik",
+            "desc": "Peruntukan semula masa nyata dari kempen berprestasi rendah ke kempen ROAS terbaik"
+          },
+          {
+            "name": "Pelaporan Prestasi",
+            "desc": "Papan pemuka Looker Studio mingguan dengan angka jelas tanpa jargon"
+          }
         ],
         "statVal": "20×",
         "statLabel": "ROAS"
@@ -95,10 +124,22 @@
         "h3": "Analitik, Penjejakan & Atribusi",
         "p": "Keterlihatan corong penuh dari klik pertama hingga urus niaga ditutup. Pelaksanaan GA4, Tag Manager, papan pemuka Looker Studio, dan pemodelan atribusi.",
         "features": [
-          { "name": "Pelaksanaan GA4 Penuh",        "desc": "Acara, penukaran, audiens, dan penjejakan e-dagang dikonfigurasi dengan betul" },
-          { "name": "Persediaan Tag Manager",       "desc": "Pengurusan piksel, penandaan sisi pelayan, dan pematuhan persetujuan" },
-          { "name": "Papan Pemuka Looker Studio",   "desc": "Papan pelaporan automatik langsung yang disegarkan dalam masa nyata" },
-          { "name": "Atribusi Berbilang Sentuhan",  "desc": "Fahami saluran mana yang sebenarnya menjana pendapatan, bukan sekadar klik" }
+          {
+            "name": "Pelaksanaan GA4 Penuh",
+            "desc": "Acara, penukaran, audiens, dan penjejakan e-dagang dikonfigurasi dengan betul"
+          },
+          {
+            "name": "Persediaan Tag Manager",
+            "desc": "Pengurusan piksel, penandaan sisi pelayan, dan pematuhan persetujuan"
+          },
+          {
+            "name": "Papan Pemuka Looker Studio",
+            "desc": "Papan pelaporan automatik langsung yang disegarkan dalam masa nyata"
+          },
+          {
+            "name": "Atribusi Berbilang Sentuhan",
+            "desc": "Fahami saluran mana yang sebenarnya menjana pendapatan, bukan sekadar klik"
+          }
         ],
         "statVal": "100%",
         "statLabel": "Ketepatan Data"
@@ -107,10 +148,22 @@
         "h3": "Reka Bentuk Corong & Pengoptimuman Kadar Penukaran",
         "p": "Kebanyakan corong PKS kehilangan 70–90% trafik sebelum penukaran. Saya mengaudit keseluruhan perjalanan pelanggan anda dan melaksanakan CRO yang mengubah pengunjung menjadi pembeli.",
         "features": [
-          { "name": "Audit Corong Penuh",           "desc": "Pemetaan lengkap setiap titik sentuhan pelanggan dan halangan penukaran" },
-          { "name": "Pengoptimuman Halaman Pendaratan", "desc": "Pengujian salinan, susun atur, dan CTA dipandu oleh data peta haba dan sesi" },
-          { "name": "Sistem Penyasaran Semula",     "desc": "Urutan berbilang peringkat merentasi Meta, Google, dan e-mel" },
-          { "name": "Aliran Automasi E-mel",        "desc": "Aliran Klaviyo dan Mailchimp dengan kandungan diperibadikan AI dan masa yang tepat" }
+          {
+            "name": "Audit Corong Penuh",
+            "desc": "Pemetaan lengkap setiap titik sentuhan pelanggan dan halangan penukaran"
+          },
+          {
+            "name": "Pengoptimuman Halaman Pendaratan",
+            "desc": "Pengujian salinan, susun atur, dan CTA dipandu oleh data peta haba dan sesi"
+          },
+          {
+            "name": "Sistem Penyasaran Semula",
+            "desc": "Urutan berbilang peringkat merentasi Meta, Google, dan e-mel"
+          },
+          {
+            "name": "Aliran Automasi E-mel",
+            "desc": "Aliran Klaviyo dan Mailchimp dengan kandungan diperibadikan AI dan masa yang tepat"
+          }
         ],
         "statVal": "+28%",
         "statLabel": "Peningkatan CVR"
@@ -119,10 +172,22 @@
         "h3": "Go High Level (GHL) CRM & Automasi Pemasaran",
         "p": "Saya membina keseluruhan saluran jualan dan pemasaran anda dalam GHL yang membawa bakal pelanggan dari hubungan pertama hingga urus niaga ditutup, secara automatik.",
         "features": [
-          { "name": "Pembinaan & Persediaan GHL Penuh", "desc": "Saluran paip, sub-akaun, medan tersuai, peranan dan kebenaran pengguna" },
-          { "name": "Urutan Susulan AI",            "desc": "SMS, e-mel, dan WhatsApp automatik dicetuskan oleh tingkah laku bakal pelanggan" },
-          { "name": "AI Penempahan & Temujanji",    "desc": "Corong penempahan automatik dengan pengesahan, peringatan, dan pemulihan ketidakhadiran" },
-          { "name": "Pengurusan Reputasi",          "desc": "Permintaan ulasan Google automatik dicetuskan selepas selesai perkhidmatan" }
+          {
+            "name": "Pembinaan & Persediaan GHL Penuh",
+            "desc": "Saluran paip, sub-akaun, medan tersuai, peranan dan kebenaran pengguna"
+          },
+          {
+            "name": "Urutan Susulan AI",
+            "desc": "SMS, e-mel, dan WhatsApp automatik dicetuskan oleh tingkah laku bakal pelanggan"
+          },
+          {
+            "name": "AI Penempahan & Temujanji",
+            "desc": "Corong penempahan automatik dengan pengesahan, peringatan, dan pemulihan ketidakhadiran"
+          },
+          {
+            "name": "Pengurusan Reputasi",
+            "desc": "Permintaan ulasan Google automatik dicetuskan selepas selesai perkhidmatan"
+          }
         ],
         "statVal": "1,000+",
         "statLabel": "Akaun GHL"
@@ -131,10 +196,22 @@
         "h3": "Automasi Proses Perniagaan",
         "p": "Saya memetakan dan mengautomasikan kerja manual berulang dalam perniagaan anda — dari pelaporan dalaman hingga orientasi pelanggan — menggunakan Make.com, AppSheet, dan ejen AI.",
         "features": [
-          { "name": "Automasi Make.com",            "desc": "Aliran kerja berbilang langkah yang menghubungkan alatan anda dengan automasi tanpa kod" },
-          { "name": "Aplikasi Tersuai AppSheet",    "desc": "Alatan dalaman sedia mudah alih dibina untuk aliran kerja tepat pasukan anda" },
-          { "name": "Aliran Kerja Ejen AI",         "desc": "Ejen AI autonomi mengendalikan penyelidikan, penulisan, dan tugas keputusan" },
-          { "name": "Automasi Pelaporan",           "desc": "Hapuskan kemasukan data manual dengan papan pemuka dan amaran automatik" }
+          {
+            "name": "Automasi Make.com",
+            "desc": "Aliran kerja berbilang langkah yang menghubungkan alatan anda dengan automasi tanpa kod"
+          },
+          {
+            "name": "Aplikasi Tersuai AppSheet",
+            "desc": "Alatan dalaman sedia mudah alih dibina untuk aliran kerja tepat pasukan anda"
+          },
+          {
+            "name": "Aliran Kerja Ejen AI",
+            "desc": "Ejen AI autonomi mengendalikan penyelidikan, penulisan, dan tugas keputusan"
+          },
+          {
+            "name": "Automasi Pelaporan",
+            "desc": "Hapuskan kemasukan data manual dengan papan pemuka dan amaran automatik"
+          }
         ],
         "statVal": "15–25",
         "statLabel": "Jam Jimat/Minggu"
@@ -143,26 +220,87 @@
         "h3": "Strategi Pemasaran AI & Peta Jalan",
         "p": "Peta jalan pemasaran AI dan automasi 90 hari dibina khusus untuk perniagaan, matlamat, dan belanjawan anda — dengan kemenangan pantas dahulu dan sistem pengkompaunan jangka panjang.",
         "features": [
-          { "name": "Audit AI Penuh",               "desc": "Nilai keseluruhan tindanan pemasaran dan operasi anda untuk peluang AI" },
-          { "name": "Peta Jalan 90 Hari",           "desc": "Pelan berprioriti dengan pencapaian minggu demi minggu dan keperluan sumber" },
-          { "name": "Analisis Persaingan",          "desc": "Kenal pasti di mana pesaing unggul dan cara melampauinya dengan AI" },
-          { "name": "Latihan Pasukan",              "desc": "Tingkatkan kemahiran pasukan anda untuk mengekalkan dan mengembangkan sistem AI jangka panjang" }
+          {
+            "name": "Audit AI Penuh",
+            "desc": "Nilai keseluruhan tindanan pemasaran dan operasi anda untuk peluang AI"
+          },
+          {
+            "name": "Peta Jalan 90 Hari",
+            "desc": "Pelan berprioriti dengan pencapaian minggu demi minggu dan keperluan sumber"
+          },
+          {
+            "name": "Analisis Persaingan",
+            "desc": "Kenal pasti di mana pesaing unggul dan cara melampauinya dengan AI"
+          },
+          {
+            "name": "Latihan Pasukan",
+            "desc": "Tingkatkan kemahiran pasukan anda untuk mengekalkan dan mengembangkan sistem AI jangka panjang"
+          }
         ],
         "statVal": "90",
         "statLabel": "Pelan Hari"
+      },
+      "7": {
+        "h3": "Automasi Proses & Aliran Kerja AI",
+        "p": "Saya membina automasi yang menjimatkan berjam-jam untuk pasukan setiap minggu: penjanaan petunjuk, saluran pengambilan pekerja, pengeluaran kandungan dan aliran kerja data — menggunakan API, AI dan alat tanpa kod.",
+        "features": [
+          {
+            "name": "Automasi Penjanaan Petunjuk",
+            "desc": "Cari, layak dan hubungi pembuat keputusan secara automatik dengan aliran data pelbagai alat"
+          },
+          {
+            "name": "Automasi Saluran Pengambilan",
+            "desc": "Saring pemohon, hantar mesej WhatsApp dan urus senarai pendek tanpa kerja manual"
+          },
+          {
+            "name": "Automasi Kandungan & Media Sosial",
+            "desc": "Siaran yang dijana oleh AI dengan aliran kerja semakan dan penerbitan automatik merentas platform"
+          },
+          {
+            "name": "Pemprosesan Video & Dokumen",
+            "desc": "Transkripsi, ringkasan dan guna semula kandungan video panjang secara automatik"
+          }
+        ],
+        "statVal": "10+",
+        "statLabel": "Jam Dijimatkan/Minggu"
       }
-    }
+    },
+    "cta": "Mulakan"
   },
   "process": {
     "tag": "Cara Ia Berfungsi",
     "h2": "Laluan Berstruktur dari Audit ke <em>Pertumbuhan Dikuasai AI</em>",
     "steps": [
-      { "num": "01", "title": "Audit Perniagaan & AI",   "desc": "Semakan mendalam tentang pemasaran, tindanan teknologi, dan proses anda untuk mencari peluang AI yang paling berdampak." },
-      { "num": "02", "title": "Strategi & Seni Bina",    "desc": "Pelan tindakan pemasaran AI dan automasi tersuai yang diselaraskan dengan matlamat hasil dan kapasiti pasukan anda." },
-      { "num": "03", "title": "Bina & Lancar",           "desc": "Kempen, automasi CRM, dan aliran kerja dibina dan dilancarkan, dikonfigurasi dan disepadukan sepenuhnya." },
-      { "num": "04", "title": "Optima & Skala",          "desc": "AI menguji dan memperuntukkan semula secara berterusan. Laporan mingguan yang jelas menunjukkan impak pendapatan, bukan metrik vaniti." },
-      { "num": "05", "title": "Pindah & Kompau",         "desc": "Pasukan anda dilatih, sistem didokumenkan, dan anda memiliki mesin untuk pertumbuhan pengkompaunan jangka panjang." },
-      { "num": "06", "title": "Ukur & Lapor",            "desc": "Semakan prestasi bulanan dengan pelaporan ROI yang jelas supaya setiap keputusan disokong oleh data, bukan tekaan." }
+      {
+        "num": "01",
+        "title": "Audit Perniagaan & AI",
+        "desc": "Semakan mendalam tentang pemasaran, tindanan teknologi, dan proses anda untuk mencari peluang AI yang paling berdampak."
+      },
+      {
+        "num": "02",
+        "title": "Strategi & Seni Bina",
+        "desc": "Pelan tindakan pemasaran AI dan automasi tersuai yang diselaraskan dengan matlamat hasil dan kapasiti pasukan anda."
+      },
+      {
+        "num": "03",
+        "title": "Bina & Lancar",
+        "desc": "Kempen, automasi CRM, dan aliran kerja dibina dan dilancarkan, dikonfigurasi dan disepadukan sepenuhnya."
+      },
+      {
+        "num": "04",
+        "title": "Optima & Skala",
+        "desc": "AI menguji dan memperuntukkan semula secara berterusan. Laporan mingguan yang jelas menunjukkan impak pendapatan, bukan metrik vaniti."
+      },
+      {
+        "num": "05",
+        "title": "Pindah & Kompau",
+        "desc": "Pasukan anda dilatih, sistem didokumenkan, dan anda memiliki mesin untuk pertumbuhan pengkompaunan jangka panjang."
+      },
+      {
+        "num": "06",
+        "title": "Ukur & Lapor",
+        "desc": "Semakan prestasi bulanan dengan pelaporan ROI yang jelas supaya setiap keputusan disokong oleh data, bukan tekaan."
+      }
     ]
   },
   "results": {
@@ -172,7 +310,8 @@
   "automation": {
     "tag": "Impak Automasi AI",
     "h2": "Mengautomasikan Kerja <em>Dalam Perniagaan Anda</em>",
-    "subtitle": "Automasi AI menghapuskan kerja manual merentasi keseluruhan operasi anda. Sistem sebenar dibina untuk PKS yang menjimatkan berjam-jam setiap minggu dan menghapuskan kesilapan mahal."
+    "subtitle": "Automasi AI menghapuskan kerja manual merentasi keseluruhan operasi anda. Sistem sebenar dibina untuk PKS yang menjimatkan berjam-jam setiap minggu dan menghapuskan kesilapan mahal.",
+    "cta": "Tempah Perundingan Percuma"
   },
   "beforeAfter": {
     "tag": "Transformasi Perniagaan",
@@ -182,14 +321,46 @@
     "colBefore": "Sebelum AI",
     "colAfter": "Selepas AI",
     "rows": [
-      { "metric": "Kos Setiap Bakal Pelanggan",     "before": "$40–$120",                "after": "$1.23–$7.62" },
-      { "metric": "Jumlah Bakal Pelanggan Bulanan", "before": "10–30 bakal pelanggan",   "after": "150–500+ bakal pelanggan" },
-      { "metric": "ROAS Kempen",                    "before": "0.8×–1.2×",               "after": "2.5×–3.2×" },
-      { "metric": "Kelajuan Susulan Bakal Pelanggan","before": "4–24 jam (manual)",      "after": "Serta-merta (automatik sepenuhnya)" },
-      { "metric": "Jam Ops Pemasaran/Minggu",       "before": "15–25 jam",               "after": "3–5 jam semakan sahaja" },
-      { "metric": "Pelaporan Dalaman",              "before": "4 jam/minggu kemasukan manual", "after": "Sifar. Automatik sepenuhnya." },
-      { "metric": "Kebolehramalan Pendapatan",      "before": "Tidak konsisten, bermusim","after": "Pertumbuhan bulanan yang boleh diramal" },
-      { "metric": "Kedudukan Persaingan",           "before": "Ketinggalan dari pengamal AI","after": "Kelebihan AI pelopor" }
+      {
+        "metric": "Kos Setiap Bakal Pelanggan",
+        "before": "$40–$120",
+        "after": "$1.23–$7.62"
+      },
+      {
+        "metric": "Jumlah Bakal Pelanggan Bulanan",
+        "before": "10–30 bakal pelanggan",
+        "after": "150–500+ bakal pelanggan"
+      },
+      {
+        "metric": "ROAS Kempen",
+        "before": "0.8×–1.2×",
+        "after": "2.5×–3.2×"
+      },
+      {
+        "metric": "Kelajuan Susulan Bakal Pelanggan",
+        "before": "4–24 jam (manual)",
+        "after": "Serta-merta (automatik sepenuhnya)"
+      },
+      {
+        "metric": "Jam Ops Pemasaran/Minggu",
+        "before": "15–25 jam",
+        "after": "3–5 jam semakan sahaja"
+      },
+      {
+        "metric": "Pelaporan Dalaman",
+        "before": "4 jam/minggu kemasukan manual",
+        "after": "Sifar. Automatik sepenuhnya."
+      },
+      {
+        "metric": "Kebolehramalan Pendapatan",
+        "before": "Tidak konsisten, bermusim",
+        "after": "Pertumbuhan bulanan yang boleh diramal"
+      },
+      {
+        "metric": "Kedudukan Persaingan",
+        "before": "Ketinggalan dari pengamal AI",
+        "after": "Kelebihan AI pelopor"
+      }
     ]
   },
   "about": {
@@ -202,12 +373,30 @@
     "marketsTitle": "Pasaran Dilayan",
     "certsTitle": "Pensijilan",
     "markets": [
-      { "flag": "🇺🇸", "label": "Amerika Syarikat" },
-      { "flag": "🇬🇧", "label": "United Kingdom" },
-      { "flag": "🇦🇪", "label": "UAE" },
-      { "flag": "🇩🇰", "label": "Denmark" },
-      { "flag": "🇵🇰", "label": "Kanada" },
-      { "flag": "🇲🇾", "label": "Malaysia" }
+      {
+        "flag": "🇺🇸",
+        "label": "Amerika Syarikat"
+      },
+      {
+        "flag": "🇬🇧",
+        "label": "United Kingdom"
+      },
+      {
+        "flag": "🇦🇪",
+        "label": "UAE"
+      },
+      {
+        "flag": "🇩🇰",
+        "label": "Denmark"
+      },
+      {
+        "flag": "🇵🇰",
+        "label": "Kanada"
+      },
+      {
+        "flag": "🇲🇾",
+        "label": "Malaysia"
+      }
     ],
     "certs": [
       "Pensijilan Google Search Ads",
@@ -234,18 +423,18 @@
     "step3Title": "Anda telah ditempah!",
     "step3Body": "Semak e-mel anda untuk jemputan kalendar. Saya akan menyemak butiran anda sebelum kita bercakap supaya kita dapat terus bermula.",
     "fields": {
-      "name":    "Nama Penuh *",
-      "email":   "Alamat E-mel *",
+      "name": "Nama Penuh *",
+      "email": "Alamat E-mel *",
       "company": "Syarikat / Perniagaan *",
-      "phone":   "Telefon (pilihan)",
-      "goal":    "Matlamat Utama *",
+      "phone": "Telefon (pilihan)",
+      "goal": "Matlamat Utama *",
       "message": "Ada lagi yang saya perlu tahu?"
     },
     "placeholders": {
-      "name":    "Nama penuh anda",
-      "email":   "anda@syarikat.com",
+      "name": "Nama penuh anda",
+      "email": "anda@syarikat.com",
       "company": "Nama syarikat anda",
-      "phone":   "+60 xx xxxx xxxx",
+      "phone": "+60 xx xxxx xxxx",
       "message": "Situasi semasa, cabaran, julat belanjawan, tempoh masa…"
     },
     "goalDefault": "Pilih matlamat utama anda",
@@ -291,11 +480,26 @@
       "Strategi Pertumbuhan AI"
     ],
     "links": [
-      { "label": "Laman Utama", "href": "/" },
-      { "label": "Keputusan",  "href": "#results" },
-      { "label": "Tentang",    "href": "#about" },
-      { "label": "Blog",       "href": "/blogs" },
-      { "label": "Hubungi",    "href": "#booking" }
+      {
+        "label": "Laman Utama",
+        "href": "/"
+      },
+      {
+        "label": "Keputusan",
+        "href": "#results"
+      },
+      {
+        "label": "Tentang",
+        "href": "#about"
+      },
+      {
+        "label": "Blog",
+        "href": "/blogs"
+      },
+      {
+        "label": "Hubungi",
+        "href": "#booking"
+      }
     ],
     "copy": "Ali Johar © 2025",
     "rights": "Semua hak terpelihara."
@@ -363,5 +567,177 @@
     "switchToEn": "Tukar ke Bahasa Inggeris",
     "stay": "Kekal dalam Melayu",
     "close": "Tutup"
+  },
+  "caseStudies": {
+    "tag": "Kajian Kes Automasi",
+    "h2": "Automasi Sebenar. <em>Hasil Sebenar.</em>",
+    "subtitle": "Empat sistem yang saya bina untuk menghapuskan kerja manual dan mengembangkan operasi secara automatik.",
+    "ctaCard": "Lihat Kajian Penuh",
+    "ctaPage": "Automatikkan ini untuk perniagaan anda",
+    "problemLabel": "Masalah",
+    "solutionLabel": "Penyelesaian",
+    "workflowLabel": "Cara ia berfungsi",
+    "resultsLabel": "Keputusan",
+    "stackLabel": "Tindanan teknologi",
+    "exampleTag": "Contoh",
+    "cases": {
+      "agency-finder": {
+        "title": "Pencari Agensi — Penjanaan Petunjuk & Pengikisan Data",
+        "problem": "Mencari agensi tempatan yang tepat dan pembuat keputusan secara manual mengambil masa berhari-hari penyelidikan bagi setiap kempen.",
+        "solution": "Portal web yang mencari Google Places dalam radius yang ditetapkan, mengimbas laman web dan mencari e-mel pembuat keputusan yang disahkan melalui aliran data pelbagai alat.",
+        "workflow": [
+          "Tetapkan kawasan & jejari carian",
+          "Cari Google Places API",
+          "Bersih & nyahpendua senarai",
+          "Cari kenalan pembuat keputusan",
+          "Eksport senarai petunjuk yang disahkan"
+        ],
+        "stack": [
+          "Next.js",
+          "Vercel",
+          "Google Places API",
+          "Upstash Redis",
+          "Hunter.io",
+          "Snov.io",
+          "Serper.dev"
+        ],
+        "metrics": [
+          {
+            "value": "337",
+            "label": "Agensi dijumpai dalam satu carian 10 batu",
+            "verified": true
+          },
+          {
+            "value": "2,201",
+            "label": "Senarai diproses & dinyahpendua secara automatik",
+            "verified": true
+          },
+          {
+            "value": "~90%",
+            "label": "Pengurangan masa prospek",
+            "verified": false
+          }
+        ]
+      },
+      "hiring-automation": {
+        "title": "Automasi Pengambilan — Indeed → WhatsApp",
+        "problem": "Menapis dan membalas pemohon kerja secara manual mengambil masa berjam-jam sehari dan menyebabkan masa tindak balas yang lambat.",
+        "solution": "Pemohon Indeed mengalir ke Google Sheet, mencetuskan mesej WhatsApp automatik dan balasan automatik berasaskan kata kunci melalui Meta WhatsApp Cloud API.",
+        "workflow": [
+          "Pemohon memohon di Indeed",
+          "Data ditangkap dalam Google Sheet",
+          "Mesej WhatsApp automatik dihantar",
+          "Balasan automatik kata kunci tangani soalan lazim",
+          "Senarai pendek disusun secara automatik"
+        ],
+        "stack": [
+          "Indeed",
+          "Google Forms",
+          "Google Sheets",
+          "Apps Script",
+          "Meta WhatsApp Cloud API"
+        ],
+        "metrics": [
+          {
+            "value": "0 min",
+            "label": "Masa tindak balas (dahulu 4–24 jam)",
+            "verified": false
+          },
+          {
+            "value": "100%",
+            "label": "Pemohon terima pengesahan segera",
+            "verified": false
+          },
+          {
+            "value": "Belum Ditentukan",
+            "label": "Jam dijimatkan setiap minggu",
+            "verified": false
+          }
+        ]
+      },
+      "social-automation": {
+        "title": "Automasi Media Sosial",
+        "problem": "Menghasilkan siaran yang konsisten dan selaras jenama untuk pelbagai platform mengambil terlalu banyak masa pasukan setiap minggu.",
+        "solution": "Siaran statik dan video yang dijana AI dengan aliran kerja semakan dan kelulusan berstruktur, kemudian penerbitan automatik mengikut jadual.",
+        "workflow": [
+          "Brif kandungan diserahkan",
+          "AI merangka siaran & visual",
+          "Semakan & kelulusan pasukan",
+          "Dijadualkan untuk penerbitan",
+          "Diterbitkan automatik merentas platform"
+        ],
+        "stack": [
+          "AI content generation",
+          "Approval workflow tool",
+          "Scheduling API",
+          "Meta API",
+          "LinkedIn API"
+        ],
+        "metrics": [
+          {
+            "value": "Belum Ditentukan",
+            "label": "Siaran diautomasikan sebulan",
+            "verified": false
+          },
+          {
+            "value": "Belum Ditentukan",
+            "label": "Jam dijimatkan setiap minggu",
+            "verified": false
+          },
+          {
+            "value": "Belum Ditentukan",
+            "label": "Platform yang diliputi",
+            "verified": false
+          }
+        ]
+      },
+      "video-processing": {
+        "title": "Pemprosesan Transkrip Video",
+        "problem": "Menukar video panjang kepada kandungan berguna (kapsyen, ringkasan, siaran blog) memerlukan berjam-jam kerja manual.",
+        "solution": "Transkripsi automatik → ringkasan, kapsyen, siaran blog dan versi terjemahan, dihantar sedia untuk diterbitkan.",
+        "workflow": [
+          "Muat naik fail video",
+          "AI mentranskrip audio",
+          "LLM jana ringkasan & blog",
+          "Kapsyen dieksport",
+          "Versi terjemahan dicipta"
+        ],
+        "stack": [
+          "Speech-to-text AI",
+          "LLM summarisation",
+          "Translation API",
+          "Caption export tool"
+        ],
+        "metrics": [
+          {
+            "value": "Belum Ditentukan",
+            "label": "Video ditranskrip",
+            "verified": false
+          },
+          {
+            "value": "Belum Ditentukan",
+            "label": "Jam dijimatkan setiap video",
+            "verified": false
+          },
+          {
+            "value": "Belum Ditentukan",
+            "label": "Format output setiap video",
+            "verified": false
+          }
+        ]
+      }
+    }
+  },
+  "achievements": {
+    "tag": "Dalam Angka",
+    "h2": "Apa yang Sistem <em>Hasilkan</em>",
+    "stat": {
+      "agencies": "Agensi dijumpai dalam satu carian",
+      "listings": "Senarai diproses secara automatik",
+      "hoursSaved": "Jam dijimatkan setiap minggu",
+      "applicants": "Pemohon diproses secara automatik",
+      "posts": "Siaran diautomasikan sebulan",
+      "videos": "Video ditranskrip"
+    }
   }
 }
