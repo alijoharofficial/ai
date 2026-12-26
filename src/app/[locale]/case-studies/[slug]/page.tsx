@@ -5,6 +5,7 @@ import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import Navbar from '@/components/nav/Navbar'
 import Footer from '@/components/sections/Footer'
+import { buildAlternates } from '@/lib/hreflang'
 
 interface StorySection {
   heading: string
@@ -78,6 +79,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${c.title} | Ali Johar`,
     description: c.challenge,
+    ...buildAlternates(`/case-studies/${slug}`),
   }
 }
 
@@ -94,6 +96,25 @@ export default async function CaseStudyDetailPage({ params }: Props) {
 
   const t = await getTranslations({ locale, namespace: 'caseStudiesPage' })
   const nextCase = await getNextCase(slug)
+
+  // Use translated fields when available (added by task-5 i18n agent)
+  let displayTitle    = c.title
+  let displayChallenge = c.challenge
+  let displayApproach = c.approach
+  let displayResults  = c.results
+  let displayMetricsLabels: string[] | null = null
+  if (locale !== 'en') {
+    try {
+      const tCs = await getTranslations({ locale, namespace: `caseStudies.${slug}` })
+      displayTitle     = tCs('title')
+      displayChallenge = tCs('challenge')
+      displayApproach  = tCs.raw('approach') as string[]
+      displayResults   = tCs.raw('results') as string[]
+      displayMetricsLabels = tCs.raw('metricsLabels') as string[]
+    } catch {
+      // Fall back to English if translations not yet added
+    }
+  }
 
   const isRtl = locale === 'ar'
   const csHref = locale === 'en' ? '/case-studies' : `/${locale}/case-studies`
@@ -123,7 +144,7 @@ export default async function CaseStudyDetailPage({ params }: Props) {
               </span>
             </div>
             <h1 className="font-serif text-3xl sm:text-4xl font-bold text-[var(--text)] leading-tight">
-              {c.title}
+              {displayTitle}
             </h1>
           </div>
 
@@ -132,7 +153,9 @@ export default async function CaseStudyDetailPage({ params }: Props) {
               {c.metrics.map((m, i) => (
                 <div key={i} className="bg-[var(--surface-2)] border border-[var(--border)] rounded-2xl p-5 text-center">
                   <div className="font-serif text-3xl font-bold text-[var(--accent)] mb-1">{m.value}</div>
-                  <div className="text-xs text-[var(--text-muted)] leading-snug">{m.label}</div>
+                  <div className="text-xs text-[var(--text-muted)] leading-snug">
+                    {displayMetricsLabels?.[i] ?? m.label}
+                  </div>
                 </div>
               ))}
             </div>
@@ -142,7 +165,7 @@ export default async function CaseStudyDetailPage({ params }: Props) {
             <h2 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-3">
               {t('challengeLabel')}
             </h2>
-            <p className="text-[var(--text-muted)] leading-relaxed">{c.challenge}</p>
+            <p className="text-[var(--text-muted)] leading-relaxed">{displayChallenge}</p>
           </section>
 
           <section className="mb-10">
@@ -150,7 +173,7 @@ export default async function CaseStudyDetailPage({ params }: Props) {
               {t('approachLabel')}
             </h2>
             <div className="flex flex-col gap-3">
-              {c.approach.map((step, i) => (
+              {displayApproach.map((step, i) => (
                 <div key={i} className={`flex items-start gap-4 ${isRtl ? 'flex-row-reverse text-right' : ''}`}>
                   <div className="w-7 h-7 rounded-full bg-[var(--accent-soft)] text-[var(--accent)] font-bold text-sm flex items-center justify-center flex-shrink-0 mt-0.5">
                     {i + 1}
@@ -166,7 +189,7 @@ export default async function CaseStudyDetailPage({ params }: Props) {
               {t('resultsLabel')}
             </h2>
             <ul className="space-y-2.5">
-              {c.results.map((r, i) => (
+              {displayResults.map((r, i) => (
                 <li key={i} className={`flex items-start gap-3 ${isRtl ? 'flex-row-reverse text-right' : ''}`}>
                   <span className="text-[var(--accent)] mt-0.5 flex-shrink-0">&#10003;</span>
                   <span className="text-sm text-[var(--text-muted)] leading-relaxed">{r}</span>

@@ -5,6 +5,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Navbar from '@/components/nav/Navbar'
 import Footer from '@/components/sections/Footer'
+import { buildAlternates } from '@/lib/hreflang'
 
 interface Post {
   id: string
@@ -19,6 +20,9 @@ interface Post {
   status?: string
   meta_title?: string
   meta_description?: string
+  title_ms?: string
+  summary_ms?: string
+  content_ms?: string
 }
 
 async function getAllPosts(): Promise<Post[]> {
@@ -53,6 +57,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: post.meta_title || post.title,
     description: post.meta_description || post.summary,
     robots: { index: true, follow: true },
+    ...buildAlternates(`/insights/${slug}`),
   }
 }
 
@@ -77,7 +82,13 @@ export default async function InsightPostPage({ params }: Props) {
   if (!post) notFound()
 
   const backHref = locale === 'en' ? '/case-studies#insights' : `/${locale}/case-studies#insights`
-  const mins = post.read_time ?? readingTime(post.content)
+
+  // Use locale-specific fields when available (ms translations added by task 5)
+  const displayTitle   = (locale === 'ms' && post.title_ms)   ? post.title_ms   : post.title
+  const displaySummary = (locale === 'ms' && post.summary_ms) ? post.summary_ms : post.summary
+  const displayContent = (locale === 'ms' && post.content_ms) ? post.content_ms : post.content
+
+  const mins = post.read_time ?? readingTime(displayContent)
   const typeBadge = post.type === 'article' ? 'Article' : 'Blog'
   const badgeClass = post.type === 'article'
     ? 'bg-[var(--badge-article)] text-[var(--badge-article-t)]'
@@ -109,19 +120,19 @@ export default async function InsightPostPage({ params }: Props) {
                 <span className="text-xs text-[var(--text-muted)]">{formatDate(post.date)}</span>
               )}
             </div>
-            <h1 className="mb-4">{post.title}</h1>
-            {post.summary && (
-              <p className="text-lg text-[var(--text-muted)] leading-relaxed">{post.summary}</p>
+            <h1 className="mb-4">{displayTitle}</h1>
+            {displaySummary && (
+              <p className="text-lg text-[var(--text-muted)] leading-relaxed">{displaySummary}</p>
             )}
           </header>
 
           <hr className="border-[var(--border)] mb-10" />
 
           {/* Body */}
-          {post.content ? (
+          {displayContent ? (
             <div
               className="prose"
-              dangerouslySetInnerHTML={{ __html: post.content }}
+              dangerouslySetInnerHTML={{ __html: displayContent }}
             />
           ) : (
             <p className="text-[var(--text-muted)]">Content coming soon.</p>

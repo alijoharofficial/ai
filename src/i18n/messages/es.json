@@ -310,13 +310,61 @@
   },
   "results": {
     "tag": "Resultados de Clientes",
-    "h2": "Cifras Reales de <em>Campañas Reales</em>"
+    "h2": "Cifras Reales de <em>Campañas Reales</em>",
+    "stats": [
+      {
+        "val": "20×",
+        "label": "ROAS",
+        "sub": "Curl by M · Suecia"
+      },
+      {
+        "val": "$1.23",
+        "label": "Costo por Lead",
+        "sub": "Build-A-Bear · Suecia"
+      },
+      {
+        "val": "500+",
+        "label": "Leads / 30 días",
+        "sub": "The Joint · EE. UU."
+      },
+      {
+        "val": "90%",
+        "label": "Automatizado",
+        "sub": "Construcción de pipelines GHL"
+      }
+    ]
   },
   "automation": {
     "tag": "Impacto de la Automatización IA",
     "h2": "Automatizando el Trabajo <em>Dentro de Tu Empresa</em>",
     "subtitle": "La automatización con IA elimina el trabajo manual en toda tu operación. Sistemas reales construidos para PYMES que ahorraron horas semanales y eliminaron errores costosos.",
-    "cta": "Reservar consulta gratuita"
+    "cta": "Reservar consulta gratuita",
+    "tools": [
+      {
+        "name": "Zapier",
+        "desc": "Conecta más de 5,000 apps en flujos de trabajo automatizados"
+      },
+      {
+        "name": "AppSheet",
+        "desc": "Apps móviles sin código para operaciones en campo"
+      },
+      {
+        "name": "Go High Level",
+        "desc": "CRM y automatización de marketing todo en uno"
+      },
+      {
+        "name": "Make (Integromat)",
+        "desc": "Automatización visual para flujos de trabajo complejos"
+      },
+      {
+        "name": "Klaviyo",
+        "desc": "Email marketing personalizado con IA"
+      },
+      {
+        "name": "AI Document AI",
+        "desc": "Extrae y clasifica datos de documentos"
+      }
+    ]
   },
   "beforeAfter": {
     "tag": "Transformación Empresarial",

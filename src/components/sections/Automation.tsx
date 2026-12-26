@@ -1,16 +1,8 @@
 import { getTranslations } from 'next-intl/server'
 
-const TOOLS = [
-  { name: 'Zapier', desc: 'Connect 5,000+ apps in automated workflows' },
-  { name: 'AppSheet', desc: 'No-code mobile apps for field operations' },
-  { name: 'Go High Level', desc: 'All-in-one CRM and marketing automation' },
-  { name: 'Make (Integromat)', desc: 'Visual automation for complex workflows' },
-  { name: 'Klaviyo', desc: 'AI-personalized email marketing' },
-  { name: 'AI Document AI', desc: 'Extract & classify data from documents' },
-]
-
 export default async function Automation() {
-  const t = await getTranslations('automation')
+  const t     = await getTranslations('automation')
+  const tools = t.raw('tools') as Array<{ name: string; desc: string }>
 
   return (
     <section id="automation" className="py-24 bg-[var(--section-alt)]">
@@ -31,7 +23,7 @@ export default async function Automation() {
           </div>
 
           <div className="lg:w-3/5 grid sm:grid-cols-2 gap-4 reveal" style={{ animationDelay: '0.1s' }}>
-            {TOOLS.map((tool, i) => (
+            {tools.map((tool, i) => (
               <div
                 key={tool.name}
                 className="card-lift bg-[var(--card-bg)] border border-[var(--card-border)] rounded-2xl p-5"

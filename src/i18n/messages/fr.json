@@ -310,13 +310,61 @@
   },
   "results": {
     "tag": "Résultats Clients",
-    "h2": "Chiffres Réels de <em>Campagnes Réelles</em>"
+    "h2": "Chiffres Réels de <em>Campagnes Réelles</em>",
+    "stats": [
+      {
+        "val": "20×",
+        "label": "ROAS",
+        "sub": "Curl by M · Suède"
+      },
+      {
+        "val": "$1.23",
+        "label": "Coût par Lead",
+        "sub": "Build-A-Bear · Suède"
+      },
+      {
+        "val": "500+",
+        "label": "Leads / 30 jours",
+        "sub": "The Joint · États-Unis"
+      },
+      {
+        "val": "90%",
+        "label": "Automatisé",
+        "sub": "Construction de pipelines GHL"
+      }
+    ]
   },
   "automation": {
     "tag": "Impact de l'Automatisation IA",
     "h2": "Automatiser le Travail <em>Dans Votre Entreprise</em>",
     "subtitle": "L'automatisation IA élimine le travail manuel dans l'ensemble de votre opération. De vrais systèmes construits pour les PME qui ont économisé des heures chaque semaine et éliminé les erreurs coûteuses.",
-    "cta": "Réserver une consultation gratuite"
+    "cta": "Réserver une consultation gratuite",
+    "tools": [
+      {
+        "name": "Zapier",
+        "desc": "Connectez plus de 5 000 applications dans des flux automatisés"
+      },
+      {
+        "name": "AppSheet",
+        "desc": "Applications mobiles sans code pour les opérations terrain"
+      },
+      {
+        "name": "Go High Level",
+        "desc": "CRM et automatisation marketing tout-en-un"
+      },
+      {
+        "name": "Make (Integromat)",
+        "desc": "Automatisation visuelle pour les flux de travail complexes"
+      },
+      {
+        "name": "Klaviyo",
+        "desc": "Email marketing personnalisé par IA"
+      },
+      {
+        "name": "AI Document AI",
+        "desc": "Extraire et classer des données depuis les documents"
+      }
+    ]
   },
   "beforeAfter": {
     "tag": "Transformation des Affaires",

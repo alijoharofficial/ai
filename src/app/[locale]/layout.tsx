@@ -16,20 +16,12 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  return {
-    alternates: {
-      languages: {
-        'x-default': 'https://alijohar.work',
-        en: 'https://alijohar.work',
-        ms: 'https://alijohar.work/ms',
-        zh: 'https://alijohar.work/zh',
-        ta: 'https://alijohar.work/ta',
-        ar: 'https://alijohar.work/ar',
-        es: 'https://alijohar.work/es',
-        fr: 'https://alijohar.work/fr',
-      },
-    },
-  }
+  // Hreflang alternates are set per-page (home, case study, blog post) with their own paths.
+  // The layout only sets the canonical for the locale root to avoid duplicate root alternates.
+  const { locale } = await params
+  const base = 'https://alijohar.work'
+  const href = locale === 'en' ? base : `${base}/${locale}`
+  return { alternates: { canonical: href } }
 }
 
 export default async function LocaleLayout({ children, params }: Props) {

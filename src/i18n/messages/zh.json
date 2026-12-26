@@ -310,13 +310,61 @@
   },
   "results": {
     "tag": "客户成果",
-    "h2": "来自<em>真实活动</em>的真实数字"
+    "h2": "来自<em>真实活动</em>的真实数字",
+    "stats": [
+      {
+        "val": "20×",
+        "label": "广告支出回报率",
+        "sub": "Curl by M · 瑞典"
+      },
+      {
+        "val": "$1.23",
+        "label": "每条线索成本",
+        "sub": "Build-A-Bear · 瑞典"
+      },
+      {
+        "val": "500+",
+        "label": "30天内获得的线索",
+        "sub": "The Joint · 美国"
+      },
+      {
+        "val": "90%",
+        "label": "已自动化",
+        "sub": "GHL 渠道建设"
+      }
+    ]
   },
   "automation": {
     "tag": "AI自动化影响",
     "h2": "自动化<em>业务内部</em>的工作",
     "subtitle": "AI自动化消除整个运营中的手动工作。为中小企业构建的真实系统每周节省数小时并消除代价高昂的错误。",
-    "cta": "预约免费咨询"
+    "cta": "预约免费咨询",
+    "tools": [
+      {
+        "name": "Zapier",
+        "desc": "在自动化工作流中连接5,000多个应用"
+      },
+      {
+        "name": "AppSheet",
+        "desc": "适用于现场操作的无代码移动应用"
+      },
+      {
+        "name": "Go High Level",
+        "desc": "一站式CRM和营销自动化平台"
+      },
+      {
+        "name": "Make (Integromat)",
+        "desc": "适用于复杂工作流的可视化自动化"
+      },
+      {
+        "name": "Klaviyo",
+        "desc": "AI个性化邮件营销"
+      },
+      {
+        "name": "AI Document AI",
+        "desc": "从文档中提取和分类数据"
+      }
+    ]
   },
   "beforeAfter": {
     "tag": "业务转型",

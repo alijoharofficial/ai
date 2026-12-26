@@ -310,13 +310,61 @@
   },
   "results": {
     "tag": "Keputusan Pelanggan",
-    "h2": "Angka Sebenar dari <em>Kempen Sebenar</em>"
+    "h2": "Angka Sebenar dari <em>Kempen Sebenar</em>",
+    "stats": [
+      {
+        "val": "20×",
+        "label": "ROAS",
+        "sub": "Curl by M · Sweden"
+      },
+      {
+        "val": "$1.23",
+        "label": "Kos per Prospek",
+        "sub": "Build-A-Bear · Sweden"
+      },
+      {
+        "val": "500+",
+        "label": "Prospek / 30 hari",
+        "sub": "The Joint · USA"
+      },
+      {
+        "val": "90%",
+        "label": "Diotomatikkan",
+        "sub": "Pembinaan saluran GHL"
+      }
+    ]
   },
   "automation": {
     "tag": "Impak Automasi AI",
     "h2": "Mengautomasikan Kerja <em>Dalam Perniagaan Anda</em>",
     "subtitle": "Automasi AI menghapuskan kerja manual merentasi keseluruhan operasi anda. Sistem sebenar dibina untuk PKS yang menjimatkan berjam-jam setiap minggu dan menghapuskan kesilapan mahal.",
-    "cta": "Tempah Perundingan Percuma"
+    "cta": "Tempah Perundingan Percuma",
+    "tools": [
+      {
+        "name": "Zapier",
+        "desc": "Hubungkan 5,000+ apl dalam aliran kerja automatik"
+      },
+      {
+        "name": "AppSheet",
+        "desc": "Apl mudah alih tanpa kod untuk operasi lapangan"
+      },
+      {
+        "name": "Go High Level",
+        "desc": "CRM dan automasi pemasaran serba lengkap"
+      },
+      {
+        "name": "Make (Integromat)",
+        "desc": "Automasi visual untuk aliran kerja yang kompleks"
+      },
+      {
+        "name": "Klaviyo",
+        "desc": "Pemasaran e-mel diperkasakan AI"
+      },
+      {
+        "name": "AI Document AI",
+        "desc": "Ekstrak dan kelaskan data daripada dokumen"
+      }
+    ]
   },
   "beforeAfter": {
     "tag": "Transformasi Perniagaan",

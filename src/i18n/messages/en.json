@@ -310,13 +310,61 @@
   },
   "results": {
     "tag": "Client Results",
-    "h2": "Real Numbers from <em>Real Campaigns</em>"
+    "h2": "Real Numbers from <em>Real Campaigns</em>",
+    "stats": [
+      {
+        "val": "20×",
+        "label": "ROAS",
+        "sub": "Curl by M · Sweden"
+      },
+      {
+        "val": "$1.23",
+        "label": "Cost per Lead",
+        "sub": "Build-A-Bear · Sweden"
+      },
+      {
+        "val": "500+",
+        "label": "Leads / 30 days",
+        "sub": "The Joint · USA"
+      },
+      {
+        "val": "90%",
+        "label": "Automated",
+        "sub": "GHL pipeline builds"
+      }
+    ]
   },
   "automation": {
     "tag": "AI Automation Impact",
     "h2": "Automating the Work <em>Inside Your Business</em>",
     "subtitle": "AI automation eliminates manual work across your entire operation. Real systems built for SMEs that saved hours weekly and eliminated costly errors.",
-    "cta": "Book a Free Consultation"
+    "cta": "Book a Free Consultation",
+    "tools": [
+      {
+        "name": "Zapier",
+        "desc": "Connect 5,000+ apps in automated workflows"
+      },
+      {
+        "name": "AppSheet",
+        "desc": "No-code mobile apps for field operations"
+      },
+      {
+        "name": "Go High Level",
+        "desc": "All-in-one CRM and marketing automation"
+      },
+      {
+        "name": "Make (Integromat)",
+        "desc": "Visual automation for complex workflows"
+      },
+      {
+        "name": "Klaviyo",
+        "desc": "AI-personalized email marketing"
+      },
+      {
+        "name": "AI Document AI",
+        "desc": "Extract and classify data from documents"
+      }
+    ]
   },
   "beforeAfter": {
     "tag": "Business Transformation",
