@@ -479,9 +479,13 @@
       "name": "全名 *",
       "email": "电子邮箱 *",
       "company": "公司/企业 *",
-      "phone": "电话（可选）",
+      "phone": "电话号码",
       "goal": "主要目标 *",
-      "message": "还有什么我需要了解的？"
+      "message": "还有什么我需要了解的？",
+      "website": "网站（可选）",
+      "service": "服务兴趣 *",
+      "budget": "预算范围",
+      "preferredContact": "首选联系方式"
     },
     "placeholders": {
       "name": "您的全名",
@@ -519,7 +523,24 @@
       "免费·无承诺",
       "30分钟视频通话",
       "真实战略，非销售推介"
-    ]
+    ],
+    "serviceDefault": "您需要什么帮助？",
+    "budgetDefault": "选择预算范围",
+    "budgets": [
+      "低于 RM 2,000/月",
+      "RM 2,000 - RM 5,000/月",
+      "RM 5,000 - RM 10,000/月",
+      "RM 10,000 - RM 20,000/月",
+      "超过 RM 20,000/月",
+      "尚不确定"
+    ],
+    "contactOptions": {
+      "email": "电子邮件",
+      "phone": "电话",
+      "whatsapp": "WhatsApp"
+    },
+    "backStep": "返回",
+    "errorPhone": "请为您的首选联系方式添加电话号码。"
   },
   "footer": {
     "tagline": "面向中小企业的AI营销与自动化。精准付费广告、CRM自动化和推动可量化增长的AI系统。",

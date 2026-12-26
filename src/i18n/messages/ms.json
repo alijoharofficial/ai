@@ -479,9 +479,13 @@
       "name": "Nama Penuh *",
       "email": "Alamat E-mel *",
       "company": "Syarikat / Perniagaan *",
-      "phone": "Telefon (pilihan)",
+      "phone": "Nombor Telefon",
       "goal": "Matlamat Utama *",
-      "message": "Ada lagi yang saya perlu tahu?"
+      "message": "Ada lagi yang saya perlu tahu?",
+      "website": "Laman web (pilihan)",
+      "service": "Minat Perkhidmatan *",
+      "budget": "Julat Bajet",
+      "preferredContact": "Kaedah Hubungan Pilihan"
     },
     "placeholders": {
       "name": "Nama penuh anda",
@@ -519,7 +523,24 @@
       "Percuma · Tiada komitmen",
       "Panggilan video 30 minit",
       "Strategi sebenar, bukan promosi jualan"
-    ]
+    ],
+    "serviceDefault": "Apakah yang anda perlukan bantuan?",
+    "budgetDefault": "Pilih julat bajet",
+    "budgets": [
+      "Bawah RM 2,000/bln",
+      "RM 2,000 - RM 5,000/bln",
+      "RM 5,000 - RM 10,000/bln",
+      "RM 10,000 - RM 20,000/bln",
+      "Lebih RM 20,000/bln",
+      "Belum pasti"
+    ],
+    "contactOptions": {
+      "email": "E-mel",
+      "phone": "Telefon",
+      "whatsapp": "WhatsApp"
+    },
+    "backStep": "Kembali",
+    "errorPhone": "Sila tambah nombor telefon untuk kaedah hubungan pilihan anda."
   },
   "footer": {
     "tagline": "Pemasaran AI & Automasi untuk PKS. Media berbayar tepat, automasi CRM & sistem AI yang memacu pertumbuhan yang boleh diukur.",
