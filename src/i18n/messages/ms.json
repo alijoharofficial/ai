@@ -817,7 +817,11 @@
   "selectedWork": {
     "tag": "Kerja Terpilih",
     "h2": "Projek yang <em>memberikan hasil</em>",
-    "viewAll": "Lihat semua kajian kes"
+    "viewAll": "Lihat semua kajian kes",
+    "readCase": "Baca kajian kes",
+    "tabCases": "Kajian kes",
+    "tabInsights": "Wawasan",
+    "viewAllInsights": "Lihat semua wawasan"
   },
   "achievements": {
     "tag": "Dalam Angka",

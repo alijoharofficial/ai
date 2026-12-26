@@ -835,7 +835,11 @@
   "selectedWork": {
     "tag": "Selected Work",
     "h2": "Projects that <em>delivered</em>",
-    "viewAll": "View all case studies"
+    "viewAll": "View all case studies",
+    "readCase": "Read case study",
+    "tabCases": "Case studies",
+    "tabInsights": "Insights",
+    "viewAllInsights": "View all insights"
   },
   "achievements": {
     "tag": "By the Numbers",

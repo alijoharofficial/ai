@@ -817,7 +817,11 @@
   "selectedWork": {
     "tag": "Trabajo Seleccionado",
     "h2": "Proyectos que <em>entregaron</em>",
-    "viewAll": "Ver todos los casos de estudio"
+    "viewAll": "Ver todos los casos de estudio",
+    "readCase": "Leer caso de estudio",
+    "tabCases": "Casos de estudio",
+    "tabInsights": "Perspectivas",
+    "viewAllInsights": "Ver todas las perspectivas"
   },
   "achievements": {
     "tag": "En Números",

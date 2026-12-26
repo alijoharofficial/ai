@@ -817,7 +817,11 @@
   "selectedWork": {
     "tag": "精选作品",
     "h2": "交付成果的<em>项目</em>",
-    "viewAll": "查看所有案例研究"
+    "viewAll": "查看所有案例研究",
+    "readCase": "阅读案例研究",
+    "tabCases": "案例研究",
+    "tabInsights": "洞察",
+    "viewAllInsights": "查看所有洞察"
   },
   "achievements": {
     "tag": "数据说话",

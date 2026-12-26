@@ -817,7 +817,11 @@
   "selectedWork": {
     "tag": "Travaux Sélectionnés",
     "h2": "Projets qui ont <em>livré</em>",
-    "viewAll": "Voir toutes les études de cas"
+    "viewAll": "Voir toutes les études de cas",
+    "readCase": "Lire l'étude de cas",
+    "tabCases": "Études de cas",
+    "tabInsights": "Perspectives",
+    "viewAllInsights": "Voir toutes les perspectives"
   },
   "achievements": {
     "tag": "En Chiffres",

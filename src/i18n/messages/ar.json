@@ -817,7 +817,11 @@
   "selectedWork": {
     "tag": "أعمال مختارة",
     "h2": "مشاريع <em>حققت نتائج</em>",
-    "viewAll": "عرض جميع دراسات الحالة"
+    "viewAll": "عرض جميع دراسات الحالة",
+    "readCase": "اقرأ دراسة الحالة",
+    "tabCases": "دراسات الحالة",
+    "tabInsights": "الرؤى",
+    "viewAllInsights": "عرض جميع الرؤى"
   },
   "achievements": {
     "tag": "بالأرقام",
