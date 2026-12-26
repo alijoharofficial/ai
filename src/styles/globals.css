@@ -274,6 +274,9 @@ a {
   }
 }
 
+/* ── Carousel scrollbar hide ── */
+.carousel-track::-webkit-scrollbar { display: none; }
+
 /* ── Card hover lift ── */
 .card-lift {
   transition: transform 200ms ease, box-shadow 200ms ease;

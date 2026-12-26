@@ -860,7 +860,11 @@
     "readCase": "Read case study",
     "tabCases": "Case studies",
     "tabInsights": "Insights",
-    "viewAllInsights": "View all insights"
+    "viewAllInsights": "View all insights",
+    "carouselLabel": "Case studies carousel",
+    "prevSlide": "Previous case study",
+    "nextSlide": "Next case study",
+    "goToSlide": "Go to slide {index}"
   },
   "achievements": {
     "tag": "By the Numbers",

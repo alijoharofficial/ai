@@ -842,7 +842,11 @@
     "readCase": "Lire l'étude de cas",
     "tabCases": "Études de cas",
     "tabInsights": "Perspectives",
-    "viewAllInsights": "Voir toutes les perspectives"
+    "viewAllInsights": "Voir toutes les perspectives",
+    "carouselLabel": "Carrousel des études de cas",
+    "prevSlide": "Étude de cas précédente",
+    "nextSlide": "Étude de cas suivante",
+    "goToSlide": "Aller à la diapositive {index}"
   },
   "achievements": {
     "tag": "En Chiffres",

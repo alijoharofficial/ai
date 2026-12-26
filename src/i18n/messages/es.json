@@ -842,7 +842,11 @@
     "readCase": "Leer caso de estudio",
     "tabCases": "Casos de estudio",
     "tabInsights": "Perspectivas",
-    "viewAllInsights": "Ver todas las perspectivas"
+    "viewAllInsights": "Ver todas las perspectivas",
+    "carouselLabel": "Carrusel de casos de estudio",
+    "prevSlide": "Caso de estudio anterior",
+    "nextSlide": "Siguiente caso de estudio",
+    "goToSlide": "Ir a la diapositiva {index}"
   },
   "achievements": {
     "tag": "En Números",

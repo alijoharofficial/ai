@@ -2,12 +2,15 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import CaseStudyCarousel from '@/components/ui/CaseStudyCarousel'
 
 interface CaseItem {
   slug: string
   title: string
   industry: string
   service: string
+  metrics: Array<{ value: string; label: string }>
+  challenge: string
   href: string
 }
 
@@ -28,6 +31,8 @@ interface Props {
   labelInsights: string
   viewAllLabel: string
   viewAllInsightsLabel: string
+  readCaseLabel: string
+  locale: string
 }
 
 export default function HomeMobileTabs({
@@ -39,8 +44,26 @@ export default function HomeMobileTabs({
   labelInsights,
   viewAllLabel,
   viewAllInsightsLabel,
+  readCaseLabel,
+  locale,
 }: Props) {
   const [tab, setTab] = useState<'cases' | 'insights'>('cases')
+
+  // Convert CaseItem[] to the shape CaseStudyCarousel expects (CaseStudy interface)
+  const carouselItems = caseStudies.map(cs => ({
+    slug: cs.slug,
+    title: cs.title,
+    industry: cs.industry,
+    service: cs.service,
+    metrics: cs.metrics,
+    challenge: cs.challenge,
+    published: true,
+    featured: true,
+    order: 0,
+    approach: [] as string[],
+    results: [] as string[],
+    stack: [] as string[],
+  }))
 
   return (
     <div>
@@ -68,25 +91,14 @@ export default function HomeMobileTabs({
         </button>
       </div>
 
-      {/* Case studies tab */}
+      {/* Case studies tab — carousel showing all featured */}
       {tab === 'cases' && (
         <div>
-          <div className="grid sm:grid-cols-2 gap-4">
-            {caseStudies.slice(0, 4).map(cs => (
-              <Link
-                key={cs.slug}
-                href={cs.href}
-                className="group flex flex-col gap-2 p-4 rounded-xl border border-[var(--border)] bg-[var(--surface-2)] hover:border-[var(--accent)]/40 transition-colors"
-              >
-                <span className="text-[10px] font-medium text-[var(--text-muted)] uppercase tracking-wide">
-                  {cs.industry} · {cs.service.replace(/-/g, ' ')}
-                </span>
-                <span className="font-serif font-semibold text-[var(--text)] leading-snug group-hover:text-[var(--accent)] transition-colors line-clamp-2">
-                  {cs.title}
-                </span>
-              </Link>
-            ))}
-          </div>
+          <CaseStudyCarousel
+            items={carouselItems as Parameters<typeof CaseStudyCarousel>[0]['items']}
+            locale={locale}
+            readCaseLabel={readCaseLabel}
+          />
           <Link
             href={viewAllCases}
             className="inline-block mt-5 text-sm font-medium text-[var(--accent)] hover:underline"

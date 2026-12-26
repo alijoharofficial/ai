@@ -1,62 +1,17 @@
 import Link from 'next/link'
 import { getTranslations } from 'next-intl/server'
 import HomeMobileTabs from '@/components/ui/HomeMobileTabs'
+import CaseStudyCarousel from '@/components/ui/CaseStudyCarousel'
 import { getFeaturedCaseStudies, getPublishedPosts } from '@/lib/cms'
-
-const SERVICE_COLORS: Record<string, string> = {
-  'paid-media':  'bg-[var(--accent-soft)] text-[var(--accent)]',
-  'automation':  'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400',
-  'web-content': 'bg-purple-500/10 text-purple-600 dark:text-purple-400',
-}
 
 export default async function SelectedWork({ locale }: { locale: string }) {
   const t       = await getTranslations('selectedWork')
-  const studies = await getFeaturedCaseStudies()
+  const studies = await getFeaturedCaseStudies(10)
   const posts   = (await getPublishedPosts()).slice(0, 4)
   const prefix  = locale === 'en' ? '' : `/${locale}`
 
-  const caseCards = studies.map(study => {
-    const href     = `${prefix}/case-studies/${study.slug}`
-    const badgeCls = SERVICE_COLORS[study.service] ?? SERVICE_COLORS['paid-media']
-    return (
-      <Link
-        key={study.slug}
-        href={href}
-        className="group flex flex-col p-6 rounded-2xl border border-[var(--border)] bg-[var(--surface-2)] hover:border-[var(--accent)]/40 hover:-translate-y-1 transition-all duration-200"
-      >
-        <div className="flex flex-wrap gap-2 mb-4">
-          <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-[var(--border)]/60 text-[var(--text-muted)]">
-            {study.industry}
-          </span>
-          <span className={`text-xs font-medium px-2.5 py-1 rounded-full ${badgeCls}`}>
-            {study.service.replace(/-/g, ' ')}
-          </span>
-        </div>
-        <h3 className="font-serif font-bold text-[var(--text)] mb-3 leading-snug group-hover:text-[var(--accent)] transition-colors flex-1">
-          {study.title}
-        </h3>
-        <p className="text-sm text-[var(--text-muted)] leading-relaxed mb-4 line-clamp-3">
-          {study.challenge}
-        </p>
-        {study.metrics.length > 0 && (
-          <div className="grid grid-cols-2 gap-3 mb-4">
-            {study.metrics.slice(0, 2).map((m, i) => (
-              <div key={i} className="bg-[var(--accent-soft)] rounded-xl p-3 text-center">
-                <div className="font-serif font-bold text-[var(--accent)] text-lg leading-none">{m.value}</div>
-                <div className="text-[10px] text-[var(--text-muted)] mt-1 leading-tight">{m.label}</div>
-              </div>
-            ))}
-          </div>
-        )}
-        <span className="mt-auto text-sm font-medium text-[var(--accent)] group-hover:underline">
-          {t('readCase')} →
-        </span>
-      </Link>
-    )
-  })
-
   return (
-    <section id="selected-work" className="py-20 px-5 sm:px-8 bg-[var(--surface)]">
+    <section id="selected-work" className="py-20 px-5 sm:px-8 bg-[var(--surface)] overflow-hidden">
       <div className="max-w-[1200px] mx-auto">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-12">
           <div>
@@ -68,7 +23,6 @@ export default async function SelectedWork({ locale }: { locale: string }) {
               dangerouslySetInnerHTML={{ __html: t.raw('h2') as string }}
             />
           </div>
-          {/* "View all" only shown on desktop alongside desktop grid */}
           <Link
             href={`${prefix}/case-studies`}
             className="hidden lg:inline text-sm font-medium text-[var(--accent)] hover:underline whitespace-nowrap"
@@ -77,9 +31,9 @@ export default async function SelectedWork({ locale }: { locale: string }) {
           </Link>
         </div>
 
-        {/* Desktop (≥1024px): featured case study cards */}
-        <div className="hidden lg:grid grid-cols-3 gap-6">
-          {caseCards}
+        {/* Desktop (≥1024px): carousel */}
+        <div className="hidden lg:block">
+          <CaseStudyCarousel items={studies} locale={locale} readCaseLabel={t('readCase')} />
         </div>
 
         {/* Mobile/tablet (<1024px): tabbed compact section */}
@@ -90,6 +44,8 @@ export default async function SelectedWork({ locale }: { locale: string }) {
               title: s.title,
               industry: s.industry,
               service: s.service,
+              metrics: s.metrics,
+              challenge: s.challenge,
               href: `${prefix}/case-studies/${s.slug}`,
             }))}
             posts={posts.map(p => ({
@@ -105,6 +61,8 @@ export default async function SelectedWork({ locale }: { locale: string }) {
             labelInsights={t('tabInsights')}
             viewAllLabel={t('viewAll')}
             viewAllInsightsLabel={t('viewAllInsights')}
+            readCaseLabel={t('readCase')}
+            locale={locale}
           />
         </div>
       </div>

@@ -842,7 +842,11 @@
     "readCase": "Baca kajian kes",
     "tabCases": "Kajian kes",
     "tabInsights": "Wawasan",
-    "viewAllInsights": "Lihat semua wawasan"
+    "viewAllInsights": "Lihat semua wawasan",
+    "carouselLabel": "Karusel kajian kes",
+    "prevSlide": "Kajian kes sebelumnya",
+    "nextSlide": "Kajian kes seterusnya",
+    "goToSlide": "Pergi ke slaid {index}"
   },
   "achievements": {
     "tag": "Dalam Angka",

@@ -842,7 +842,11 @@
     "readCase": "வழக்கு ஆய்வு படிக்க",
     "tabCases": "வழக்கு ஆய்வுகள்",
     "tabInsights": "நுண்ணறிவு",
-    "viewAllInsights": "அனைத்து நுண்ணறிவுகளையும் காண"
+    "viewAllInsights": "அனைத்து நுண்ணறிவுகளையும் காண",
+    "carouselLabel": "வழக்கு ஆய்வு சுழற்சி",
+    "prevSlide": "முந்தைய வழக்கு ஆய்வு",
+    "nextSlide": "அடுத்த வழக்கு ஆய்வு",
+    "goToSlide": "சரிவு {index} க்கு செல்லவும்"
   },
   "achievements": {
     "tag": "எண்களில்",

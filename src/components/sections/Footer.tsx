@@ -47,12 +47,13 @@ export default async function Footer({ locale }: { locale: string }) {
   const year = new Date().getFullYear()
 
   return (
-    <footer className="border-t border-[var(--border)] bg-[var(--surface)] mt-24">
+    <footer className="border-t border-[var(--border)] bg-[var(--footer-bg)]">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8 py-16">
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-10">
+        {/* Desktop: 5-col grid (brand×2, Services, Quick Links, Cases). Mobile: brand full-width then 2-col grid. */}
+        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 gap-10">
 
           {/* Brand — full width on mobile, 2 cols on lg */}
-          <div className="col-span-2 sm:col-span-3 lg:col-span-2">
+          <div className="col-span-2 lg:col-span-2">
             <div className="flex items-center gap-2 mb-4">
               <span className="w-8 h-8 rounded-lg bg-[var(--accent)] flex items-center justify-center text-[var(--accent-contrast)] font-bold text-sm">
                 AJ
@@ -147,9 +148,9 @@ export default async function Footer({ locale }: { locale: string }) {
             </div>
           )}
 
-          {/* Popular Blogs */}
+          {/* Popular Blogs — hidden on desktop, visible on mobile/tablet */}
           {blogLinks.length > 0 && (
-            <div>
+            <div className="lg:hidden">
               <h3 className="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-4">
                 {t('popularBlogsTitle')}
               </h3>
