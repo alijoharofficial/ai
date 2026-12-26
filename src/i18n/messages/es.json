@@ -1,18 +1,18 @@
 {
   "meta": {
     "home": {
-      "title": "Ali Johar — Consultor de Marketing y Automatización con IA | Kuala Lumpur",
+      "title": "Ali Johar | Consultor de Marketing y Automatización con IA | Kuala Lumpur",
       "description": "Sistemas de marketing impulsados por IA que reducen el CPL, aumentan los leads y maximizan el ROAS. Con sede en Kuala Lumpur. Reserva una llamada estratégica gratuita."
     },
     "blogs": {
-      "title": "Blog — Ali Johar",
+      "title": "Blog | Ali Johar",
       "description": "Perspectivas sobre marketing con IA, automatización y crecimiento de Ali Johar."
     },
     "login": {
-      "title": "Acceso Admin — Ali Johar"
+      "title": "Acceso Admin | Ali Johar"
     },
     "caseStudies": {
-      "title": "Casos de Estudio — Ali Johar",
+      "title": "Casos de Estudio | Ali Johar",
       "description": "Diez proyectos reales en publicidad de pago, automatización y web."
     }
   },
@@ -44,7 +44,7 @@
     "cta1": "Reservar Consulta Gratuita",
     "cta2": "Ver Resultados",
     "available": "Disponible para Proyectos",
-    "photoAlt": "Ali Johar — Consultor de Marketing IA",
+    "photoAlt": "Ali Johar, Consultor de Marketing IA",
     "stats": {
       "experience": {
         "val": "10 +",
@@ -92,16 +92,40 @@
     "tag": "Lo Que Hago",
     "h2": "Servicios Creados para el <em>Crecimiento Real del Negocio</em>",
     "tabs": {
-      "1": "Publicidad IA",
-      "2": "Analítica",
-      "3": "Embudo y CRO",
-      "4": "Automatización GHL",
-      "5": "Automatización Empresarial",
-      "6": "Estrategia IA",
-      "7": "Automatización de Procesos"
+      "1": "Automatización de Procesos",
+      "2": "Publicidad IA",
+      "3": "Analítica",
+      "4": "Embudo y CRO",
+      "5": "Automatización GHL",
+      "6": "Automatización Empresarial",
+      "7": "Estrategia IA"
     },
     "panels": {
       "1": {
+        "h3": "Automatización de Procesos y Flujos de IA",
+        "p": "Construyo automatizaciones que ahorran horas a los equipos cada semana: generación de leads, pipelines de contratación, producción de contenido y flujos de datos, usando APIs, IA y herramientas sin código.",
+        "features": [
+          {
+            "name": "Automatización de Generación de Leads",
+            "desc": "Encuentra, califica y contacta a tomadores de decisiones automáticamente con cascadas de datos multi-herramienta"
+          },
+          {
+            "name": "Automatización del Pipeline de Contratación",
+            "desc": "Filtra candidatos, envía mensajes de WhatsApp y gestiona listas sin trabajo manual"
+          },
+          {
+            "name": "Automatización de Contenido y Redes Sociales",
+            "desc": "Posts generados por IA con flujos de revisión y autopublicación en plataformas"
+          },
+          {
+            "name": "Procesamiento de Video y Documentos",
+            "desc": "Transcribe, resume y reutiliza contenido de video de larga duración automáticamente"
+          }
+        ],
+        "statVal": "10+",
+        "statLabel": "Horas Ahorradas/Semana"
+      },
+      "2": {
         "h3": "Gestión de Publicidad de Pago con IA",
         "p": "Campañas en Google, Meta, TikTok y LinkedIn gestionadas por IA con pujas inteligentes, audiencias dinámicas y optimización creativa automatizada.",
         "features": [
@@ -125,7 +149,7 @@
         "statVal": "20×",
         "statLabel": "ROAS"
       },
-      "2": {
+      "3": {
         "h3": "Analítica, Seguimiento y Atribución",
         "p": "Visibilidad completa del embudo desde el primer clic hasta el cierre. Implementación de GA4, Tag Manager, paneles de Looker Studio y modelado de atribución.",
         "features": [
@@ -149,7 +173,7 @@
         "statVal": "100%",
         "statLabel": "Precisión de Datos"
       },
-      "3": {
+      "4": {
         "h3": "Diseño de Embudos y Optimización de Conversiones",
         "p": "La mayoría de los embudos de PYMES pierden entre el 70 y el 90% del tráfico antes de la conversión. Audito todo el recorrido del cliente e implemento CRO que convierte visitantes en compradores.",
         "features": [
@@ -173,7 +197,7 @@
         "statVal": "+28%",
         "statLabel": "Mejora CVR"
       },
-      "4": {
+      "5": {
         "h3": "Go High Level (GHL) CRM y Automatización de Marketing",
         "p": "Construyo todo tu pipeline de ventas y marketing dentro de GHL para llevar a un lead desde el primer contacto hasta el cierre, completamente automatizado.",
         "features": [
@@ -197,9 +221,9 @@
         "statVal": "1.000+",
         "statLabel": "Cuentas GHL"
       },
-      "5": {
+      "6": {
         "h3": "Automatización de Procesos Empresariales",
-        "p": "Mapeo y automatizo el trabajo manual repetitivo dentro de tu negocio — desde informes internos hasta onboarding de clientes — usando Make.com, AppSheet y agentes de IA.",
+        "p": "Mapeo y automatizo el trabajo manual repetitivo dentro de tu negocio (desde informes internos hasta onboarding de clientes) usando Make.com, AppSheet y agentes de IA.",
         "features": [
           {
             "name": "Automatización Make.com",
@@ -221,9 +245,9 @@
         "statVal": "15–25",
         "statLabel": "Horas Ahorradas/Semana"
       },
-      "6": {
+      "7": {
         "h3": "Estrategia de Marketing IA y Hoja de Ruta",
-        "p": "Una hoja de ruta de marketing y automatización con IA de 90 días construida para tu negocio, objetivos y presupuesto específicos — con victorias rápidas primero y un sistema de capitalización a largo plazo.",
+        "p": "Una hoja de ruta de marketing y automatización con IA de 90 días construida para tu negocio, objetivos y presupuesto específicos, con victorias rápidas primero y un sistema de capitalización a largo plazo.",
         "features": [
           {
             "name": "Auditoría IA Completa",
@@ -244,30 +268,6 @@
         ],
         "statVal": "90",
         "statLabel": "Días de Plan"
-      },
-      "7": {
-        "h3": "Automatización de Procesos y Flujos de IA",
-        "p": "Construyo automatizaciones que ahorran horas a los equipos cada semana: generación de leads, pipelines de contratación, producción de contenido y flujos de datos — usando APIs, IA y herramientas sin código.",
-        "features": [
-          {
-            "name": "Automatización de Generación de Leads",
-            "desc": "Encuentra, califica y contacta a tomadores de decisiones automáticamente con cascadas de datos multi-herramienta"
-          },
-          {
-            "name": "Automatización del Pipeline de Contratación",
-            "desc": "Filtra candidatos, envía mensajes de WhatsApp y gestiona listas sin trabajo manual"
-          },
-          {
-            "name": "Automatización de Contenido y Redes Sociales",
-            "desc": "Posts generados por IA con flujos de revisión y autopublicación en plataformas"
-          },
-          {
-            "name": "Procesamiento de Video y Documentos",
-            "desc": "Transcribe, resume y reutiliza contenido de video de larga duración automáticamente"
-          }
-        ],
-        "statVal": "10+",
-        "statLabel": "Horas Ahorradas/Semana"
       }
     },
     "cta": "Comenzar"
@@ -370,8 +370,8 @@
   },
   "about": {
     "tag": "La Persona Detrás de la Estrategia",
-    "h2": "Ali Johar — Tu <em>Socio de Crecimiento con IA</em>",
-    "photo2Alt": "Ali Johar — Acerca de",
+    "h2": "Ali Johar, Tu <em>Socio de Crecimiento con IA</em>",
+    "photo2Alt": "Ali Johar, Acerca de",
     "yearsExp": "Años de Experiencia",
     "body1": "Soy Ali Johar, Especialista en Automatización de Marketing con IA con más de 10 años de experiencia trabajando con marcas en EE.UU., UK, EAU, Dinamarca y Canadá. Mi trabajo se encuentra en la intersección del marketing de rendimiento y la automatización inteligente.",
     "body2": "He construido ecosistemas CRM en Go High Level para más de 1.000 ubicaciones de clínicas, gestionado más de 1.000 cuentas publicitarias en Google, Meta y TikTok, y diseñado automatización multicanal que funciona por email, SMS y WhatsApp. He liderado equipos de más de 20 especialistas y tengo el hábito de convertir datos brutos de rendimiento en estrategia que realmente mueve la aguja.",
@@ -417,7 +417,7 @@
     "h2": "Lo Último del <em>Blog</em>",
     "readMore": "Leer artículo →",
     "viewAll": "Ver todos los artículos →",
-    "empty": "Aún no hay artículos — vuelve pronto."
+    "empty": "Aún no hay artículos, vuelve pronto."
   },
   "booking": {
     "tag": "Trabaja Conmigo",
@@ -444,6 +444,7 @@
     },
     "goalDefault": "Selecciona tu objetivo principal",
     "goals": [
+      "Automate my business processes (Process Automation)",
       "Generar más leads cualificados con IA",
       "Reducir el coste por lead / adquisición",
       "Escalar publicidad de pago rentablemente (Google / Meta / TikTok)",
@@ -478,6 +479,7 @@
     "linksTitle": "Enlaces Rápidos",
     "contactTitle": "Contacto",
     "services": [
+      "Automatización de Procesos",
       "Publicidad IA",
       "Analítica y Atribución",
       "Automatización GHL",
@@ -515,7 +517,9 @@
     "emailInfo": "General",
     "emailDirect": "Directo",
     "admin": "Admin",
-    "dashboard": "Panel"
+    "dashboard": "Panel",
+    "popularCasesTitle": "Casos de Estudio Populares",
+    "popularBlogsTitle": "Blogs Populares"
   },
   "blogs": {
     "eyebrow": "✍ Escritura",
@@ -534,7 +538,7 @@
       "contactLink": "Contáctanos"
     },
     "footer": {
-      "tagline": "Especialista en Marketing IA y Automatización — Kuala Lumpur"
+      "tagline": "Especialista en Marketing IA y Automatización, Kuala Lumpur"
     },
     "catBlog": "Blogs",
     "badgeBlog": "Blog",
@@ -583,7 +587,7 @@
     "cta": "Volver al Inicio"
   },
   "langPrompt": {
-    "viewing": "Sitio en inglés — también disponible en {lang}",
+    "viewing": "Sitio en inglés, también disponible en {lang}",
     "switchToEn": "Cambiar a inglés",
     "stay": "Continuar en Español",
     "close": "Cerrar",
@@ -603,7 +607,7 @@
     "stackLabel": "Stack tecnológico",
     "cases": {
       "agency-finder": {
-        "title": "Buscador de Agencias — Generación de Leads y Scraping de Datos",
+        "title": "Buscador de Agencias | Generación de Leads y Scraping de Datos",
         "problem": "Encontrar las agencias locales adecuadas y los tomadores de decisiones manualmente tomaba días de investigación por campaña.",
         "solution": "Un portal web que busca en Google Places en un radio establecido, escanea sitios web y encuentra emails verificados de tomadores de decisiones a través de una cascada de datos multi-herramienta.",
         "workflow": [
@@ -641,7 +645,7 @@
         ]
       },
       "hiring-automation": {
-        "title": "Automatización de Contratación — Indeed → WhatsApp",
+        "title": "Automatización de Contratación | Indeed → WhatsApp",
         "problem": "Filtrar y responder manualmente a candidatos tomaba horas al día y causaba tiempos de respuesta lentos.",
         "solution": "Los candidatos de Indeed fluyen a una hoja de Google, activando mensajes automáticos de WhatsApp y respuestas automáticas por palabras clave via Meta WhatsApp Cloud API.",
         "workflow": [
@@ -768,12 +772,13 @@
     "ctaButton": "Reservar llamada",
     "ctaEmail": "O escríbenos",
     "nextCase": "Siguiente caso de estudio",
-    "metaTitle": "Casos de Estudio — Ali Johar",
-    "metaDesc": "Diez proyectos reales en publicidad de pago, automatización y web — con el enfoque, resultados y stack tecnológico de cada uno.",
+    "metaTitle": "Casos de Estudio | Ali Johar",
+    "metaDesc": "Diez proyectos reales en publicidad de pago, automatización y web, con el enfoque, resultados y stack tecnológico de cada uno.",
     "back": "← Casos de Estudio",
     "h1": "Casos de estudio e ideas",
     "tabCaseStudies": "Casos de estudio",
-    "tabInsights": "Ideas"
+    "tabInsights": "Ideas",
+    "storyHeading": "La historia completa"
   },
   "highlightsSection": {
     "tag": "Destacados",

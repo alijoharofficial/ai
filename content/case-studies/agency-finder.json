@@ -15,11 +15,49 @@
     "Days of manual research reduced to one automated run"
   ],
   "metrics": [
-    { "value": "2,201", "label": "listings processed in one search" },
-    { "value": "337", "label": "relevant agencies found in a single run" }
+    {
+      "value": "2,201",
+      "label": "listings processed in one search"
+    },
+    {
+      "value": "337",
+      "label": "relevant agencies found in a single run"
+    }
   ],
-  "stack": ["Next.js", "Vercel", "Google Places API", "Upstash Redis", "Hunter", "Snov.io", "Serper"],
+  "stack": [
+    "Next.js",
+    "Vercel",
+    "Google Places API",
+    "Upstash Redis",
+    "Hunter",
+    "Snov.io",
+    "Serper"
+  ],
   "order": 8,
   "published": true,
-  "featured": true
+  "featured": true,
+  "story": [
+    {
+      "heading": "The situation",
+      "body": "Finding local agencies was a research problem. Each campaign needed fresh contacts: the right company, the right decision-maker, a verified email. Done by hand, that takes days. You search, you check websites, you guess at job titles, you try several email formats, and most still bounce. The process was repeatable in theory, but the manual effort made it impractical at any real scale."
+    },
+    {
+      "heading": "Why this approach",
+      "body": "The core idea was simple: Google Places already knows where businesses are. The question was how to get from a map search to a verified email, automatically. I chose to build a web portal rather than a one-off script because it needed to be usable by people on the team, not just runnable from a terminal. Each step in the pipeline, searching, cleaning, scanning, and finding emails, is a distinct problem with a different tool. Connecting them in sequence was the design challenge."
+    },
+    {
+      "heading": "How it worked, step by step",
+      "body": "The portal takes a location, a radius, and a business type. It calls the Google Places API in a grid pattern across the area so no zone is missed. That returns a raw list with duplicates and irrelevant entries mixed in. Upstash Redis holds a cache of already-seen place IDs so the same listing is not processed twice. After cleaning and deduplication, each business website gets scanned. The scanner looks for contact pages and LinkedIn patterns to identify decision-maker roles. Then a waterfall of email tools runs in order: Hunter first, Snov.io second, Serper third. Each tool tries to find and verify the email. If one fails, the next runs. Only verified contacts make it into the final export."
+    },
+    {
+      "heading": "What changed",
+      "body": "One run processed 2,201 listings and returned 337 relevant agencies with verified contacts. That work previously took days. After the portal was live, it took one automated run. The team could now launch an outreach campaign on the same day the research finished, rather than waiting a week."
+    },
+    {
+      "heading": "What other businesses can learn",
+      "body": "First, manual research that follows a consistent pattern is almost always automatable. If you can describe the steps clearly enough to train someone, you can usually describe them clearly enough to automate them. Second, a waterfall approach to data enrichment works better than relying on a single source. No one tool finds every email. Running three in sequence gets you much further than any one alone. Third, build for your team, not just yourself. A script on your laptop is fragile. A web portal with a simple interface means anyone can run the process without technical knowledge."
+    }
+  ],
+  "relatedCaseStudy": "hiring-automation",
+  "relatedPost": "process-automation-for-marketing-agencies"
 }

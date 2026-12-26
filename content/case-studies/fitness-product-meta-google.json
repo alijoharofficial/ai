@@ -14,8 +14,37 @@
     "Search and social working as one funnel"
   ],
   "metrics": [],
-  "stack": ["Meta Ads", "Google Ads (Search + Shopping)", "product feed", "conversion tracking"],
+  "stack": [
+    "Meta Ads",
+    "Google Ads (Search + Shopping)",
+    "product feed",
+    "conversion tracking"
+  ],
   "order": 2,
   "published": true,
-  "featured": false
+  "featured": false,
+  "story": [
+    {
+      "heading": "The situation",
+      "body": "A new fitness brand was launching with two products at very different price points. The high-ticket product needed to reach a specific buyer with a longer decision process. The entry-level product needed volume at a lower cost. Running one campaign for both would have meant mixed signals, diluted creative, and no clean read on what was working for which product."
+    },
+    {
+      "heading": "Why this approach",
+      "body": "Meta and Google serve different types of demand. Google Search and Shopping reach people who are already searching for the product category, which is high-intent traffic. Meta reaches people who match the audience profile but are not actively searching, which is better for introducing a product and building interest. For a new brand with two distinct products, using both platforms gave coverage across both intent levels."
+    },
+    {
+      "heading": "How it worked, step by step",
+      "body": "On Meta, I set up separate ad sets for each product with audiences and creative angles built around each buyer. The high-ticket product needed education-focused creative that explained why it was worth the price. The entry-level product needed simpler, more direct creative focused on the value at that price point. On Google, I set up Search campaigns targeting category keywords and Shopping campaigns using the product feed. One shared conversion tracking setup fed data back to both platforms so both were optimising for the same goal: purchases. A single product feed kept Shopping inventory in sync."
+    },
+    {
+      "heading": "What changed",
+      "body": "Both platforms were optimising for purchases from the first week. The brand had search coverage for people already looking for the category and social coverage for people who matched the audience but were not yet searching. Each product had its own data stream so performance was readable at the product level."
+    },
+    {
+      "heading": "What other businesses can learn",
+      "body": "If you sell products at different price points, treat them as separate businesses within your ad account. Different buyers, different creative, different campaigns. Second, Google and Meta work better together than either does alone for e-commerce. Google catches demand that already exists. Meta creates demand that does not yet exist. Third, conversion tracking must be consistent across platforms. If each platform is counting different events, you cannot compare performance or make good budget decisions."
+    }
+  ],
+  "relatedCaseStudy": "fashion-brand-paid-media",
+  "relatedPost": "tiktok-vs-meta-ads-ecommerce"
 }

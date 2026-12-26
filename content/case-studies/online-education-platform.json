@@ -13,8 +13,37 @@
     "Classes, attendance and quality reports in one platform instead of several tools"
   ],
   "metrics": [],
-  "stack": ["Web portal", "role-based access", "meeting integration", "reporting"],
+  "stack": [
+    "Web portal",
+    "role-based access",
+    "meeting integration",
+    "reporting"
+  ],
   "order": 10,
   "published": true,
-  "featured": false
+  "featured": false,
+  "story": [
+    {
+      "heading": "The situation",
+      "body": "The education platform was running, but the operational side was fragmented. Class schedules lived in one place, attendance in another, teacher performance notes somewhere else. Monitors had to gather information from multiple tools to get a picture of how a class had gone. Teachers did not have a clear view of their own performance. Students could not easily see their attendance or progress. The information existed, but it was scattered."
+    },
+    {
+      "heading": "Why this approach",
+      "body": "Each role in an education platform has a different set of things it needs to see and do. Students need to know when their next class is and whether they attended past ones. Teachers need to run sessions and understand how they are being assessed. Monitors need to check quality and flag issues. Building one interface for all three would have been confusing. Role-based dashboards mean each person sees exactly what they need and nothing they do not."
+    },
+    {
+      "heading": "How it worked, step by step",
+      "body": "I built a web portal with three distinct dashboard views: one for students, one for teachers, and one for monitors. The student view showed their class schedule, attendance record, and any notes from their sessions. The teacher view showed their upcoming classes and their performance scores from past sessions. The monitor view showed all classes with status and flagged any that needed attention. A built-in meeting system handled live sessions so teachers did not need to manage a separate video tool. After each session, the system generated an automatic report covering attendance and session notes. Teacher scoring ran on a set formula based on those reports."
+    },
+    {
+      "heading": "What changed",
+      "body": "Everything that was spread across separate tools was now in one place, with each role seeing what it needed. Session reports that previously had to be written manually were generated automatically. Teachers could see their scores without asking someone to look it up. Monitors had a live view of the platform instead of collecting information from multiple sources."
+    },
+    {
+      "heading": "What other businesses can learn",
+      "body": "When information is scattered across tools, the hidden cost is the time people spend gathering it rather than acting on it. Consolidating into one platform removes that overhead. Second, design for roles, not for functions. A dashboard built around what a specific role needs to do is more useful than a general interface with all data visible to everyone. Third, automate the reporting that follows a consistent pattern. Session reports, attendance records, and performance scores all follow the same logic every time. That is exactly what should not require manual work."
+    }
+  ],
+  "relatedCaseStudy": "hiring-automation",
+  "relatedPost": "online-education-platform-lessons"
 }

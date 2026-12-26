@@ -1,18 +1,18 @@
 {
   "meta": {
     "home": {
-      "title": "Ali Johar — Pakar Pemasaran AI & Automasi | Kuala Lumpur",
+      "title": "Ali Johar | Pakar Pemasaran AI & Automasi | Kuala Lumpur",
       "description": "Sistem pemasaran berkuasa AI yang mengurangkan CPL, meningkatkan bakal pelanggan dan memaksimumkan ROAS. Berpangkalan di Kuala Lumpur. Tempah panggilan strategi percuma."
     },
     "blogs": {
-      "title": "Blog — Ali Johar",
+      "title": "Blog | Ali Johar",
       "description": "Pandangan tentang pemasaran AI, automasi, dan pertumbuhan perniagaan dari Ali Johar."
     },
     "login": {
-      "title": "Log Masuk Admin — Ali Johar"
+      "title": "Log Masuk Admin | Ali Johar"
     },
     "caseStudies": {
-      "title": "Kajian Kes — Ali Johar",
+      "title": "Kajian Kes | Ali Johar",
       "description": "Sepuluh projek sebenar merangkumi media berbayar, automasi dan web."
     }
   },
@@ -44,7 +44,7 @@
     "cta1": "Tempah Perundingan Percuma",
     "cta2": "Lihat Keputusan",
     "available": "Tersedia untuk Projek",
-    "photoAlt": "Ali Johar — Pakar Pemasaran AI",
+    "photoAlt": "Ali Johar, Pakar Pemasaran AI",
     "stats": {
       "experience": {
         "val": "10 +",
@@ -92,16 +92,40 @@
     "tag": "Apa Yang Saya Lakukan",
     "h2": "Perkhidmatan Dibina untuk <em>Pertumbuhan Perniagaan Sebenar</em>",
     "tabs": {
-      "1": "Media Berbayar AI",
-      "2": "Analitik",
-      "3": "Corong & CRO",
-      "4": "Automasi GHL",
-      "5": "Automasi Perniagaan",
-      "6": "Strategi AI",
-      "7": "Automasi Proses"
+      "1": "Automasi Proses",
+      "2": "Media Berbayar AI",
+      "3": "Analitik",
+      "4": "Corong & CRO",
+      "5": "Automasi GHL",
+      "6": "Automasi Perniagaan",
+      "7": "Strategi AI"
     },
     "panels": {
       "1": {
+        "h3": "Automasi Proses & Aliran Kerja AI",
+        "p": "Saya membina automasi yang menjimatkan berjam-jam untuk pasukan setiap minggu: penjanaan petunjuk, saluran pengambilan pekerja, pengeluaran kandungan dan aliran kerja data, menggunakan API, AI dan alat tanpa kod.",
+        "features": [
+          {
+            "name": "Automasi Penjanaan Petunjuk",
+            "desc": "Cari, layak dan hubungi pembuat keputusan secara automatik dengan aliran data pelbagai alat"
+          },
+          {
+            "name": "Automasi Saluran Pengambilan",
+            "desc": "Saring pemohon, hantar mesej WhatsApp dan urus senarai pendek tanpa kerja manual"
+          },
+          {
+            "name": "Automasi Kandungan & Media Sosial",
+            "desc": "Siaran yang dijana oleh AI dengan aliran kerja semakan dan penerbitan automatik merentas platform"
+          },
+          {
+            "name": "Pemprosesan Video & Dokumen",
+            "desc": "Transkripsi, ringkasan dan guna semula kandungan video panjang secara automatik"
+          }
+        ],
+        "statVal": "10+",
+        "statLabel": "Jam Dijimatkan/Minggu"
+      },
+      "2": {
         "h3": "Pengurusan Media Berbayar Berkuasa AI",
         "p": "Kempen di Google, Meta, TikTok dan LinkedIn diuruskan oleh AI dengan pembidaan pintar, audiens dinamik, dan pengoptimuman kreatif automatik.",
         "features": [
@@ -125,7 +149,7 @@
         "statVal": "20×",
         "statLabel": "ROAS"
       },
-      "2": {
+      "3": {
         "h3": "Analitik, Penjejakan & Atribusi",
         "p": "Keterlihatan corong penuh dari klik pertama hingga urus niaga ditutup. Pelaksanaan GA4, Tag Manager, papan pemuka Looker Studio, dan pemodelan atribusi.",
         "features": [
@@ -149,7 +173,7 @@
         "statVal": "100%",
         "statLabel": "Ketepatan Data"
       },
-      "3": {
+      "4": {
         "h3": "Reka Bentuk Corong & Pengoptimuman Kadar Penukaran",
         "p": "Kebanyakan corong PKS kehilangan 70–90% trafik sebelum penukaran. Saya mengaudit keseluruhan perjalanan pelanggan anda dan melaksanakan CRO yang mengubah pengunjung menjadi pembeli.",
         "features": [
@@ -173,7 +197,7 @@
         "statVal": "+28%",
         "statLabel": "Peningkatan CVR"
       },
-      "4": {
+      "5": {
         "h3": "Go High Level (GHL) CRM & Automasi Pemasaran",
         "p": "Saya membina keseluruhan saluran jualan dan pemasaran anda dalam GHL yang membawa bakal pelanggan dari hubungan pertama hingga urus niaga ditutup, secara automatik.",
         "features": [
@@ -197,9 +221,9 @@
         "statVal": "1,000+",
         "statLabel": "Akaun GHL"
       },
-      "5": {
+      "6": {
         "h3": "Automasi Proses Perniagaan",
-        "p": "Saya memetakan dan mengautomasikan kerja manual berulang dalam perniagaan anda — dari pelaporan dalaman hingga orientasi pelanggan — menggunakan Make.com, AppSheet, dan ejen AI.",
+        "p": "Saya memetakan dan mengautomasikan kerja manual berulang dalam perniagaan anda (dari pelaporan dalaman hingga orientasi pelanggan) menggunakan Make.com, AppSheet, dan ejen AI.",
         "features": [
           {
             "name": "Automasi Make.com",
@@ -221,9 +245,9 @@
         "statVal": "15–25",
         "statLabel": "Jam Jimat/Minggu"
       },
-      "6": {
+      "7": {
         "h3": "Strategi Pemasaran AI & Peta Jalan",
-        "p": "Peta jalan pemasaran AI dan automasi 90 hari dibina khusus untuk perniagaan, matlamat, dan belanjawan anda — dengan kemenangan pantas dahulu dan sistem pengkompaunan jangka panjang.",
+        "p": "Peta jalan pemasaran AI dan automasi 90 hari dibina khusus untuk perniagaan, matlamat, dan belanjawan anda, dengan kemenangan pantas dahulu dan sistem pengkompaunan jangka panjang.",
         "features": [
           {
             "name": "Audit AI Penuh",
@@ -244,30 +268,6 @@
         ],
         "statVal": "90",
         "statLabel": "Pelan Hari"
-      },
-      "7": {
-        "h3": "Automasi Proses & Aliran Kerja AI",
-        "p": "Saya membina automasi yang menjimatkan berjam-jam untuk pasukan setiap minggu: penjanaan petunjuk, saluran pengambilan pekerja, pengeluaran kandungan dan aliran kerja data — menggunakan API, AI dan alat tanpa kod.",
-        "features": [
-          {
-            "name": "Automasi Penjanaan Petunjuk",
-            "desc": "Cari, layak dan hubungi pembuat keputusan secara automatik dengan aliran data pelbagai alat"
-          },
-          {
-            "name": "Automasi Saluran Pengambilan",
-            "desc": "Saring pemohon, hantar mesej WhatsApp dan urus senarai pendek tanpa kerja manual"
-          },
-          {
-            "name": "Automasi Kandungan & Media Sosial",
-            "desc": "Siaran yang dijana oleh AI dengan aliran kerja semakan dan penerbitan automatik merentas platform"
-          },
-          {
-            "name": "Pemprosesan Video & Dokumen",
-            "desc": "Transkripsi, ringkasan dan guna semula kandungan video panjang secara automatik"
-          }
-        ],
-        "statVal": "10+",
-        "statLabel": "Jam Dijimatkan/Minggu"
       }
     },
     "cta": "Mulakan"
@@ -370,8 +370,8 @@
   },
   "about": {
     "tag": "Orang Di Sebalik Strategi",
-    "h2": "Ali Johar — <em>Rakan Pertumbuhan AI</em> Anda",
-    "photo2Alt": "Ali Johar — Tentang",
+    "h2": "Ali Johar, <em>Rakan Pertumbuhan AI</em> Anda",
+    "photo2Alt": "Ali Johar, Tentang",
     "yearsExp": "Tahun Pengalaman",
     "body1": "Saya Ali Johar, Pakar Automasi Pemasaran AI dengan lebih 10 tahun pengalaman bekerja dengan jenama di AS, UK, UAE, Denmark, dan Kanada. Kerja saya berada di persimpangan pemasaran prestasi dan automasi pintar.",
     "body2": "Saya telah membina ekosistem CRM dalam Go High Level untuk lebih 1,000 lokasi klinik, menguruskan lebih 1,000 akaun iklan merentasi Google, Meta, dan TikTok, dan mereka bentuk automasi berbilang saluran yang berjalan merentasi e-mel, SMS, dan WhatsApp. Saya telah memimpin pasukan lebih 20 pakar dan mempunyai tabiat mengubah data prestasi mentah menjadi strategi yang benar-benar menggerakkan jarum.",
@@ -417,7 +417,7 @@
     "h2": "Terkini dari <em>Blog</em>",
     "readMore": "Baca artikel →",
     "viewAll": "Lihat semua artikel →",
-    "empty": "Tiada artikel lagi — semak semula tidak lama lagi."
+    "empty": "Tiada artikel lagi, semak semula tidak lama lagi."
   },
   "booking": {
     "tag": "Bekerja Dengan Saya",
@@ -444,6 +444,7 @@
     },
     "goalDefault": "Pilih matlamat utama anda",
     "goals": [
+      "Automate my business processes (Process Automation)",
       "Jana lebih banyak bakal pelanggan berkelayakan dengan AI",
       "Kurangkan kos setiap bakal pelanggan / pemerolehan",
       "Skala iklan berbayar secara menguntungkan (Google / Meta / TikTok)",
@@ -478,6 +479,7 @@
     "linksTitle": "Pautan Pantas",
     "contactTitle": "Hubungi",
     "services": [
+      "Automasi Proses",
       "Media Berbayar AI",
       "Analitik & Atribusi",
       "Automasi GHL",
@@ -515,7 +517,9 @@
     "emailInfo": "Umum",
     "emailDirect": "Terus",
     "admin": "Admin",
-    "dashboard": "Papan pemuka"
+    "dashboard": "Papan pemuka",
+    "popularCasesTitle": "Kajian Kes Popular",
+    "popularBlogsTitle": "Blog Popular"
   },
   "blogs": {
     "eyebrow": "✍ Penulisan",
@@ -534,7 +538,7 @@
       "contactLink": "Hubungi kami"
     },
     "footer": {
-      "tagline": "Pakar Pemasaran AI & Automasi — Kuala Lumpur"
+      "tagline": "Pakar Pemasaran AI & Automasi, Kuala Lumpur"
     },
     "catBlog": "Blog",
     "badgeBlog": "Blog",
@@ -583,7 +587,7 @@
     "cta": "Kembali ke Laman Utama"
   },
   "langPrompt": {
-    "viewing": "Laman ini dalam Bahasa Inggeris — juga tersedia dalam {lang}",
+    "viewing": "Laman ini dalam Bahasa Inggeris, juga tersedia dalam {lang}",
     "switchToEn": "Tukar ke Bahasa Inggeris",
     "stay": "Kekal dalam Melayu",
     "close": "Tutup",
@@ -603,7 +607,7 @@
     "stackLabel": "Tindanan teknologi",
     "cases": {
       "agency-finder": {
-        "title": "Pencari Agensi — Penjanaan Petunjuk & Pengikisan Data",
+        "title": "Pencari Agensi | Penjanaan Petunjuk & Pengikisan Data",
         "problem": "Mencari agensi tempatan yang tepat dan pembuat keputusan secara manual mengambil masa berhari-hari penyelidikan bagi setiap kempen.",
         "solution": "Portal web yang mencari Google Places dalam radius yang ditetapkan, mengimbas laman web dan mencari e-mel pembuat keputusan yang disahkan melalui aliran data pelbagai alat.",
         "workflow": [
@@ -641,7 +645,7 @@
         ]
       },
       "hiring-automation": {
-        "title": "Automasi Pengambilan — Indeed → WhatsApp",
+        "title": "Automasi Pengambilan | Indeed → WhatsApp",
         "problem": "Menapis dan membalas pemohon kerja secara manual mengambil masa berjam-jam sehari dan menyebabkan masa tindak balas yang lambat.",
         "solution": "Pemohon Indeed mengalir ke Google Sheet, mencetuskan mesej WhatsApp automatik dan balasan automatik berasaskan kata kunci melalui Meta WhatsApp Cloud API.",
         "workflow": [
@@ -768,12 +772,13 @@
     "ctaButton": "Tempah panggilan",
     "ctaEmail": "Atau e-mel",
     "nextCase": "Kajian kes seterusnya",
-    "metaTitle": "Kajian Kes — Ali Johar",
-    "metaDesc": "Sepuluh projek sebenar merangkumi media berbayar, automasi dan web — dengan pendekatan, keputusan dan tumpukan teknologi untuk setiap satu.",
+    "metaTitle": "Kajian Kes | Ali Johar",
+    "metaDesc": "Sepuluh projek sebenar merangkumi media berbayar, automasi dan web, dengan pendekatan, keputusan dan tumpukan teknologi untuk setiap satu.",
     "back": "← Kajian Kes",
     "h1": "Kajian kes & pandangan",
     "tabCaseStudies": "Kajian kes",
-    "tabInsights": "Pandangan"
+    "tabInsights": "Pandangan",
+    "storyHeading": "Cerita penuh"
   },
   "highlightsSection": {
     "tag": "Sorotan",

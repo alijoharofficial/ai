@@ -13,8 +13,37 @@
     "First contact with every applicant fully automated, day and night"
   ],
   "metrics": [],
-  "stack": ["Indeed", "Google Forms and Sheets", "Apps Script", "WhatsApp Cloud API"],
+  "stack": [
+    "Indeed",
+    "Google Forms and Sheets",
+    "Apps Script",
+    "WhatsApp Cloud API"
+  ],
   "order": 9,
   "published": true,
-  "featured": true
+  "featured": true,
+  "story": [
+    {
+      "heading": "The situation",
+      "body": "The recruitment team was spending significant time on the first stage of every hiring process: acknowledging applications, sending the same screening questions, and answering the same basic questions about the role. This was happening for every applicant, one message at a time. It did not scale, and it meant candidates sometimes waited hours or longer for a first response, which affects how many complete the process."
+    },
+    {
+      "heading": "Why this approach",
+      "body": "The first contact with an applicant is a process step, not a relationship-building moment. The same message goes to everyone. The same questions get asked. The same basic information gets shared. That is exactly the kind of task that should be automated. The goal was to free the recruiters to focus on the parts of hiring that actually need human judgement, while making sure every applicant got an immediate, accurate first response."
+    },
+    {
+      "heading": "How it worked, step by step",
+      "body": "Job listings on Indeed linked to a Google Form for the application. When someone submitted the form, Apps Script wrote the entry to a Google Sheet and immediately triggered a WhatsApp message to the applicant via the WhatsApp Cloud API. The message acknowledged the application and included the screening questions. A keyword bot was set up to handle the most common replies: questions about salary, location, working hours, and similar topics. When an applicant responded with a keyword the bot recognised, it sent the right answer and updated the applicant's status in the sheet. Recruiters could see the pipeline in the sheet and step in at the stage where a real conversation was needed."
+    },
+    {
+      "heading": "What changed",
+      "body": "Every applicant now received an instant first contact, day or night, with no recruiter action required. The team's time shifted from sending initial messages to reviewing screened candidates. The pipeline in the sheet gave visibility at every stage without chasing for updates."
+    },
+    {
+      "heading": "What other businesses can learn",
+      "body": "Any process where you send the same message to many people is a candidate for automation. The first contact in a hiring funnel is a clear example. Second, WhatsApp has a much higher open rate than email for this kind of outreach. If your audience is in a market where WhatsApp is widely used, it is worth using it for time-sensitive communications. Third, a simple spreadsheet is often a good enough pipeline tracker for processes at this scale. You do not need a dedicated ATS to get clear visibility of where each candidate stands."
+    }
+  ],
+  "relatedCaseStudy": "agency-finder",
+  "relatedPost": "hiring-automation-guide"
 }

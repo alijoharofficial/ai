@@ -6,6 +6,11 @@ import { getTranslations } from 'next-intl/server'
 import Navbar from '@/components/nav/Navbar'
 import Footer from '@/components/sections/Footer'
 
+interface StorySection {
+  heading: string
+  body: string
+}
+
 interface CaseStudy {
   slug: string
   title: string
@@ -18,6 +23,9 @@ interface CaseStudy {
   stack: string[]
   order: number
   published: boolean
+  story?: StorySection[]
+  relatedCaseStudy?: string
+  relatedPost?: string
 }
 
 async function getCase(slug: string): Promise<CaseStudy | null> {
@@ -68,7 +76,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = await getCase(slug)
   if (!c) return {}
   return {
-    title: `${c.title} — Ali Johar`,
+    title: `${c.title} | Ali Johar`,
     description: c.challenge,
   }
 }
@@ -179,6 +187,25 @@ export default async function CaseStudyDetailPage({ params }: Props) {
               ))}
             </div>
           </section>
+
+          {/* Full story section */}
+          {c.story && c.story.length > 0 && (
+            <section className="mb-12">
+              <h2 className="font-serif text-2xl font-bold text-[var(--text)] mb-8">
+                {t('storyHeading')}
+              </h2>
+              <div className="space-y-8 max-w-prose">
+                {c.story.map((section, i) => (
+                  <div key={i}>
+                    <h3 className="font-semibold text-[var(--text)] mb-2">{section.heading}</h3>
+                    <p className="text-[var(--text-muted)] leading-relaxed text-sm sm:text-base">
+                      {section.body}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
 
           <div className="border-t border-[var(--border)] pt-10 text-center space-y-3">
             <h3 className="font-serif text-2xl font-bold text-[var(--text)]">{t('ctaHeading')}</h3>

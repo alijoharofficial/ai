@@ -13,8 +13,36 @@
     "Brief to live launch with page, creative and tracking in one package"
   ],
   "metrics": [],
-  "stack": ["Meta Ads", "landing page builder", "conversion tracking"],
+  "stack": [
+    "Meta Ads",
+    "landing page builder",
+    "conversion tracking"
+  ],
   "order": 6,
   "published": true,
-  "featured": false
+  "featured": false,
+  "story": [
+    {
+      "heading": "The situation",
+      "body": "The clinic had a new service ready to offer but nothing in place to sell it. No landing page, no ad creative, no campaign structure. When a new service launches without any of these, the usual result is a delay while pieces get organised separately, often by different people, with no one responsible for the whole picture. The window to launch with momentum gets lost."
+    },
+    {
+      "heading": "Why this approach",
+      "body": "A launch needs three things working together at the same time: a page that converts, creative that gets attention, and a campaign that reaches the right people. Building them separately and assembling them later usually means something is misaligned. I took responsibility for the whole package so that the message on the ad, the message on the page, and the booking action all pointed at the same thing."
+    },
+    {
+      "heading": "How it worked, step by step",
+      "body": "I started with the offer: what is the service, who is it for, and what is the one action we want someone to take? From that, I wrote the brief for the creatives and built the landing page at the same time, so both were shaped by the same message. The page had one goal: book. No navigation to other services, no distractions. Conversion tracking was set up before the first ad went live so there was data from day one. The campaigns were structured for the launch phase, with audiences and budgets matched to realistic volume expectations for a new service."
+    },
+    {
+      "heading": "What changed",
+      "body": "The service went from ready to live with page, creative, tracking, and campaigns in one coordinated package. The clinic did not have to manage separate suppliers for copy, design, and advertising. Everything launched together, which meant the data started collecting on day one instead of weeks later."
+    },
+    {
+      "heading": "What other businesses can learn",
+      "body": "When you launch a new product or service, the page, the creative, and the campaign all need to come from the same brief. If they are built in isolation, the message gets fragmented and conversions suffer. Second, tracking must be in place before money is spent on ads. Without it, you have no way to know if the launch is working. Third, a focused landing page with one action outperforms a general page almost every time. Send traffic somewhere with a single clear next step."
+    }
+  ],
+  "relatedCaseStudy": "beauty-clinic-appointments",
+  "relatedPost": "why-meta-ads-get-clicks-but-no-bookings"
 }
