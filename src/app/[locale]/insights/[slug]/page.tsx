@@ -1,49 +1,19 @@
-import { promises as fs } from 'fs'
-import path from 'path'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Navbar from '@/components/nav/Navbar'
 import Footer from '@/components/sections/Footer'
 import { buildAlternates } from '@/lib/hreflang'
-
-interface Post {
-  id: string
-  title: string
-  slug: string
-  type?: string
-  date?: string
-  summary?: string
-  content?: string
-  read_time?: number
-  tags?: string[]
-  status?: string
-  meta_title?: string
-  meta_description?: string
-  title_ms?: string
-  summary_ms?: string
-  content_ms?: string
-}
-
-async function getAllPosts(): Promise<Post[]> {
-  const raw = await fs.readFile(path.join(process.cwd(), 'data', 'posts.json'), 'utf-8')
-  return JSON.parse(raw) as Post[]
-}
-
-async function getPost(slug: string): Promise<Post | null> {
-  const posts = await getAllPosts()
-  return posts.find(p => p.slug === slug && p.status === 'published') ?? null
-}
+import { getPost, getPublishedPosts } from '@/lib/cms'
+import type { Post } from '@/lib/types'
 
 type Props = { params: Promise<{ locale: string; slug: string }> }
 
 export async function generateStaticParams() {
   try {
-    const posts = await getAllPosts()
+    const posts = await getPublishedPosts()
     const locales = ['en', 'ms', 'zh', 'ta', 'ar', 'es', 'fr']
-    return posts
-      .filter(p => p.status === 'published')
-      .flatMap(p => locales.map(locale => ({ locale, slug: p.slug })))
+    return posts.flatMap(p => locales.map(locale => ({ locale, slug: p.slug })))
   } catch {
     return []
   }

@@ -2,140 +2,93 @@
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
-import { useRouter } from 'next/navigation'
 
-interface Post {
-  id: string
-  title: string
-  date?: string
-  category?: string
-  type?: string
-  target_keyword?: string
-  status?: string
-  featured?: boolean
+interface Stats { caseStudies: number; insights: number; submissions: number }
+interface Submission { id: string; name: string; email: string; service?: string; createdAt: string; read?: boolean }
+
+function StatCard({ label, count, href }: { label: string; count: number; href: string }) {
+  return (
+    <Link href={href} className="block bg-[var(--card-bg)] border border-[var(--card-border)] rounded-xl p-5 hover:border-[var(--accent)] transition-colors">
+      <div className="text-3xl font-bold text-[var(--text)]">{count}</div>
+      <div className="text-sm text-[var(--text-muted)] mt-1">{label}</div>
+    </Link>
+  )
 }
 
-export default function AdminPage() {
-  const router                  = useRouter()
-  const [posts, setPosts]       = useState<Post[]>([])
-  const [loading, setLoading]   = useState(true)
-  const [deleting, setDeleting] = useState<string | null>(null)
+export default function AdminDashboard() {
+  const [stats, setStats]     = useState<Stats>({ caseStudies: 0, insights: 0, submissions: 0 })
+  const [recent, setRecent]   = useState<Submission[]>([])
+  const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    fetch('/data/posts.json')
-      .then(r => r.json())
-      .then((data: Post[]) => setPosts(data))
-      .catch(() => setPosts([]))
-      .finally(() => setLoading(false))
+    Promise.all([
+      fetch('/api/admin/case-studies', { credentials: 'same-origin' }).then(r => r.ok ? r.json() : []),
+      fetch('/api/admin/posts', { credentials: 'same-origin' }).then(r => r.ok ? r.json() : []),
+      fetch('/api/admin/submissions', { credentials: 'same-origin' }).then(r => r.ok ? r.json() : []),
+    ]).then(([cs, posts, subs]) => {
+      setStats({
+        caseStudies: Array.isArray(cs) ? cs.length : 0,
+        insights: Array.isArray(posts) ? posts.length : 0,
+        submissions: Array.isArray(subs) ? subs.length : 0,
+      })
+      setRecent(Array.isArray(subs) ? (subs as Submission[]).slice(0, 5) : [])
+    }).finally(() => setLoading(false))
   }, [])
 
-  async function deletePost(id: string) {
-    if (!confirm('Delete this post?')) return
-    setDeleting(id)
-    const updated = posts.filter(p => p.id !== id)
-    try {
-      const res = await fetch('/api/publish', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ posts: updated }),
-        credentials: 'same-origin',
-      })
-      if (res.ok) {
-        setPosts(updated)
-      } else if (res.status === 401) {
-        router.push('/login')
-      } else {
-        alert('Delete failed.')
-      }
-    } catch {
-      alert('Network error.')
-    } finally {
-      setDeleting(null)
-    }
-  }
-
-  async function logout() {
-    await fetch('/api/auth/logout', { method: 'POST', credentials: 'same-origin' })
-    // Hard-navigate so the browser discards cached admin pages
-    window.location.replace('/login')
-  }
-
   return (
-    <main className="min-h-screen bg-[var(--bg)] pt-8">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6">
-        <div className="flex items-center justify-between mb-8">
-          <div>
-            <h1 className="text-2xl font-bold text-[var(--text)]">Blog Admin</h1>
-            <p className="text-sm text-[var(--muted)] mt-0.5">Manage blog posts</p>
-          </div>
-          <div className="flex items-center gap-3">
-            <Link
-              href="/admin/new"
-              className="px-4 py-2 rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-h)] text-white text-sm font-medium transition-colors"
-            >
-              + New Post
-            </Link>
-            <button
-              onClick={logout}
-              className="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--bg3)] text-[var(--t2)] hover:text-[var(--text)] text-sm font-medium transition-colors"
-            >
-              Logout
-            </button>
-          </div>
+    <div className="max-w-4xl mx-auto">
+      <div className="flex items-center justify-between mb-6">
+        <h1 className="text-2xl font-bold text-[var(--text)]">Dashboard</h1>
+        <div className="flex items-center gap-2">
+          <Link href="/admin/case-studies/new" className="px-4 py-2 rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] text-sm font-medium transition-colors">
+            + Case Study
+          </Link>
+          <Link href="/admin/insights/new" className="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-[var(--text)] hover:border-[var(--accent)] text-sm font-medium transition-colors">
+            + Insight
+          </Link>
         </div>
-
-        {loading ? (
-          <div className="text-[var(--muted)] py-16 text-center">Loading…</div>
-        ) : posts.length === 0 ? (
-          <div className="text-center py-16 border border-[var(--border)] rounded-2xl">
-            <p className="text-[var(--t2)] mb-4">No posts yet.</p>
-            <Link href="/admin/new" className="text-[var(--accent)] text-sm font-medium">Create your first post →</Link>
-          </div>
-        ) : (
-          <div className="space-y-3">
-            {posts.map(post => (
-              <div
-                key={post.id}
-                className="flex items-center justify-between p-4 rounded-xl border border-[var(--border)] bg-[var(--bg3)]"
-              >
-                <div className="flex-1 min-w-0">
-                  <div className="font-semibold text-[var(--text)] truncate">{post.title}</div>
-                  <div className="flex flex-wrap items-center gap-2 mt-1">
-                    {post.date && <span className="text-xs text-[var(--muted)]">{post.date}</span>}
-                    {post.type && (
-                      <span className="text-xs px-2 py-0.5 rounded-md bg-[var(--bg4)] text-[var(--t2)]">{post.type}</span>
-                    )}
-                    {post.status && (
-                      <span className={`text-xs px-2 py-0.5 rounded-md ${post.status === 'published' ? 'bg-green-500/10 text-green-500' : 'bg-yellow-500/10 text-yellow-500'}`}>{post.status}</span>
-                    )}
-                    {post.target_keyword && (
-                      <span className="text-xs text-[var(--muted)] truncate max-w-[200px]" title={post.target_keyword}>🔑 {post.target_keyword}</span>
-                    )}
-                    {post.featured && (
-                      <span className="text-xs px-2 py-0.5 rounded-md bg-[var(--accent)]/10 text-[var(--accent)]">Featured</span>
-                    )}
-                  </div>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Link
-                    href={`/admin/edit/${post.id}`}
-                    className="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg4)] text-[var(--t2)] hover:text-[var(--text)] text-xs font-medium transition-colors"
-                  >
-                    Edit
-                  </Link>
-                  <button
-                    onClick={() => deletePost(post.id)}
-                    disabled={deleting === post.id}
-                    className="px-3 py-1.5 rounded-lg border border-red-500/30 bg-red-500/10 text-red-400 hover:text-red-300 text-xs font-medium transition-colors disabled:opacity-50"
-                  >
-                    {deleting === post.id ? '…' : 'Delete'}
-                  </button>
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
       </div>
-    </main>
+
+      {loading ? (
+        <div className="text-[var(--text-muted)] py-16 text-center">Loading…</div>
+      ) : (
+        <>
+          <div className="grid grid-cols-3 gap-4 mb-8">
+            <StatCard label="Case Studies" count={stats.caseStudies} href="/admin/case-studies" />
+            <StatCard label="Insights" count={stats.insights} href="/admin/insights" />
+            <StatCard label="Submissions" count={stats.submissions} href="/admin/submissions" />
+          </div>
+
+          <div className="bg-[var(--card-bg)] border border-[var(--card-border)] rounded-xl">
+            <div className="px-5 py-4 border-b border-[var(--border)]">
+              <h2 className="text-base font-semibold text-[var(--text)]">Recent Submissions</h2>
+            </div>
+            {recent.length === 0 ? (
+              <p className="px-5 py-6 text-sm text-[var(--text-muted)]">No submissions yet.</p>
+            ) : (
+              <div className="divide-y divide-[var(--border)]">
+                {recent.map(s => (
+                  <div key={s.id} className="flex items-center justify-between px-5 py-3">
+                    <div>
+                      <div className="text-sm font-medium text-[var(--text)]">{s.name}</div>
+                      <div className="text-xs text-[var(--text-muted)]">{s.email}{s.service ? ` · ${s.service}` : ''}</div>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      {!s.read && <span className="inline-block w-2 h-2 rounded-full bg-[var(--accent)]" />}
+                      <span className="text-xs text-[var(--text-muted)]">{new Date(s.createdAt).toLocaleDateString()}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+            {recent.length > 0 && (
+              <div className="px-5 py-3 border-t border-[var(--border)]">
+                <Link href="/admin/submissions" className="text-sm text-[var(--accent)] hover:underline">View all submissions →</Link>
+              </div>
+            )}
+          </div>
+        </>
+      )}
+    </div>
   )
 }

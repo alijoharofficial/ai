@@ -1,65 +1,13 @@
-import { promises as fs } from 'fs'
-import path from 'path'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import Navbar from '@/components/nav/Navbar'
 import Footer from '@/components/sections/Footer'
 import { buildAlternates } from '@/lib/hreflang'
+import { getCaseStudy, getPublishedCaseStudies } from '@/lib/cms'
 
-interface StorySection {
-  heading: string
-  body: string
-}
-
-interface CaseStudy {
-  slug: string
-  title: string
-  industry: string
-  service: string
-  challenge: string
-  approach: string[]
-  results: string[]
-  metrics: Array<{ value: string; label: string }>
-  stack: string[]
-  order: number
-  published: boolean
-  story?: StorySection[]
-  relatedCaseStudy?: string
-  relatedPost?: string
-}
-
-async function getCase(slug: string): Promise<CaseStudy | null> {
-  try {
-    const raw = await fs.readFile(
-      path.join(process.cwd(), 'content', 'case-studies', `${slug}.json`),
-      'utf-8'
-    )
-    return JSON.parse(raw)
-  } catch {
-    return null
-  }
-}
-
-async function getAllSlugs(): Promise<string[]> {
-  const dir = path.join(process.cwd(), 'content', 'case-studies')
-  const files = await fs.readdir(dir)
-  return files.filter(f => f.endsWith('.json')).map(f => f.replace('.json', ''))
-}
-
-async function getNextCase(currentSlug: string): Promise<CaseStudy | null> {
-  const dir = path.join(process.cwd(), 'content', 'case-studies')
-  const files = await fs.readdir(dir)
-  const all: CaseStudy[] = (
-    await Promise.all(
-      files.filter(f => f.endsWith('.json')).map(async f => {
-        const raw = await fs.readFile(path.join(dir, f), 'utf-8')
-        return JSON.parse(raw) as CaseStudy
-      })
-    )
-  )
-    .filter(c => c.published)
-    .sort((a, b) => a.order - b.order)
+async function getNextCase(currentSlug: string) {
+  const all = await getPublishedCaseStudies()
   const idx = all.findIndex(c => c.slug === currentSlug)
   return all[(idx + 1) % all.length] ?? null
 }
@@ -68,13 +16,13 @@ type Props = { params: Promise<{ locale: string; slug: string }> }
 
 export async function generateStaticParams() {
   const locales = ['en', 'ms', 'zh', 'ta', 'ar', 'es', 'fr']
-  const slugs = await getAllSlugs()
-  return locales.flatMap(locale => slugs.map(slug => ({ locale, slug })))
+  const all = await getPublishedCaseStudies()
+  return locales.flatMap(locale => all.map(c => ({ locale, slug: c.slug })))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params
-  const c = await getCase(slug)
+  const c = await getCaseStudy(slug)
   if (!c) return {}
   return {
     title: `${c.title} | Ali Johar`,
@@ -91,7 +39,7 @@ const SERVICE_COLORS: Record<string, string> = {
 
 export default async function CaseStudyDetailPage({ params }: Props) {
   const { locale, slug } = await params
-  const c = await getCase(slug)
+  const c = await getCaseStudy(slug)
   if (!c || !c.published) notFound()
 
   const t = await getTranslations({ locale, namespace: 'caseStudiesPage' })

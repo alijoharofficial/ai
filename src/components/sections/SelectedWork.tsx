@@ -1,57 +1,7 @@
-import { promises as fs } from 'fs'
-import path from 'path'
 import Link from 'next/link'
 import { getTranslations } from 'next-intl/server'
 import HomeMobileTabs from '@/components/ui/HomeMobileTabs'
-
-interface CaseStudy {
-  slug: string
-  title: string
-  industry: string
-  service: string
-  challenge: string
-  metrics: Array<{ value: string; label: string }>
-  featured: boolean
-  published: boolean
-  order: number
-}
-
-interface Post {
-  id: string
-  title: string
-  slug: string
-  type?: string
-  date?: string
-  summary?: string
-  read_time?: number
-  tags?: string[]
-  status?: string
-  featured?: boolean
-}
-
-async function getFeaturedStudies(): Promise<CaseStudy[]> {
-  const dir = path.join(process.cwd(), 'content', 'case-studies')
-  const files = await fs.readdir(dir)
-  const all: CaseStudy[] = (
-    await Promise.all(
-      files.filter(f => f.endsWith('.json')).map(async f => {
-        const raw = await fs.readFile(path.join(dir, f), 'utf-8')
-        return JSON.parse(raw) as CaseStudy
-      })
-    )
-  ).filter(c => c.published && c.featured).sort((a, b) => a.order - b.order)
-  return all.slice(0, 6)
-}
-
-async function getRecentPosts(): Promise<Post[]> {
-  try {
-    const raw = await fs.readFile(path.join(process.cwd(), 'data', 'posts.json'), 'utf-8')
-    const all = JSON.parse(raw) as Post[]
-    return all.filter(p => p.status === 'published').slice(0, 4)
-  } catch {
-    return []
-  }
-}
+import { getFeaturedCaseStudies, getPublishedPosts } from '@/lib/cms'
 
 const SERVICE_COLORS: Record<string, string> = {
   'paid-media':  'bg-[var(--accent-soft)] text-[var(--accent)]',
@@ -61,8 +11,8 @@ const SERVICE_COLORS: Record<string, string> = {
 
 export default async function SelectedWork({ locale }: { locale: string }) {
   const t       = await getTranslations('selectedWork')
-  const studies = await getFeaturedStudies()
-  const posts   = await getRecentPosts()
+  const studies = await getFeaturedCaseStudies()
+  const posts   = (await getPublishedPosts()).slice(0, 4)
   const prefix  = locale === 'en' ? '' : `/${locale}`
 
   const caseCards = studies.map(study => {
