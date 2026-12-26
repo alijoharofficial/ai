@@ -795,5 +795,11 @@
       "posts": "Siaran diautomasikan sebulan",
       "videos": "Video ditranskrip"
     }
+  },
+  "langPromptEn": {
+    "viewing": "Anda sedang melihat laman ini dalam Bahasa Melayu.",
+    "preferEnglish": "Prefer English?",
+    "stay": "Kekal dalam Bahasa Melayu",
+    "close": "Tutup"
   }
 }

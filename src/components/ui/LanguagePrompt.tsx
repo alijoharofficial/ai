@@ -4,46 +4,38 @@ import { useEffect, useState } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import { useRouter, usePathname } from '@/i18n/navigation'
 
-const SUPPORTED_NON_EN = ['ms', 'zh', 'ta', 'ar', 'es', 'fr']
-const NATIVE_NAMES: Record<string, string> = {
-  ms: 'Bahasa Melayu',
-  zh: '中文',
-  ta: 'தமிழ்',
-  ar: 'العربية',
-  es: 'Español',
-  fr: 'Français',
-}
+const DISMISSED_COOKIE = 'lang_prompt_dismissed'
+const CHOICE_COOKIE    = 'aj_lang_choice'
 
 function getCookie(name: string): string | undefined {
   if (typeof document === 'undefined') return undefined
   return document.cookie.split('; ').find(r => r.startsWith(name + '='))?.split('=')[1]
 }
 
-function setCookie(name: string, days: number) {
-  const d = new Date(); d.setDate(d.getDate() + days)
-  document.cookie = `${name}=1; expires=${d.toUTCString()}; path=/; SameSite=Lax`
+function setCookie(name: string, value: string, days: number) {
+  const d = new Date()
+  d.setDate(d.getDate() + days)
+  document.cookie = `${name}=${value}; expires=${d.toUTCString()}; path=/; SameSite=Lax`
 }
 
+/**
+ * Shows on non-English pages, offering to switch to English.
+ * Does not show if the visitor already has an explicit language choice saved.
+ */
 export default function LanguagePrompt() {
   const locale   = useLocale()
-  const t        = useTranslations('langPrompt')
+  const t        = useTranslations('langPromptEn')
   const router   = useRouter()
   const pathname = usePathname()
   const [show, setShow] = useState(false)
 
   useEffect(() => {
-    // Only show on English pages
-    if (locale !== 'en') return
-    // Skip if already dismissed
-    if (getCookie('lang_prompt_dismissed')) return
-
-    // Check if any browser language matches a supported non-English locale
-    const browserLangs = navigator.languages ?? [navigator.language]
-    const match = browserLangs
-      .map(l => l.split('-')[0].toLowerCase())
-      .find(l => SUPPORTED_NON_EN.includes(l))
-
-    if (!match) return
+    // Only show on non-English pages
+    if (locale === 'en') return
+    // Don't show if visitor already made a choice
+    if (getCookie(CHOICE_COOKIE)) return
+    // Don't show if dismissed recently
+    if (getCookie(DISMISSED_COOKIE)) return
 
     const timer = setTimeout(() => setShow(true), 1500)
     return () => clearTimeout(timer)
@@ -51,22 +43,17 @@ export default function LanguagePrompt() {
 
   function dismiss() {
     setShow(false)
-    setCookie('lang_prompt_dismissed', 30)
+    setCookie(DISMISSED_COOKIE, '1', 30)
   }
 
-  function switchLocale(code: string) {
+  function switchToEnglish() {
+    // Save choice so middleware won't auto-redirect back
+    setCookie(CHOICE_COOKIE, 'en', 365)
     dismiss()
-    router.replace(pathname, { locale: code })
+    router.replace(pathname, { locale: 'en' })
   }
 
   if (!show) return null
-
-  // Find the first browser language that matches
-  const browserLangs = typeof navigator !== 'undefined' ? (navigator.languages ?? [navigator.language]) : []
-  const matchedCode = browserLangs
-    .map(l => l.split('-')[0].toLowerCase())
-    .find(l => SUPPORTED_NON_EN.includes(l)) ?? 'en'
-  const nativeName = NATIVE_NAMES[matchedCode] ?? matchedCode
 
   return (
     <>
@@ -86,7 +73,7 @@ export default function LanguagePrompt() {
       <div
         role="dialog"
         aria-modal="false"
-        aria-label="Language preference"
+        aria-label="Switch language"
         className="lang-prompt-enter fixed bottom-4 z-[9999] w-[calc(100%-2rem)] max-w-sm
           mx-4 sm:mx-0 sm:w-[380px]
           sm:bottom-6 sm:end-6
@@ -105,22 +92,25 @@ export default function LanguagePrompt() {
           </svg>
         </button>
 
-        <p className="text-sm font-medium text-[var(--text)] pe-6 mb-4">
-          {t('viewing', { lang: nativeName })}
+        <p className="text-sm font-medium text-[var(--text)] pe-6 mb-1">
+          {t('viewing')}
+        </p>
+        <p className="text-xs text-[var(--text-muted)] mb-4">
+          {t('preferEnglish')}
         </p>
 
         <div className="flex gap-2 flex-wrap">
           <button
-            onClick={() => switchLocale(matchedCode)}
+            onClick={switchToEnglish}
             className="px-4 py-2 rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] text-sm font-semibold transition-colors"
           >
-            {t('switch', { lang: nativeName })}
+            Switch to English
           </button>
           <button
             onClick={dismiss}
             className="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--surface-2)] hover:bg-[var(--border)] text-[var(--text)] text-sm font-medium transition-colors"
           >
-            {t('stayEn')}
+            {t('stay')}
           </button>
         </div>
       </div>

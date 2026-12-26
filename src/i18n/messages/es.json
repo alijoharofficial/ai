@@ -795,5 +795,11 @@
       "posts": "Posts automatizados por mes",
       "videos": "Videos transcritos"
     }
+  },
+  "langPromptEn": {
+    "viewing": "Estás viendo esta página en español.",
+    "preferEnglish": "¿Prefieres inglés?",
+    "stay": "Continuar en español",
+    "close": "Cerrar"
   }
 }

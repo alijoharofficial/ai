@@ -795,5 +795,11 @@
       "posts": "Posts automatisés par mois",
       "videos": "Vidéos transcrites"
     }
+  },
+  "langPromptEn": {
+    "viewing": "Vous consultez cette page en français.",
+    "preferEnglish": "Vous préférez l'anglais?",
+    "stay": "Rester en français",
+    "close": "Fermer"
   }
 }

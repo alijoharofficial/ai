@@ -795,5 +795,11 @@
       "posts": "每月自动化帖子",
       "videos": "已转录的视频"
     }
+  },
+  "langPromptEn": {
+    "viewing": "您正在以中文查看此页面。",
+    "preferEnglish": "更喜欢英文？",
+    "stay": "保持中文",
+    "close": "关闭"
   }
 }

@@ -3,6 +3,7 @@ import { getMessages } from 'next-intl/server'
 import { notFound } from 'next/navigation'
 import { routing } from '@/i18n/routing'
 import HtmlLocale from '@/components/ui/HtmlLocale'
+import LanguagePrompt from '@/components/ui/LanguagePrompt'
 import type { Metadata } from 'next'
 
 type Props = {
@@ -78,6 +79,7 @@ export default async function LocaleLayout({ children, params }: Props) {
       )}
       <div id="locale-root" lang={locale} dir={isRtl ? 'rtl' : 'ltr'} style={{ display: 'contents' }}>
         {children}
+        {locale !== 'en' && <LanguagePrompt />}
       </div>
     </NextIntlClientProvider>
   )
