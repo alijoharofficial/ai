@@ -46,12 +46,6 @@ export default async function Process() {
 
         {/* Mobile + tablet: vertical timeline */}
         <div className="lg:hidden relative ps-10">
-          {/* Vertical accent line */}
-          <div
-            aria-hidden
-            className="absolute start-[18px] top-5 bottom-5 w-0.5 bg-[var(--accent)]"
-          />
-
           <div className="space-y-8">
             {steps.map((step, i) => (
               <div
@@ -59,11 +53,26 @@ export default async function Process() {
                 className="reveal relative flex gap-5"
                 style={{ animationDelay: `${i * 0.07}s` }}
               >
-                {/* Circle on the line */}
+                {/* Circle */}
                 <div className="absolute -start-10 top-0 z-10 w-9 h-9 rounded-full bg-[var(--surface)] border-2 border-[var(--accent)] flex items-center justify-center text-[var(--accent)] font-bold text-sm flex-shrink-0">
                   {step.num}
                 </div>
-                <div>
+                {/* Connector line: from bottom of this circle to centre of next circle.
+                    Only rendered for every step except the last, so the line never
+                    extends past circle 06 regardless of how many steps there are. */}
+                {i < steps.length - 1 && (
+                  <div
+                    aria-hidden
+                    className="absolute w-0.5 bg-[var(--accent)]"
+                    style={{
+                      insetInlineStart: '-23px',
+                      top: '36px',
+                      bottom: '-50px',
+                    }}
+                  />
+                )}
+                {/* Content — ps-3 adds 12 px to the existing 4 px gap between circle and text */}
+                <div className="ps-3">
                   <h3 className="font-semibold text-[var(--text)] mb-1 leading-snug">{step.title}</h3>
                   <p className="text-sm text-[var(--text-muted)] leading-relaxed">{step.desc}</p>
                 </div>
