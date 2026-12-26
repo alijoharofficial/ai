@@ -56,14 +56,12 @@ export async function POST(req: NextRequest) {
     createdAt: new Date().toISOString(),
   }
 
-  // Save to KV if available, otherwise log
+  // Save to KV if available
   try {
     if (process.env.KV_REST_API_URL) {
-      const { kv } = await import('@vercel/kv')
-      await kv.set(`submission:${id}`, JSON.stringify(submission))
-      const index: string[] = (await kv.get<string[]>('submission:index')) || []
-      index.unshift(id)
-      await kv.set('submission:index', JSON.stringify(index))
+      const { kvSet, kvSadd } = await import('@/lib/db')
+      await kvSet(`submissions:${id}`, submission)
+      await kvSadd('submissions:index', id)
     }
   } catch (err) {
     console.error('KV save failed:', err)

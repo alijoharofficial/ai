@@ -2,90 +2,73 @@
 
 import { useState, useRef } from 'react'
 
-interface UploadedFile { url: string; name: string }
-
 export default function MediaPage() {
-  const [files, setFiles]       = useState<UploadedFile[]>([])
   const [uploading, setUploading] = useState(false)
-  const [error, setError]       = useState<string | null>(null)
-  const inputRef = useRef<HTMLInputElement>(null)
+  const [result, setResult]       = useState<string | null>(null)
+  const [error, setError]         = useState('')
+  const inputRef                  = useRef<HTMLInputElement>(null)
 
-  async function handleUpload(e: React.ChangeEvent<HTMLInputElement>) {
-    const file = e.target.files?.[0]
+  async function upload(e: React.FormEvent) {
+    e.preventDefault()
+    const file = inputRef.current?.files?.[0]
     if (!file) return
     setUploading(true)
-    setError(null)
+    setResult(null)
+    setError('')
     const form = new FormData()
     form.append('file', file)
-    const res = await fetch('/api/admin/upload', {
-      method: 'POST',
-      credentials: 'same-origin',
-      body: form,
-    })
-    if (res.ok) {
-      const { url } = await res.json()
-      setFiles(prev => [{ url, name: file.name }, ...prev])
-    } else {
-      const data = await res.json().catch(() => ({}))
-      setError(data.error ?? 'Upload failed')
+    try {
+      const res = await fetch('/api/admin/upload', { method: 'POST', body: form, credentials: 'same-origin' })
+      const d = await res.json()
+      if (res.ok) setResult(d.url)
+      else setError(d.error ?? 'Upload failed')
+    } catch {
+      setError('Network error')
+    } finally {
+      setUploading(false)
     }
-    setUploading(false)
-    if (inputRef.current) inputRef.current.value = ''
-  }
-
-  function copyUrl(url: string) {
-    navigator.clipboard.writeText(url).catch(() => {})
   }
 
   return (
-    <div className="max-w-3xl mx-auto">
-      <h1 className="text-2xl font-bold text-[var(--text)] mb-2">Media Library</h1>
-      <p className="text-sm text-[var(--text-muted)] mb-6">
-        Upload images to Vercel Blob. Requires BLOB_READ_WRITE_TOKEN to be configured.
-      </p>
+    <div className="max-w-2xl mx-auto">
+      <h1 className="text-2xl font-bold text-[var(--text)] mb-6">Media Library</h1>
 
-      <div
-        className="border-2 border-dashed border-[var(--border)] rounded-xl p-10 text-center cursor-pointer hover:border-[var(--accent)] transition-colors mb-6"
-        onClick={() => inputRef.current?.click()}
-      >
-        <input
-          ref={inputRef}
-          type="file"
-          accept="image/jpeg,image/png,image/webp,image/gif,image/svg+xml"
-          className="hidden"
-          onChange={handleUpload}
-        />
-        <svg className="w-8 h-8 mx-auto mb-3 text-[var(--text-muted)]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 16v-8m-4 4l4-4 4 4M4 20h16" />
-        </svg>
-        {uploading ? (
-          <p className="text-sm text-[var(--text-muted)]">Uploading…</p>
-        ) : (
-          <p className="text-sm text-[var(--text-muted)]">Click to upload an image (JPG, PNG, WebP, GIF, SVG · max 5 MB)</p>
+      <div className="bg-[var(--card-bg)] border border-[var(--card-border)] rounded-xl p-6">
+        <p className="text-sm text-[var(--text-muted)] mb-4">
+          Upload images to Vercel Blob. Requires the <code className="bg-[var(--surface-2)] px-1 rounded text-xs">BLOB_READ_WRITE_TOKEN</code> environment variable.
+        </p>
+        <form onSubmit={upload} className="space-y-4">
+          <input
+            ref={inputRef}
+            type="file"
+            accept="image/*"
+            required
+            className="block w-full text-sm text-[var(--text)] file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-[var(--accent-soft)] file:text-[var(--accent)] file:text-sm file:font-medium hover:file:bg-[var(--accent)] hover:file:text-[var(--accent-contrast)] transition-colors"
+          />
+          {error && <div className="text-sm text-red-500">{error}</div>}
+          <button
+            type="submit"
+            disabled={uploading}
+            className="px-5 py-2.5 rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] text-sm font-medium transition-colors disabled:opacity-50"
+          >
+            {uploading ? 'Uploading…' : 'Upload Image'}
+          </button>
+        </form>
+
+        {result && (
+          <div className="mt-5 p-4 rounded-lg bg-[var(--surface-2)] border border-[var(--border)]">
+            <div className="text-xs font-semibold text-[var(--text-muted)] uppercase tracking-wide mb-2">Uploaded URL</div>
+            <input
+              readOnly
+              value={result}
+              className="w-full bg-[var(--input-bg)] border border-[var(--input-border)] rounded-lg px-3 py-2 text-sm text-[var(--text)] font-mono focus:outline-none"
+              onFocus={e => e.target.select()}
+            />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={result} alt="Uploaded" className="mt-3 max-h-48 rounded-lg border border-[var(--border)]" />
+          </div>
         )}
-        {error && <p className="text-red-500 text-sm mt-2">{error}</p>}
       </div>
-
-      {files.length > 0 && (
-        <div className="bg-[var(--card-bg)] border border-[var(--card-border)] rounded-xl divide-y divide-[var(--border)]">
-          {files.map(f => (
-            <div key={f.url} className="flex items-center gap-4 px-5 py-3">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={f.url} alt={f.name} className="w-10 h-10 rounded object-cover shrink-0 bg-[var(--surface-2)]" />
-              <div className="flex-1 min-w-0">
-                <div className="text-sm text-[var(--text)] truncate">{f.name}</div>
-                <div className="text-xs text-[var(--text-muted)] truncate">{f.url}</div>
-              </div>
-              <button
-                onClick={() => copyUrl(f.url)}
-                className="px-3 py-1.5 rounded-lg border border-[var(--border)] text-[var(--text-muted)] hover:text-[var(--text)] text-xs font-medium transition-colors shrink-0"
-              >
-                Copy URL
-              </button>
-            </div>
-          ))}
-        </div>
-      )}
     </div>
   )
 }
