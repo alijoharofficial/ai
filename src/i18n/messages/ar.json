@@ -842,7 +842,11 @@
     "readCase": "اقرأ دراسة الحالة",
     "tabCases": "دراسات الحالة",
     "tabInsights": "الرؤى",
-    "viewAllInsights": "عرض جميع الرؤى"
+    "viewAllInsights": "عرض جميع الرؤى",
+    "carouselLabel": "عرض دوار لدراسات الحالة",
+    "prevSlide": "دراسة الحالة السابقة",
+    "nextSlide": "دراسة الحالة التالية",
+    "goToSlide": "انتقل إلى الشريحة {index}"
   },
   "achievements": {
     "tag": "بالأرقام",

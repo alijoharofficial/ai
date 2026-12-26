@@ -32,6 +32,9 @@
 
   /* Section alternating */
   --section-alt:      #F3EFE8;
+  --section-about:    #F3EFE8;
+  --section-booking:  #FBEFE2;
+  --footer-bg:        #FFFFFF;
 
   /* Badges */
   --badge-article:    rgba(194,65,12,.08);
@@ -78,6 +81,9 @@
   --input-border:     #3D3530;
 
   --section-alt:      #1F1B18;
+  --section-about:    #171412;
+  --section-booking:  #261D17;
+  --footer-bg:        #120F0D;
 
   --badge-article:    rgba(251,146,60,.12);
   --badge-article-t:  #FDBA74;
@@ -122,6 +128,9 @@
     --input-border:     #3D3530;
 
     --section-alt:      #1F1B18;
+    --section-about:    #171412;
+    --section-booking:  #261D17;
+    --footer-bg:        #120F0D;
 
     --badge-article:    rgba(251,146,60,.12);
     --badge-article-t:  #FDBA74;

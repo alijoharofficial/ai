@@ -7,7 +7,7 @@ export default async function About() {
   const certs   = t.raw('certs')   as Array<{ label: string }>
 
   return (
-    <section id="about" className="py-24 bg-[var(--section-alt)]">
+    <section id="about" className="py-24 bg-[var(--section-about)]">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
         <div className="lg:flex lg:gap-16 items-center">
           {/* Photo */}

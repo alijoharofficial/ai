@@ -842,7 +842,11 @@
     "readCase": "阅读案例研究",
     "tabCases": "案例研究",
     "tabInsights": "洞察",
-    "viewAllInsights": "查看所有洞察"
+    "viewAllInsights": "查看所有洞察",
+    "carouselLabel": "案例研究轮播",
+    "prevSlide": "上一个案例",
+    "nextSlide": "下一个案例",
+    "goToSlide": "转到第{index}张"
   },
   "achievements": {
     "tag": "数据说话",
