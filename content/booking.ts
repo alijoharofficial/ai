@@ -52,5 +52,5 @@ export const BOOKING_ASSURANCES = [
   { icon: '📅', text: '30-minute call' },
   { icon: '🚫', text: 'No sales pressure' },
   { icon: '💡', text: 'Actionable insights' },
-  { icon: '🌍', text: 'Remote — anywhere' },
+  { icon: '🌍', text: 'Remote, anywhere' },
 ]

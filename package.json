@@ -11,7 +11,8 @@
     "translate:ui": "node scripts/translate-ui.js",
     "translate:posts": "node scripts/translate-posts.js",
     "check:colors": "node scripts/check-colors.js",
-    "check:translations": "node scripts/check-translations.js"
+    "check:translations": "node scripts/check-translations.js",
+    "check:em-dashes": "node scripts/check-em-dashes.js"
   },
   "engines": {
     "node": ">=20.0.0"
