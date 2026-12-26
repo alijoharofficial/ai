@@ -643,162 +643,144 @@
     "stayEn": "保持英语"
   },
   "caseStudies": {
-    "tag": "自动化案例研究",
-    "h2": "真实自动化。<em>真实成果。</em>",
-    "subtitle": "我构建的四个系统，消除手动工作并自动化扩展运营。",
-    "ctaCard": "查看完整案例",
-    "ctaPage": "为您的企业实现自动化",
-    "problemLabel": "问题",
-    "solutionLabel": "解决方案",
-    "workflowLabel": "工作原理",
-    "resultsLabel": "成果",
-    "stackLabel": "技术栈",
-    "cases": {
-      "agency-finder": {
-        "title": "代理商查找器 | 潜在客户生成与数据抓取",
-        "problem": "手动查找合适的本地代理商和决策者每次营销活动需要数天时间。",
-        "solution": "一个网络门户，在设定半径内搜索 Google Places，扫描网站并通过多工具数据瀑布找到经验证的决策者电子邮件。",
-        "workflow": [
-          "设定搜索区域和半径",
-          "搜索 Google Places API",
-          "清理和去重列表",
-          "查找决策者联系方式",
-          "导出已验证潜在客户列表"
-        ],
-        "stack": [
-          "Next.js",
-          "Vercel",
-          "Google Places API",
-          "Upstash Redis",
-          "Hunter.io",
-          "Snov.io",
-          "Serper.dev"
-        ],
-        "metrics": [
-          {
-            "value": "337",
-            "label": "一次10英里搜索中找到的代理商",
-            "verified": true
-          },
-          {
-            "value": "2,201",
-            "label": "自动处理和去重的列表",
-            "verified": true
-          },
-          {
-            "value": "~90%",
-            "label": "减少勘探时间",
-            "verified": false
-          }
-        ]
-      },
-      "hiring-automation": {
-        "title": "招聘自动化 | Indeed → WhatsApp",
-        "problem": "手动筛选和回复招聘申请人每天需要数小时，导致响应时间缓慢。",
-        "solution": "Indeed 申请人进入 Google Sheet，通过 Meta WhatsApp Cloud API 触发自动 WhatsApp 消息和基于关键词的自动回复。",
-        "workflow": [
-          "申请人在 Indeed 申请",
-          "数据捕获到 Google Sheet",
-          "自动发送 WhatsApp 消息",
-          "关键词自动回复处理常见问题",
-          "自动整理候选名单"
-        ],
-        "stack": [
-          "Indeed",
-          "Google Forms",
-          "Google Sheets",
-          "Apps Script",
-          "Meta WhatsApp Cloud API"
-        ],
-        "metrics": [
-          {
-            "value": "0 分钟",
-            "label": "响应时间（原为4-24小时）",
-            "verified": false
-          },
-          {
-            "value": "100%",
-            "label": "申请人即时收到确认",
-            "verified": false
-          },
-          {
-            "value": "待确定",
-            "label": "每周节省的小时数",
-            "verified": false
-          }
-        ]
-      },
-      "social-automation": {
-        "title": "社交媒体自动化",
-        "problem": "每周为多个平台制作一致的品牌内容占用团队太多时间。",
-        "solution": "AI生成的静态和视频帖子，带有结构化审核和审批工作流，然后按计划自动发布。",
-        "workflow": [
-          "提交内容简报",
-          "AI起草帖子和视觉内容",
-          "团队审核和批准",
-          "安排发布时间",
-          "跨平台自动发布"
-        ],
-        "stack": [
-          "AI content generation",
-          "Approval workflow tool",
-          "Scheduling API",
-          "Meta API",
-          "LinkedIn API"
-        ],
-        "metrics": [
-          {
-            "value": "待确定",
-            "label": "每月自动化帖子",
-            "verified": false
-          },
-          {
-            "value": "待确定",
-            "label": "每周节省的小时数",
-            "verified": false
-          },
-          {
-            "value": "待确定",
-            "label": "覆盖平台数",
-            "verified": false
-          }
-        ]
-      },
-      "video-processing": {
-        "title": "视频转录处理",
-        "problem": "将长视频转化为可用内容（字幕、摘要、博文）需要数小时手动工作。",
-        "solution": "自动转录 → 摘要、字幕、博文和翻译版本，交付即可发布。",
-        "workflow": [
-          "上传视频文件",
-          "AI转录音频",
-          "LLM生成摘要和博客",
-          "导出字幕",
-          "创建翻译版本"
-        ],
-        "stack": [
-          "Speech-to-text AI",
-          "LLM summarisation",
-          "Translation API",
-          "Caption export tool"
-        ],
-        "metrics": [
-          {
-            "value": "待确定",
-            "label": "已转录视频",
-            "verified": false
-          },
-          {
-            "value": "待确定",
-            "label": "每个视频节省的小时数",
-            "verified": false
-          },
-          {
-            "value": "待确定",
-            "label": "每个视频的输出格式",
-            "verified": false
-          }
-        ]
-      }
+    "agency-finder": {
+      "title": "代理商查找器：自动化B2B潜在客户生成",
+      "challenge": "找到本地代理商以及每家代理商的正确决策者需要花几天时间手动搜索。",
+      "approach": [
+        "网络门户在设定半径内对Google Places进行网格搜索。",
+        "自动清理、去重和网站扫描。",
+        "通过免费工具瀑布流找到决策者电子邮件并加以验证。"
+      ],
+      "results": [
+        "一次搜索处理了2,201条记录",
+        "单次运行找到337个相关代理商",
+        "数天的手动研究缩减为一次自动化运行"
+      ],
+      "metricsLabels": [
+        "单次搜索处理的记录条数",
+        "单次运行找到的相关代理商数量"
+      ]
+    },
+    "author-video-system": {
+      "title": "为繁忙作者和演讲者打造的短视频系统",
+      "challenge": "有好的创意，但没有时间制作稳定的视频内容。",
+      "approach": [
+        "他录制简短的原始片段，团队负责剪辑。",
+        "制定主题、钩子和发布时间表的内容计划。",
+        "一次录制会话转化为跨平台的多条帖子。"
+      ],
+      "results": [
+        "一套可重复的每周内容工作流程，演讲者只需花费极少时间"
+      ],
+      "metricsLabels": []
+    },
+    "beauty-clinic-appointments": {
+      "title": "将广告点击转化为美容诊所预约",
+      "challenge": "过去的广告带来廉价点击，但很少预约，而且预约数量每周波动不定。",
+      "approach": [
+        "以一个目标重建账户：获得预约而非点击。",
+        "为每项服务设立独立广告系列，各有其优惠和预算。",
+        "符合政策的广告素材，能通过健康和美容广告审核。",
+        "快速跟进潜在客户，让询问转化为预约。"
+      ],
+      "results": [
+        "一个以预约为中心的账户结构取代了临时广告系列",
+        "每个潜在客户都从广告追踪到预约"
+      ],
+      "metricsLabels": []
+    },
+    "clinic-service-launch": {
+      "title": "在几天内为诊所推出新服务",
+      "challenge": "一项新服务没有页面、没有广告素材、也没有广告结构。",
+      "approach": [
+        "撰写并简报推广广告素材。",
+        "建立只有一个动作的落地页：预约。",
+        "设置广告账户、追踪和推广活动。"
+      ],
+      "results": [
+        "从简报到上线，包含页面、广告素材和追踪的完整套餐"
+      ],
+      "metricsLabels": []
+    },
+    "fashion-brand-paid-media": {
+      "title": "时尚品牌的付费媒体计划",
+      "challenge": "品牌希望超越自然社交媒体增长，需要知道首先应该在哪里投入预算。",
+      "approach": [
+        "Meta和YouTube计划：受众、广告素材角度、预算分配和测试顺序。",
+        "漏斗图：在YouTube投放认知度视频，在Meta进行转化广告系列。",
+        "明确的扩量时间节点。"
+      ],
+      "results": [
+        "一套可立即执行的双平台媒体计划，含测试和扩量规则"
+      ],
+      "metricsLabels": []
+    },
+    "fitness-product-meta-google": {
+      "title": "通过Meta和Google在线销售高端健身产品",
+      "challenge": "一个新品牌需要为高客单价产品和入门级产品创造销售额，每种产品面向不同的买家。",
+      "approach": [
+        "Meta广告为每个产品设置独立受众和广告素材角度。",
+        "Google搜索和购物广告针对已在搜索该类别的用户。",
+        "统一的产品数据源和共享转化追踪，使两个平台都针对购买进行优化。"
+      ],
+      "results": [
+        "两个平台都针对购买而非流量进行优化",
+        "搜索和社交作为一个漏斗协同运作"
+      ],
+      "metricsLabels": []
+    },
+    "hiring-automation": {
+      "title": "招聘自动化：从招聘平台到WhatsApp",
+      "challenge": "招聘人员手动向每位应聘者发送相同的消息和筛选问题。",
+      "approach": [
+        "应聘者填写表格，数据自动写入表格。",
+        "每位新应聘者立即收到WhatsApp消息。",
+        "关键词机器人回答常见问题并推进候选人进程。"
+      ],
+      "results": [
+        "与每位应聘者的首次联系全程自动化，全天候运作"
+      ],
+      "metricsLabels": []
+    },
+    "multi-service-clinic": {
+      "title": "整理多服务诊所的付费社交广告",
+      "challenge": "重叠的广告系列争夺同一受众，浪费预算。",
+      "approach": [
+        "按服务类别和季节整合广告系列。",
+        "与包含项目经理、开发人员、设计师和内容写作者的交付团队合作。",
+        "每周报告：消费额、潜在客户、每潜在客户成本和下一步行动。"
+      ],
+      "results": [
+        "更简洁的账户，没有广告系列相互竞价",
+        "全团队每周决策节奏"
+      ],
+      "metricsLabels": []
+    },
+    "online-education-platform": {
+      "title": "重建在线教育平台",
+      "challenge": "班级、出勤率和教师质量通过分散的工具手动追踪。",
+      "approach": [
+        "为学生、教师和监督员提供基于角色的仪表板。",
+        "内置直播课程会议系统。",
+        "自动生成会话报告和教师评分。"
+      ],
+      "results": [
+        "班级、出勤和质量报告集中在一个平台，而非分散于多种工具"
+      ],
+      "metricsLabels": []
+    },
+    "restaurant-paid-social": {
+      "title": "为餐厅推出付费社交广告",
+      "challenge": "餐厅希望从本地区域获得更多预订和外卖订单，但没有广告投放历史。",
+      "approach": [
+        "精准的本地半径定向。",
+        "以食物为主的视频和轮播广告素材。",
+        "为堂食预订和外卖订单设立独立广告系列。"
+      ],
+      "results": [
+        "首批付费广告从第一天起即上线并追踪预订和订单"
+      ],
+      "metricsLabels": []
     }
   },
   "caseStudiesPage": {

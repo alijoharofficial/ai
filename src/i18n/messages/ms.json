@@ -643,162 +643,144 @@
     "stayEn": "Kekal dalam Bahasa Inggeris"
   },
   "caseStudies": {
-    "tag": "Kajian Kes Automasi",
-    "h2": "Automasi Sebenar. <em>Hasil Sebenar.</em>",
-    "subtitle": "Empat sistem yang saya bina untuk menghapuskan kerja manual dan mengembangkan operasi secara automatik.",
-    "ctaCard": "Lihat Kajian Penuh",
-    "ctaPage": "Automatikkan ini untuk perniagaan anda",
-    "problemLabel": "Masalah",
-    "solutionLabel": "Penyelesaian",
-    "workflowLabel": "Cara ia berfungsi",
-    "resultsLabel": "Keputusan",
-    "stackLabel": "Tindanan teknologi",
-    "cases": {
-      "agency-finder": {
-        "title": "Pencari Agensi | Penjanaan Petunjuk & Pengikisan Data",
-        "problem": "Mencari agensi tempatan yang tepat dan pembuat keputusan secara manual mengambil masa berhari-hari penyelidikan bagi setiap kempen.",
-        "solution": "Portal web yang mencari Google Places dalam radius yang ditetapkan, mengimbas laman web dan mencari e-mel pembuat keputusan yang disahkan melalui aliran data pelbagai alat.",
-        "workflow": [
-          "Tetapkan kawasan & jejari carian",
-          "Cari Google Places API",
-          "Bersih & nyahpendua senarai",
-          "Cari kenalan pembuat keputusan",
-          "Eksport senarai petunjuk yang disahkan"
-        ],
-        "stack": [
-          "Next.js",
-          "Vercel",
-          "Google Places API",
-          "Upstash Redis",
-          "Hunter.io",
-          "Snov.io",
-          "Serper.dev"
-        ],
-        "metrics": [
-          {
-            "value": "337",
-            "label": "Agensi dijumpai dalam satu carian 10 batu",
-            "verified": true
-          },
-          {
-            "value": "2,201",
-            "label": "Senarai diproses & dinyahpendua secara automatik",
-            "verified": true
-          },
-          {
-            "value": "~90%",
-            "label": "Pengurangan masa prospek",
-            "verified": false
-          }
-        ]
-      },
-      "hiring-automation": {
-        "title": "Automasi Pengambilan | Indeed → WhatsApp",
-        "problem": "Menapis dan membalas pemohon kerja secara manual mengambil masa berjam-jam sehari dan menyebabkan masa tindak balas yang lambat.",
-        "solution": "Pemohon Indeed mengalir ke Google Sheet, mencetuskan mesej WhatsApp automatik dan balasan automatik berasaskan kata kunci melalui Meta WhatsApp Cloud API.",
-        "workflow": [
-          "Pemohon memohon di Indeed",
-          "Data ditangkap dalam Google Sheet",
-          "Mesej WhatsApp automatik dihantar",
-          "Balasan automatik kata kunci tangani soalan lazim",
-          "Senarai pendek disusun secara automatik"
-        ],
-        "stack": [
-          "Indeed",
-          "Google Forms",
-          "Google Sheets",
-          "Apps Script",
-          "Meta WhatsApp Cloud API"
-        ],
-        "metrics": [
-          {
-            "value": "0 min",
-            "label": "Masa tindak balas (dahulu 4–24 jam)",
-            "verified": false
-          },
-          {
-            "value": "100%",
-            "label": "Pemohon terima pengesahan segera",
-            "verified": false
-          },
-          {
-            "value": "Belum Ditentukan",
-            "label": "Jam dijimatkan setiap minggu",
-            "verified": false
-          }
-        ]
-      },
-      "social-automation": {
-        "title": "Automasi Media Sosial",
-        "problem": "Menghasilkan siaran yang konsisten dan selaras jenama untuk pelbagai platform mengambil terlalu banyak masa pasukan setiap minggu.",
-        "solution": "Siaran statik dan video yang dijana AI dengan aliran kerja semakan dan kelulusan berstruktur, kemudian penerbitan automatik mengikut jadual.",
-        "workflow": [
-          "Brif kandungan diserahkan",
-          "AI merangka siaran & visual",
-          "Semakan & kelulusan pasukan",
-          "Dijadualkan untuk penerbitan",
-          "Diterbitkan automatik merentas platform"
-        ],
-        "stack": [
-          "AI content generation",
-          "Approval workflow tool",
-          "Scheduling API",
-          "Meta API",
-          "LinkedIn API"
-        ],
-        "metrics": [
-          {
-            "value": "Belum Ditentukan",
-            "label": "Siaran diautomasikan sebulan",
-            "verified": false
-          },
-          {
-            "value": "Belum Ditentukan",
-            "label": "Jam dijimatkan setiap minggu",
-            "verified": false
-          },
-          {
-            "value": "Belum Ditentukan",
-            "label": "Platform yang diliputi",
-            "verified": false
-          }
-        ]
-      },
-      "video-processing": {
-        "title": "Pemprosesan Transkrip Video",
-        "problem": "Menukar video panjang kepada kandungan berguna (kapsyen, ringkasan, siaran blog) memerlukan berjam-jam kerja manual.",
-        "solution": "Transkripsi automatik → ringkasan, kapsyen, siaran blog dan versi terjemahan, dihantar sedia untuk diterbitkan.",
-        "workflow": [
-          "Muat naik fail video",
-          "AI mentranskrip audio",
-          "LLM jana ringkasan & blog",
-          "Kapsyen dieksport",
-          "Versi terjemahan dicipta"
-        ],
-        "stack": [
-          "Speech-to-text AI",
-          "LLM summarisation",
-          "Translation API",
-          "Caption export tool"
-        ],
-        "metrics": [
-          {
-            "value": "Belum Ditentukan",
-            "label": "Video ditranskrip",
-            "verified": false
-          },
-          {
-            "value": "Belum Ditentukan",
-            "label": "Jam dijimatkan setiap video",
-            "verified": false
-          },
-          {
-            "value": "Belum Ditentukan",
-            "label": "Format output setiap video",
-            "verified": false
-          }
-        ]
-      }
+    "agency-finder": {
+      "title": "Pencari Agensi: Jana Prospek B2B Secara Automatik",
+      "challenge": "Mencari agensi tempatan dan pembuat keputusan yang tepat di setiap agensi mengambil masa berhari-hari secara manual.",
+      "approach": [
+        "Portal web yang mencari Google Places secara grid dalam radius yang ditetapkan.",
+        "Pembersihan, penyahduaan dan pengimbasan laman web secara automatik.",
+        "E-mel pembuat keputusan dijumpai melalui alat bertingkat percuma dengan pengesahan."
+      ],
+      "results": [
+        "2,201 penyenaraian diproses dalam satu carian",
+        "337 agensi relevan dijumpai dalam satu larian",
+        "Hari-hari penyelidikan manual dikurangkan kepada satu larian automatik"
+      ],
+      "metricsLabels": [
+        "penyenaraian diproses dalam satu carian",
+        "agensi relevan dijumpai dalam satu larian"
+      ]
+    },
+    "author-video-system": {
+      "title": "Sistem Video Pendek untuk Penulis dan Penceramah Sibuk",
+      "challenge": "Idea yang kuat, tetapi tiada masa untuk menghasilkan video yang konsisten.",
+      "approach": [
+        "Beliau merakam klip mentah pendek; pasukan mengedit.",
+        "Pelan kandungan berdasarkan tema, pancing dan jadual penerbitan.",
+        "Satu sesi rakaman ditukar kepada banyak siaran merentasi platform."
+      ],
+      "results": [
+        "Aliran kerja kandungan mingguan yang boleh diulang dengan masa minimum daripada penceramah"
+      ],
+      "metricsLabels": []
+    },
+    "beauty-clinic-appointments": {
+      "title": "Menukar Klik Iklan kepada Temujanji Tempahan untuk Klinik Kecantikan",
+      "challenge": "Iklan lama menghasilkan klik murah tetapi sedikit temujanji, dan tempahan berubah-ubah setiap minggu.",
+      "approach": [
+        "Membina semula akaun dengan satu matlamat: temujanji ditempah, bukan klik.",
+        "Kempen berasingan bagi setiap perkhidmatan, setiap satu dengan tawaran dan belanjawan tersendiri.",
+        "Iklan kreatif selamat polisi yang lulus semakan iklan kesihatan dan kecantikan.",
+        "Susulan prospek pantas supaya pertanyaan bertukar menjadi temujanji."
+      ],
+      "results": [
+        "Satu struktur akaun berfokus tempahan menggantikan kempen ad hoc",
+        "Setiap prospek dijejaki dari iklan ke temujanji"
+      ],
+      "metricsLabels": []
+    },
+    "clinic-service-launch": {
+      "title": "Melancarkan Perkhidmatan Baharu untuk Klinik dalam Masa Beberapa Hari",
+      "challenge": "Perkhidmatan baharu tiada halaman, tiada iklan kreatif dan tiada struktur iklan.",
+      "approach": [
+        "Menulis dan memberi taklimat tentang iklan kreatif pelancaran.",
+        "Membina halaman pendaratan dengan satu tindakan: tempah.",
+        "Menyediakan akaun iklan, penjejakan dan kempen pelancaran."
+      ],
+      "results": [
+        "Daripada taklimat kepada pelancaran langsung dengan halaman, iklan kreatif dan penjejakan dalam satu pakej"
+      ],
+      "metricsLabels": []
+    },
+    "fashion-brand-paid-media": {
+      "title": "Pelan Media Berbayar untuk Jenama Fesyen",
+      "challenge": "Jenama ingin berkembang melampaui media sosial organik dan perlu tahu di mana untuk membelanjakan anggaran terlebih dahulu.",
+      "approach": [
+        "Pelan Meta dan YouTube: khalayak, sudut kreatif, pembahagian belanjawan dan susunan ujian.",
+        "Peta corong: video kesedaran di YouTube, kempen penukaran di Meta.",
+        "Titik pemeriksaan jelas untuk masa yang sesuai untuk berskala."
+      ],
+      "results": [
+        "Pelan media dua platform yang sedia untuk dilaksanakan dengan peraturan ujian dan skala"
+      ],
+      "metricsLabels": []
+    },
+    "fitness-product-meta-google": {
+      "title": "Menjual Produk Kecergasan Premium Dalam Talian dengan Meta dan Google",
+      "challenge": "Jenama baharu memerlukan jualan untuk produk bernilai tinggi dan produk peringkat permulaan, setiap satu dengan pembeli yang berbeza.",
+      "approach": [
+        "Meta Ads dengan khalayak berasingan dan sudut kreatif bagi setiap produk.",
+        "Google Search dan Shopping untuk orang yang sudah mencari kategori tersebut.",
+        "Satu suapan produk dan penjejakan penukaran bersama supaya kedua-dua platform mengoptimumkan untuk pembelian."
+      ],
+      "results": [
+        "Kedua-dua platform mengoptimumkan untuk pembelian, bukan trafik",
+        "Carian dan media sosial berfungsi sebagai satu corong"
+      ],
+      "metricsLabels": []
+    },
+    "hiring-automation": {
+      "title": "Automasi Pengambilan Pekerja: Dari Laman Kerja ke WhatsApp",
+      "challenge": "Perekrut menghantar mesej dan soalan tapisan yang sama kepada setiap pemohon secara manual.",
+      "approach": [
+        "Pemohon mengisi borang yang menulis ke helaian.",
+        "Setiap pemohon baharu menerima mesej WhatsApp segera.",
+        "Bot kata kunci menjawab soalan biasa dan memajukan calon."
+      ],
+      "results": [
+        "Hubungan pertama dengan setiap pemohon diotomatikkan sepenuhnya, siang dan malam"
+      ],
+      "metricsLabels": []
+    },
+    "multi-service-clinic": {
+      "title": "Mengemas Kini Media Sosial Berbayar untuk Klinik Pelbagai Perkhidmatan",
+      "challenge": "Kempen bertindih bersaing untuk khalayak yang sama dan membazirkan belanjawan.",
+      "approach": [
+        "Menyatukan kempen mengikut kategori perkhidmatan dan musim.",
+        "Bekerja dalam pasukan penyampaian yang terdiri daripada pengurus projek, pembangun, pereka dan penulis kandungan.",
+        "Pelaporan mingguan: perbelanjaan, prospek, kos setiap prospek dan tindakan seterusnya."
+      ],
+      "results": [
+        "Akaun yang lebih mudah tanpa kempen yang bersaing antara satu sama lain",
+        "Irama keputusan mingguan untuk seluruh pasukan"
+      ],
+      "metricsLabels": []
+    },
+    "online-education-platform": {
+      "title": "Membina Semula Platform Pendidikan Dalam Talian",
+      "challenge": "Kelas, kehadiran dan kualiti guru dijejaki secara manual merentasi alat berasingan.",
+      "approach": [
+        "Papan pemuka berasaskan peranan untuk pelajar, guru dan pemantau.",
+        "Sistem mesyuarat terbina dalam untuk kelas langsung.",
+        "Laporan sesi automatik dan pemarkahan guru."
+      ],
+      "results": [
+        "Kelas, kehadiran dan laporan kualiti dalam satu platform dan bukannya beberapa alat"
+      ],
+      "metricsLabels": []
+    },
+    "restaurant-paid-social": {
+      "title": "Melancarkan Media Sosial Berbayar untuk Restoran",
+      "challenge": "Restoran mahukan lebih banyak tempahan dan pesanan bawa pulang dari kawasan tempatan, tanpa sejarah iklan.",
+      "approach": [
+        "Penyasaran radius tempatan yang ketat.",
+        "Iklan kreatif video dan karusel yang mengutamakan makanan.",
+        "Kempen berasingan untuk tempahan makan di dalam dan pesanan bawa pulang."
+      ],
+      "results": [
+        "Kempen berbayar pertama bermula dengan penjejakan tempahan dan pesanan dari hari pertama"
+      ],
+      "metricsLabels": []
     }
   },
   "caseStudiesPage": {

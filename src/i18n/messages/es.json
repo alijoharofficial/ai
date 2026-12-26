@@ -643,162 +643,144 @@
     "stayEn": "Quedarse en inglés"
   },
   "caseStudies": {
-    "tag": "Casos de Estudio de Automatización",
-    "h2": "Automatizaciones Reales. <em>Resultados Reales.</em>",
-    "subtitle": "Cuatro sistemas que he construido para eliminar el trabajo manual y escalar operaciones automáticamente.",
-    "ctaCard": "Ver caso completo",
-    "ctaPage": "Automatiza esto para tu negocio",
-    "problemLabel": "Problema",
-    "solutionLabel": "Solución",
-    "workflowLabel": "Cómo funciona",
-    "resultsLabel": "Resultados",
-    "stackLabel": "Stack tecnológico",
-    "cases": {
-      "agency-finder": {
-        "title": "Buscador de Agencias | Generación de Leads y Scraping de Datos",
-        "problem": "Encontrar las agencias locales adecuadas y los tomadores de decisiones manualmente tomaba días de investigación por campaña.",
-        "solution": "Un portal web que busca en Google Places en un radio establecido, escanea sitios web y encuentra emails verificados de tomadores de decisiones a través de una cascada de datos multi-herramienta.",
-        "workflow": [
-          "Establecer área y radio de búsqueda",
-          "Buscar en Google Places API",
-          "Limpiar y deduplicar listados",
-          "Encontrar contactos de decisores",
-          "Exportar lista de leads verificados"
-        ],
-        "stack": [
-          "Next.js",
-          "Vercel",
-          "Google Places API",
-          "Upstash Redis",
-          "Hunter.io",
-          "Snov.io",
-          "Serper.dev"
-        ],
-        "metrics": [
-          {
-            "value": "337",
-            "label": "Agencias encontradas en una búsqueda de 10 millas",
-            "verified": true
-          },
-          {
-            "value": "2,201",
-            "label": "Listados procesados y deduplicados automáticamente",
-            "verified": true
-          },
-          {
-            "value": "~90%",
-            "label": "Reducción en tiempo de prospección",
-            "verified": false
-          }
-        ]
-      },
-      "hiring-automation": {
-        "title": "Automatización de Contratación | Indeed → WhatsApp",
-        "problem": "Filtrar y responder manualmente a candidatos tomaba horas al día y causaba tiempos de respuesta lentos.",
-        "solution": "Los candidatos de Indeed fluyen a una hoja de Google, activando mensajes automáticos de WhatsApp y respuestas automáticas por palabras clave via Meta WhatsApp Cloud API.",
-        "workflow": [
-          "Candidato aplica en Indeed",
-          "Datos capturados en Google Sheet",
-          "Mensaje WhatsApp automático enviado",
-          "Respuestas automáticas gestionan preguntas",
-          "Lista corta compilada automáticamente"
-        ],
-        "stack": [
-          "Indeed",
-          "Google Forms",
-          "Google Sheets",
-          "Apps Script",
-          "Meta WhatsApp Cloud API"
-        ],
-        "metrics": [
-          {
-            "value": "0 min",
-            "label": "Tiempo de respuesta (antes 4–24 horas)",
-            "verified": false
-          },
-          {
-            "value": "100%",
-            "label": "Candidatos reciben confirmación instantánea",
-            "verified": false
-          },
-          {
-            "value": "POR DEFINIR",
-            "label": "Horas ahorradas por semana",
-            "verified": false
-          }
-        ]
-      },
-      "social-automation": {
-        "title": "Automatización de Redes Sociales",
-        "problem": "Producir posts consistentes y alineados con la marca para múltiples plataformas tomaba demasiado tiempo del equipo cada semana.",
-        "solution": "Posts estáticos y de video generados por IA con un flujo estructurado de revisión y aprobación, luego autopublicación en horario.",
-        "workflow": [
-          "Brief de contenido enviado",
-          "IA genera post y visuales",
-          "Revisión y aprobación del equipo",
-          "Programado para publicación",
-          "Autopublicado en las plataformas"
-        ],
-        "stack": [
-          "AI content generation",
-          "Approval workflow tool",
-          "Scheduling API",
-          "Meta API",
-          "LinkedIn API"
-        ],
-        "metrics": [
-          {
-            "value": "POR DEFINIR",
-            "label": "Posts automatizados por mes",
-            "verified": false
-          },
-          {
-            "value": "POR DEFINIR",
-            "label": "Horas ahorradas por semana",
-            "verified": false
-          },
-          {
-            "value": "POR DEFINIR",
-            "label": "Plataformas cubiertas",
-            "verified": false
-          }
-        ]
-      },
-      "video-processing": {
-        "title": "Procesamiento de Transcripciones de Video",
-        "problem": "Convertir videos largos en contenido útil (subtítulos, resúmenes, posts de blog) requería horas de trabajo manual.",
-        "solution": "Transcripción automática → resúmenes, subtítulos, posts de blog y versiones traducidas, entregadas listas para publicar.",
-        "workflow": [
-          "Subir archivo de video",
-          "IA transcribe el audio",
-          "LLM genera resumen y blog",
-          "Subtítulos exportados",
-          "Versiones traducidas creadas"
-        ],
-        "stack": [
-          "Speech-to-text AI",
-          "LLM summarisation",
-          "Translation API",
-          "Caption export tool"
-        ],
-        "metrics": [
-          {
-            "value": "POR DEFINIR",
-            "label": "Videos transcritos",
-            "verified": false
-          },
-          {
-            "value": "POR DEFINIR",
-            "label": "Horas ahorradas por video",
-            "verified": false
-          },
-          {
-            "value": "POR DEFINIR",
-            "label": "Formatos de salida por video",
-            "verified": false
-          }
-        ]
-      }
+    "agency-finder": {
+      "title": "Buscador de Agencias: Generación Automatizada de Leads B2B",
+      "challenge": "Encontrar agencias locales y al tomador de decisiones correcto en cada una requería días de búsqueda manual.",
+      "approach": [
+        "Portal web que busca en cuadrícula en Google Places dentro de un radio establecido.",
+        "Limpieza automática, eliminación de duplicados y escaneo de sitios web.",
+        "Correos de tomadores de decisiones encontrados a través de una cascada de herramientas gratuitas con verificación."
+      ],
+      "results": [
+        "2,201 listados procesados en una sola búsqueda",
+        "337 agencias relevantes encontradas en una sola ejecución",
+        "Días de investigación manual reducidos a una sola ejecución automatizada"
+      ],
+      "metricsLabels": [
+        "listados procesados en una sola búsqueda",
+        "agencias relevantes encontradas en una sola ejecución"
+      ]
+    },
+    "author-video-system": {
+      "title": "Un Sistema de Video Corto para un Autor y Conferenciante Ocupado",
+      "challenge": "Ideas sólidas, pero sin tiempo para producir video de forma consistente.",
+      "approach": [
+        "Él graba clips cortos en bruto; el equipo edita.",
+        "Plan de contenido con temas, ganchos y calendario de publicación.",
+        "Una sesión de grabación convertida en muchas publicaciones en distintas plataformas."
+      ],
+      "results": [
+        "Un flujo de trabajo de contenido semanal repetible que requiere tiempo mínimo del conferenciante"
+      ],
+      "metricsLabels": []
+    },
+    "beauty-clinic-appointments": {
+      "title": "Convirtiendo Clics de Anuncios en Citas Reservadas para una Clínica de Belleza",
+      "challenge": "Los anuncios anteriores generaban clics baratos pero pocas citas, y las reservas fluctuaban semana a semana.",
+      "approach": [
+        "Reconstrucción de la cuenta en torno a un objetivo: citas reservadas, no clics.",
+        "Campañas separadas por servicio, cada una con su propia oferta y presupuesto.",
+        "Creatividades seguras por política que superan la revisión de anuncios de salud y belleza.",
+        "Seguimiento rápido de leads para convertir consultas en citas."
+      ],
+      "results": [
+        "Una estructura de cuenta enfocada en reservas que reemplaza campañas improvisadas",
+        "Cada lead rastreado desde el anuncio hasta la cita"
+      ],
+      "metricsLabels": []
+    },
+    "clinic-service-launch": {
+      "title": "Lanzando un Nuevo Servicio para una Clínica en Días",
+      "challenge": "Un nuevo servicio sin página, sin creatividades y sin estructura de anuncios.",
+      "approach": [
+        "Redacción y briefing de las creatividades de lanzamiento.",
+        "Construcción de una landing page con una sola acción: reservar.",
+        "Configuración de la cuenta de anuncios, seguimiento y campañas de lanzamiento."
+      ],
+      "results": [
+        "Del briefing al lanzamiento en vivo con página, creatividades y seguimiento en un paquete"
+      ],
+      "metricsLabels": []
+    },
+    "fashion-brand-paid-media": {
+      "title": "Un Plan de Medios Pagados para una Marca de Moda",
+      "challenge": "La marca quería crecer más allá del social orgánico y necesitaba saber dónde invertir primero.",
+      "approach": [
+        "Planes de Meta y YouTube: audiencias, ángulos creativos, distribución de presupuesto y orden de prueba.",
+        "Mapa del embudo: video de reconocimiento en YouTube, campañas de conversión en Meta.",
+        "Puntos de control claros para saber cuándo escalar."
+      ],
+      "results": [
+        "Un plan de medios de dos plataformas listo para ejecutar con reglas de prueba y escala"
+      ],
+      "metricsLabels": []
+    },
+    "fitness-product-meta-google": {
+      "title": "Venta de un Producto de Fitness Premium en Línea con Meta y Google",
+      "challenge": "Una nueva marca necesitaba ventas para un producto de alto valor y un producto de nivel básico, cada uno con un comprador diferente.",
+      "approach": [
+        "Meta Ads con audiencias y ángulos creativos separados por producto.",
+        "Google Search y Shopping para personas que ya buscan la categoría.",
+        "Un feed de productos y seguimiento de conversiones compartido para que ambas plataformas optimicen para compras."
+      ],
+      "results": [
+        "Ambas plataformas optimizando para compras, no para tráfico",
+        "Búsqueda y social trabajando como un solo embudo"
+      ],
+      "metricsLabels": []
+    },
+    "hiring-automation": {
+      "title": "Automatización de Contratación: Del Portal de Empleo a WhatsApp",
+      "challenge": "Los reclutadores enviaban manualmente los mismos mensajes y preguntas de selección a cada candidato.",
+      "approach": [
+        "Los candidatos completan un formulario que escribe en una hoja de cálculo.",
+        "Cada nuevo candidato recibe un mensaje instantáneo de WhatsApp.",
+        "Un bot de palabras clave responde preguntas frecuentes y avanza a los candidatos."
+      ],
+      "results": [
+        "Primer contacto con cada candidato completamente automatizado, de día y de noche"
+      ],
+      "metricsLabels": []
+    },
+    "multi-service-clinic": {
+      "title": "Optimizando el Social Pagado de una Clínica Multi-Servicio",
+      "challenge": "Las campañas superpuestas competían por la misma audiencia y desperdiciaban presupuesto.",
+      "approach": [
+        "Consolidación de campañas por categoría de servicio y temporada.",
+        "Trabajo dentro de un equipo de entrega con gerente de proyecto, desarrollador, diseñador y redactor.",
+        "Reporte semanal: gasto, leads, costo por lead y próximas acciones."
+      ],
+      "results": [
+        "Una cuenta más simple sin campañas pujando entre sí",
+        "Un ritmo de decisión semanal para todo el equipo"
+      ],
+      "metricsLabels": []
+    },
+    "online-education-platform": {
+      "title": "Reconstruyendo una Plataforma de Educación en Línea",
+      "challenge": "Las clases, la asistencia y la calidad docente se rastreaban manualmente en herramientas separadas.",
+      "approach": [
+        "Tableros basados en roles para estudiantes, profesores y monitores.",
+        "Sistema de reuniones integrado para clases en vivo.",
+        "Informes de sesión automáticos y puntuación de profesores."
+      ],
+      "results": [
+        "Clases, asistencia e informes de calidad en una sola plataforma en lugar de varias herramientas"
+      ],
+      "metricsLabels": []
+    },
+    "restaurant-paid-social": {
+      "title": "Lanzando Social Pagado para un Restaurante",
+      "challenge": "El restaurante quería más reservas y pedidos para llevar de su área local, sin historial de anuncios.",
+      "approach": [
+        "Segmentación por radio local ajustada.",
+        "Creatividades de video y carrusel con enfoque en la comida.",
+        "Campañas separadas para reservas de cenas y pedidos para llevar."
+      ],
+      "results": [
+        "Primeras campañas pagadas en vivo con seguimiento de reservas y pedidos desde el primer día"
+      ],
+      "metricsLabels": []
     }
   },
   "caseStudiesPage": {
