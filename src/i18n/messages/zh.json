@@ -1,18 +1,18 @@
 {
   "meta": {
     "home": {
-      "title": "Ali Johar — AI营销与自动化顾问 | 吉隆坡",
+      "title": "Ali Johar | AI营销与自动化顾问 | 吉隆坡",
       "description": "AI驱动的营销系统，降低获客成本，增加潜在客户，最大化广告投资回报。总部位于吉隆坡。预约免费策略咨询。"
     },
     "blogs": {
-      "title": "博客 — Ali Johar",
+      "title": "博客 | Ali Johar",
       "description": "来自Ali Johar关于AI营销、自动化和增长的洞见。"
     },
     "login": {
-      "title": "管理员登录 — Ali Johar"
+      "title": "管理员登录 | Ali Johar"
     },
     "caseStudies": {
-      "title": "案例研究 — Ali Johar",
+      "title": "案例研究 | Ali Johar",
       "description": "十个涵盖付费媒体、自动化和网页的真实项目。"
     }
   },
@@ -44,7 +44,7 @@
     "cta1": "预约免费咨询",
     "cta2": "查看成果",
     "available": "接受项目",
-    "photoAlt": "Ali Johar — AI营销顾问",
+    "photoAlt": "Ali Johar, AI营销顾问",
     "stats": {
       "experience": {
         "val": "10+",
@@ -92,16 +92,40 @@
     "tag": "我的服务",
     "h2": "为<em>真实业务增长</em>打造的服务",
     "tabs": {
-      "1": "AI付费广告",
-      "2": "数据分析",
-      "3": "漏斗与CRO",
-      "4": "GHL自动化",
-      "5": "业务自动化",
-      "6": "AI战略",
-      "7": "自动化流程"
+      "1": "自动化流程",
+      "2": "AI付费广告",
+      "3": "数据分析",
+      "4": "漏斗与CRO",
+      "5": "GHL自动化",
+      "6": "业务自动化",
+      "7": "AI战略"
     },
     "panels": {
       "1": {
+        "h3": "流程自动化与 AI 工作流",
+        "p": "我构建每周为团队节省数小时的自动化系统：潜在客户生成、招聘流程、内容制作和数据工作流, , 使用 API、AI 和无代码工具。",
+        "features": [
+          {
+            "name": "潜在客户生成自动化",
+            "desc": "通过多工具数据瀑布自动查找、筛选并联系决策者"
+          },
+          {
+            "name": "招聘流程自动化",
+            "desc": "无需手动操作即可筛选申请人、发送 WhatsApp 消息并管理候选名单"
+          },
+          {
+            "name": "内容与社交媒体自动化",
+            "desc": "AI 生成帖子，带审核工作流和跨平台自动发布"
+          },
+          {
+            "name": "视频与文档处理",
+            "desc": "自动转录、摘要并重新利用长视频内容"
+          }
+        ],
+        "statVal": "10+",
+        "statLabel": "每周节省小时"
+      },
+      "2": {
         "h3": "AI驱动的付费广告管理",
         "p": "在Google、Meta、TikTok和LinkedIn上运行由AI管理的广告活动，配备智能出价、动态受众和自动创意优化。",
         "features": [
@@ -125,7 +149,7 @@
         "statVal": "20×",
         "statLabel": "广告投资回报"
       },
-      "2": {
+      "3": {
         "h3": "数据分析、追踪与归因",
         "p": "从第一次点击到成交的全漏斗可见性。GA4实施、Tag Manager、Looker Studio仪表板和归因建模。",
         "features": [
@@ -149,7 +173,7 @@
         "statVal": "100%",
         "statLabel": "数据准确性"
       },
-      "3": {
+      "4": {
         "h3": "漏斗设计与转化率优化",
         "p": "大多数中小企业漏斗在转化前流失70-90%的流量。我审计您的整个客户旅程并实施将访客转化为买家的CRO。",
         "features": [
@@ -173,7 +197,7 @@
         "statVal": "+28%",
         "statLabel": "CVR提升"
       },
-      "4": {
+      "5": {
         "h3": "Go High Level (GHL) CRM与营销自动化",
         "p": "我在GHL内构建您的整个销售和营销管道，将潜在客户从首次接触到成交全程自动化。",
         "features": [
@@ -197,9 +221,9 @@
         "statVal": "1,000+",
         "statLabel": "GHL账户"
       },
-      "5": {
+      "6": {
         "h3": "业务流程自动化",
-        "p": "我使用Make.com、AppSheet和AI代理映射并自动化您业务中重复的手动工作——从内部报告到客户入职。",
+        "p": "我使用Make.com、AppSheet和AI代理映射并自动化您业务中重复的手动工作, , 从内部报告到客户入职。",
         "features": [
           {
             "name": "Make.com自动化",
@@ -221,9 +245,9 @@
         "statVal": "15–25",
         "statLabel": "节省时间/周"
       },
-      "6": {
+      "7": {
         "h3": "AI营销战略与路线图",
-        "p": "为您的特定业务、目标和预算量身定制的90天AI营销和自动化路线图——快速见效优先，长期复利系统随后。",
+        "p": "为您的特定业务、目标和预算量身定制的90天AI营销和自动化路线图, , 快速见效优先，长期复利系统随后。",
         "features": [
           {
             "name": "完整AI审计",
@@ -244,30 +268,6 @@
         ],
         "statVal": "90",
         "statLabel": "天蓝图"
-      },
-      "7": {
-        "h3": "流程自动化与 AI 工作流",
-        "p": "我构建每周为团队节省数小时的自动化系统：潜在客户生成、招聘流程、内容制作和数据工作流——使用 API、AI 和无代码工具。",
-        "features": [
-          {
-            "name": "潜在客户生成自动化",
-            "desc": "通过多工具数据瀑布自动查找、筛选并联系决策者"
-          },
-          {
-            "name": "招聘流程自动化",
-            "desc": "无需手动操作即可筛选申请人、发送 WhatsApp 消息并管理候选名单"
-          },
-          {
-            "name": "内容与社交媒体自动化",
-            "desc": "AI 生成帖子，带审核工作流和跨平台自动发布"
-          },
-          {
-            "name": "视频与文档处理",
-            "desc": "自动转录、摘要并重新利用长视频内容"
-          }
-        ],
-        "statVal": "10+",
-        "statLabel": "每周节省小时"
       }
     },
     "cta": "立即开始"
@@ -310,13 +310,61 @@
   },
   "results": {
     "tag": "客户成果",
-    "h2": "来自<em>真实活动</em>的真实数字"
+    "h2": "来自<em>真实活动</em>的真实数字",
+    "stats": [
+      {
+        "val": "20×",
+        "label": "广告支出回报率",
+        "sub": "Curl by M · 瑞典"
+      },
+      {
+        "val": "$1.23",
+        "label": "每条线索成本",
+        "sub": "Build-A-Bear · 瑞典"
+      },
+      {
+        "val": "500+",
+        "label": "30天内获得的线索",
+        "sub": "The Joint · 美国"
+      },
+      {
+        "val": "90%",
+        "label": "已自动化",
+        "sub": "GHL 渠道建设"
+      }
+    ]
   },
   "automation": {
     "tag": "AI自动化影响",
     "h2": "自动化<em>业务内部</em>的工作",
     "subtitle": "AI自动化消除整个运营中的手动工作。为中小企业构建的真实系统每周节省数小时并消除代价高昂的错误。",
-    "cta": "预约免费咨询"
+    "cta": "预约免费咨询",
+    "tools": [
+      {
+        "name": "Zapier",
+        "desc": "在自动化工作流中连接5,000多个应用"
+      },
+      {
+        "name": "AppSheet",
+        "desc": "适用于现场操作的无代码移动应用"
+      },
+      {
+        "name": "Go High Level",
+        "desc": "一站式CRM和营销自动化平台"
+      },
+      {
+        "name": "Make (Integromat)",
+        "desc": "适用于复杂工作流的可视化自动化"
+      },
+      {
+        "name": "Klaviyo",
+        "desc": "AI个性化邮件营销"
+      },
+      {
+        "name": "AI Document AI",
+        "desc": "从文档中提取和分类数据"
+      }
+    ]
   },
   "beforeAfter": {
     "tag": "业务转型",
@@ -370,8 +418,8 @@
   },
   "about": {
     "tag": "战略背后的人",
-    "h2": "Ali Johar — 您的<em>AI增长伙伴</em>",
-    "photo2Alt": "Ali Johar — 关于",
+    "h2": "Ali Johar, 您的<em>AI增长伙伴</em>",
+    "photo2Alt": "Ali Johar, 关于",
     "yearsExp": "年经验",
     "body1": "我是Ali Johar，AI营销自动化专家，拥有超过10年与美国、英国、阿联酋、丹麦和加拿大品牌合作的经验。我的工作处于效果营销与智能自动化的交叉点。",
     "body2": "我在Go High Level为1,000多个诊所地点构建了CRM生态系统，管理了Google、Meta和TikTok上的1,000多个广告账户，并设计了跨电子邮件、短信和WhatsApp运行的多渠道自动化。我带领过20多位专家团队，擅长将原始绩效数据转化为真正推动变革的策略。",
@@ -417,7 +465,7 @@
     "h2": "博客<em>最新文章</em>",
     "readMore": "阅读文章 →",
     "viewAll": "查看全部文章 →",
-    "empty": "暂无文章——请稍后查看。"
+    "empty": "暂无文章, , 请稍后查看。"
   },
   "booking": {
     "tag": "与我合作",
@@ -444,6 +492,7 @@
     },
     "goalDefault": "选择您的主要目标",
     "goals": [
+      "Automate my business processes (Process Automation)",
       "用AI生成更多合格潜在客户",
       "降低每个潜在客户/获客成本",
       "盈利性扩展付费广告（Google/Meta/TikTok）",
@@ -478,6 +527,7 @@
     "linksTitle": "快速链接",
     "contactTitle": "联系方式",
     "services": [
+      "自动化流程",
       "AI付费广告",
       "数据分析与归因",
       "GHL自动化",
@@ -515,7 +565,9 @@
     "emailInfo": "一般联系",
     "emailDirect": "直接联系",
     "admin": "管理员",
-    "dashboard": "仪表盘"
+    "dashboard": "仪表盘",
+    "popularCasesTitle": "热门案例研究",
+    "popularBlogsTitle": "热门博客"
   },
   "blogs": {
     "eyebrow": "✍ 写作",
@@ -534,7 +586,7 @@
       "contactLink": "联系我们"
     },
     "footer": {
-      "tagline": "AI营销与自动化专家 — 吉隆坡"
+      "tagline": "AI营销与自动化专家, 吉隆坡"
     },
     "catBlog": "博客",
     "badgeBlog": "博客",
@@ -558,7 +610,9 @@
     "submitting": "验证中…",
     "errorTooMany": "尝试次数过多。请等待后重试。",
     "errorWrong": "密码不正确。",
-    "errorNetwork": "网络错误。请重试。"
+    "errorNetwork": "网络错误。请重试。",
+    "errorServer": "服务器配置问题：缺少必需的环境变量。",
+    "errorUnknown": "出现问题，请重试。"
   },
   "admin": {
     "title": "博客管理",
@@ -581,7 +635,7 @@
     "cta": "返回首页"
   },
   "langPrompt": {
-    "viewing": "网站使用英语 — 也提供{lang}版本",
+    "viewing": "网站使用英语, 也提供{lang}版本",
     "switchToEn": "切换到英语",
     "stay": "留在中文",
     "close": "关闭",
@@ -589,162 +643,144 @@
     "stayEn": "保持英语"
   },
   "caseStudies": {
-    "tag": "自动化案例研究",
-    "h2": "真实自动化。<em>真实成果。</em>",
-    "subtitle": "我构建的四个系统，消除手动工作并自动化扩展运营。",
-    "ctaCard": "查看完整案例",
-    "ctaPage": "为您的企业实现自动化",
-    "problemLabel": "问题",
-    "solutionLabel": "解决方案",
-    "workflowLabel": "工作原理",
-    "resultsLabel": "成果",
-    "stackLabel": "技术栈",
-    "cases": {
-      "agency-finder": {
-        "title": "代理商查找器 — 潜在客户生成与数据抓取",
-        "problem": "手动查找合适的本地代理商和决策者每次营销活动需要数天时间。",
-        "solution": "一个网络门户，在设定半径内搜索 Google Places，扫描网站并通过多工具数据瀑布找到经验证的决策者电子邮件。",
-        "workflow": [
-          "设定搜索区域和半径",
-          "搜索 Google Places API",
-          "清理和去重列表",
-          "查找决策者联系方式",
-          "导出已验证潜在客户列表"
-        ],
-        "stack": [
-          "Next.js",
-          "Vercel",
-          "Google Places API",
-          "Upstash Redis",
-          "Hunter.io",
-          "Snov.io",
-          "Serper.dev"
-        ],
-        "metrics": [
-          {
-            "value": "337",
-            "label": "一次10英里搜索中找到的代理商",
-            "verified": true
-          },
-          {
-            "value": "2,201",
-            "label": "自动处理和去重的列表",
-            "verified": true
-          },
-          {
-            "value": "~90%",
-            "label": "减少勘探时间",
-            "verified": false
-          }
-        ]
-      },
-      "hiring-automation": {
-        "title": "招聘自动化 — Indeed → WhatsApp",
-        "problem": "手动筛选和回复招聘申请人每天需要数小时，导致响应时间缓慢。",
-        "solution": "Indeed 申请人进入 Google Sheet，通过 Meta WhatsApp Cloud API 触发自动 WhatsApp 消息和基于关键词的自动回复。",
-        "workflow": [
-          "申请人在 Indeed 申请",
-          "数据捕获到 Google Sheet",
-          "自动发送 WhatsApp 消息",
-          "关键词自动回复处理常见问题",
-          "自动整理候选名单"
-        ],
-        "stack": [
-          "Indeed",
-          "Google Forms",
-          "Google Sheets",
-          "Apps Script",
-          "Meta WhatsApp Cloud API"
-        ],
-        "metrics": [
-          {
-            "value": "0 分钟",
-            "label": "响应时间（原为4-24小时）",
-            "verified": false
-          },
-          {
-            "value": "100%",
-            "label": "申请人即时收到确认",
-            "verified": false
-          },
-          {
-            "value": "待确定",
-            "label": "每周节省的小时数",
-            "verified": false
-          }
-        ]
-      },
-      "social-automation": {
-        "title": "社交媒体自动化",
-        "problem": "每周为多个平台制作一致的品牌内容占用团队太多时间。",
-        "solution": "AI生成的静态和视频帖子，带有结构化审核和审批工作流，然后按计划自动发布。",
-        "workflow": [
-          "提交内容简报",
-          "AI起草帖子和视觉内容",
-          "团队审核和批准",
-          "安排发布时间",
-          "跨平台自动发布"
-        ],
-        "stack": [
-          "AI content generation",
-          "Approval workflow tool",
-          "Scheduling API",
-          "Meta API",
-          "LinkedIn API"
-        ],
-        "metrics": [
-          {
-            "value": "待确定",
-            "label": "每月自动化帖子",
-            "verified": false
-          },
-          {
-            "value": "待确定",
-            "label": "每周节省的小时数",
-            "verified": false
-          },
-          {
-            "value": "待确定",
-            "label": "覆盖平台数",
-            "verified": false
-          }
-        ]
-      },
-      "video-processing": {
-        "title": "视频转录处理",
-        "problem": "将长视频转化为可用内容（字幕、摘要、博文）需要数小时手动工作。",
-        "solution": "自动转录 → 摘要、字幕、博文和翻译版本，交付即可发布。",
-        "workflow": [
-          "上传视频文件",
-          "AI转录音频",
-          "LLM生成摘要和博客",
-          "导出字幕",
-          "创建翻译版本"
-        ],
-        "stack": [
-          "Speech-to-text AI",
-          "LLM summarisation",
-          "Translation API",
-          "Caption export tool"
-        ],
-        "metrics": [
-          {
-            "value": "待确定",
-            "label": "已转录视频",
-            "verified": false
-          },
-          {
-            "value": "待确定",
-            "label": "每个视频节省的小时数",
-            "verified": false
-          },
-          {
-            "value": "待确定",
-            "label": "每个视频的输出格式",
-            "verified": false
-          }
-        ]
-      }
+    "agency-finder": {
+      "title": "代理商查找器：自动化B2B潜在客户生成",
+      "challenge": "找到本地代理商以及每家代理商的正确决策者需要花几天时间手动搜索。",
+      "approach": [
+        "网络门户在设定半径内对Google Places进行网格搜索。",
+        "自动清理、去重和网站扫描。",
+        "通过免费工具瀑布流找到决策者电子邮件并加以验证。"
+      ],
+      "results": [
+        "一次搜索处理了2,201条记录",
+        "单次运行找到337个相关代理商",
+        "数天的手动研究缩减为一次自动化运行"
+      ],
+      "metricsLabels": [
+        "单次搜索处理的记录条数",
+        "单次运行找到的相关代理商数量"
+      ]
+    },
+    "author-video-system": {
+      "title": "为繁忙作者和演讲者打造的短视频系统",
+      "challenge": "有好的创意，但没有时间制作稳定的视频内容。",
+      "approach": [
+        "他录制简短的原始片段，团队负责剪辑。",
+        "制定主题、钩子和发布时间表的内容计划。",
+        "一次录制会话转化为跨平台的多条帖子。"
+      ],
+      "results": [
+        "一套可重复的每周内容工作流程，演讲者只需花费极少时间"
+      ],
+      "metricsLabels": []
+    },
+    "beauty-clinic-appointments": {
+      "title": "将广告点击转化为美容诊所预约",
+      "challenge": "过去的广告带来廉价点击，但很少预约，而且预约数量每周波动不定。",
+      "approach": [
+        "以一个目标重建账户：获得预约而非点击。",
+        "为每项服务设立独立广告系列，各有其优惠和预算。",
+        "符合政策的广告素材，能通过健康和美容广告审核。",
+        "快速跟进潜在客户，让询问转化为预约。"
+      ],
+      "results": [
+        "一个以预约为中心的账户结构取代了临时广告系列",
+        "每个潜在客户都从广告追踪到预约"
+      ],
+      "metricsLabels": []
+    },
+    "clinic-service-launch": {
+      "title": "在几天内为诊所推出新服务",
+      "challenge": "一项新服务没有页面、没有广告素材、也没有广告结构。",
+      "approach": [
+        "撰写并简报推广广告素材。",
+        "建立只有一个动作的落地页：预约。",
+        "设置广告账户、追踪和推广活动。"
+      ],
+      "results": [
+        "从简报到上线，包含页面、广告素材和追踪的完整套餐"
+      ],
+      "metricsLabels": []
+    },
+    "fashion-brand-paid-media": {
+      "title": "时尚品牌的付费媒体计划",
+      "challenge": "品牌希望超越自然社交媒体增长，需要知道首先应该在哪里投入预算。",
+      "approach": [
+        "Meta和YouTube计划：受众、广告素材角度、预算分配和测试顺序。",
+        "漏斗图：在YouTube投放认知度视频，在Meta进行转化广告系列。",
+        "明确的扩量时间节点。"
+      ],
+      "results": [
+        "一套可立即执行的双平台媒体计划，含测试和扩量规则"
+      ],
+      "metricsLabels": []
+    },
+    "fitness-product-meta-google": {
+      "title": "通过Meta和Google在线销售高端健身产品",
+      "challenge": "一个新品牌需要为高客单价产品和入门级产品创造销售额，每种产品面向不同的买家。",
+      "approach": [
+        "Meta广告为每个产品设置独立受众和广告素材角度。",
+        "Google搜索和购物广告针对已在搜索该类别的用户。",
+        "统一的产品数据源和共享转化追踪，使两个平台都针对购买进行优化。"
+      ],
+      "results": [
+        "两个平台都针对购买而非流量进行优化",
+        "搜索和社交作为一个漏斗协同运作"
+      ],
+      "metricsLabels": []
+    },
+    "hiring-automation": {
+      "title": "招聘自动化：从招聘平台到WhatsApp",
+      "challenge": "招聘人员手动向每位应聘者发送相同的消息和筛选问题。",
+      "approach": [
+        "应聘者填写表格，数据自动写入表格。",
+        "每位新应聘者立即收到WhatsApp消息。",
+        "关键词机器人回答常见问题并推进候选人进程。"
+      ],
+      "results": [
+        "与每位应聘者的首次联系全程自动化，全天候运作"
+      ],
+      "metricsLabels": []
+    },
+    "multi-service-clinic": {
+      "title": "整理多服务诊所的付费社交广告",
+      "challenge": "重叠的广告系列争夺同一受众，浪费预算。",
+      "approach": [
+        "按服务类别和季节整合广告系列。",
+        "与包含项目经理、开发人员、设计师和内容写作者的交付团队合作。",
+        "每周报告：消费额、潜在客户、每潜在客户成本和下一步行动。"
+      ],
+      "results": [
+        "更简洁的账户，没有广告系列相互竞价",
+        "全团队每周决策节奏"
+      ],
+      "metricsLabels": []
+    },
+    "online-education-platform": {
+      "title": "重建在线教育平台",
+      "challenge": "班级、出勤率和教师质量通过分散的工具手动追踪。",
+      "approach": [
+        "为学生、教师和监督员提供基于角色的仪表板。",
+        "内置直播课程会议系统。",
+        "自动生成会话报告和教师评分。"
+      ],
+      "results": [
+        "班级、出勤和质量报告集中在一个平台，而非分散于多种工具"
+      ],
+      "metricsLabels": []
+    },
+    "restaurant-paid-social": {
+      "title": "为餐厅推出付费社交广告",
+      "challenge": "餐厅希望从本地区域获得更多预订和外卖订单，但没有广告投放历史。",
+      "approach": [
+        "精准的本地半径定向。",
+        "以食物为主的视频和轮播广告素材。",
+        "为堂食预订和外卖订单设立独立广告系列。"
+      ],
+      "results": [
+        "首批付费广告从第一天起即上线并追踪预订和订单"
+      ],
+      "metricsLabels": []
     }
   },
   "caseStudiesPage": {
@@ -766,12 +802,13 @@
     "ctaButton": "预约通话",
     "ctaEmail": "或发送电子邮件",
     "nextCase": "下一个案例研究",
-    "metaTitle": "案例研究 — Ali Johar",
-    "metaDesc": "十个涵盖付费媒体、自动化和网页的真实项目——每个项目都有方法、成果和技术栈。",
+    "metaTitle": "案例研究 | Ali Johar",
+    "metaDesc": "十个涵盖付费媒体、自动化和网页的真实项目, , 每个项目都有方法、成果和技术栈。",
     "back": "← 案例研究",
     "h1": "案例研究与见解",
     "tabCaseStudies": "案例研究",
-    "tabInsights": "见解"
+    "tabInsights": "见解",
+    "storyHeading": "完整故事"
   },
   "highlightsSection": {
     "tag": "亮点",
@@ -793,5 +830,11 @@
       "posts": "每月自动化帖子",
       "videos": "已转录的视频"
     }
+  },
+  "langPromptEn": {
+    "viewing": "您正在以中文查看此页面。",
+    "preferEnglish": "更喜欢英文？",
+    "stay": "保持中文",
+    "close": "关闭"
   }
 }

@@ -42,6 +42,12 @@ export default function LanguageSwitcher() {
 
   function select(code: string) {
     setOpen(false)
+    // Save the user's explicit choice so the middleware won't override it
+    try {
+      const d = new Date()
+      d.setFullYear(d.getFullYear() + 1)
+      document.cookie = `aj_lang_choice=${code}; expires=${d.toUTCString()}; path=/; SameSite=Lax`
+    } catch {}
     router.replace(pathname, { locale: code })
   }
 

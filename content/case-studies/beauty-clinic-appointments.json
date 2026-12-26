@@ -15,8 +15,37 @@
     "Every lead tracked from ad to appointment"
   ],
   "metrics": [],
-  "stack": ["Meta Ads", "lead forms", "landing page", "CRM follow-up"],
+  "stack": [
+    "Meta Ads",
+    "lead forms",
+    "landing page",
+    "CRM follow-up"
+  ],
   "order": 1,
   "published": true,
-  "featured": true
+  "featured": true,
+  "story": [
+    {
+      "heading": "The situation",
+      "body": "The clinic was running Meta Ads and getting results, in terms of clicks and form fills. But the number of actual bookings was low, and it varied a lot week to week. The issue was that the campaigns were built around traffic and lead volume, not around the action that actually mattered, which was a booked appointment. Cheap clicks look good in a report but do not pay for treatment rooms."
+    },
+    {
+      "heading": "Why this approach",
+      "body": "When I looked at the account, the campaigns were mixing services, mixing audiences, and optimising for the wrong thing. Health and beauty advertising also has specific platform policies that limit what you can say and how you can target. Working within those rules while still building campaigns that convert requires knowing where the lines are. I rebuilt the account from the goal backwards: what does a booked appointment look like, and what does the path to it look like from an ad click?"
+    },
+    {
+      "heading": "How it worked, step by step",
+      "body": "Each service got its own campaign with its own offer, landing page, and budget. That separation means performance data is clean: you can see exactly which service is working and which is not, without everything blending together. The creative was written to pass Meta's health and beauty policy review while still being direct about what the clinic offers. Lead forms were connected to a CRM so every enquiry was logged and triggered a follow-up. Fast follow-up matters in this category because people book with whoever responds first."
+    },
+    {
+      "heading": "What changed",
+      "body": "The account structure became something the clinic could manage and read clearly. Every lead had a source and a status. The team knew which service each enquiry came from and whether they had followed up. Bookings became trackable from ad to appointment rather than arriving from an unclear mix of channels."
+    },
+    {
+      "heading": "What other businesses can learn",
+      "body": "Optimising for the wrong metric is one of the most common reasons ad accounts underperform. If you are selling appointments, your campaigns should optimise for appointment bookings, not for clicks or even form fills. Those are steps on the way, not the destination. Second, mixing everything into one campaign makes it impossible to know what is working. Separation by service or offer gives you clean data. Third, in service businesses, follow-up speed often matters more than the ad itself. The fastest response wins the booking."
+    }
+  ],
+  "relatedCaseStudy": "multi-service-clinic",
+  "relatedPost": "beauty-clinic-marketing-guide"
 }

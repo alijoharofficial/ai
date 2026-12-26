@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import Script from 'next/script'
 import { THEME_SCRIPT } from '@/lib/theme-script'
+import Plerdy from '@/components/analytics/Plerdy'
 import '@/styles/globals.css'
 
 const inter = Inter({
@@ -14,7 +15,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://alijohar.work'),
   title: {
-    default:  'Ali Johar — AI-Powered Marketing Strategist',
+    default:  'Ali Johar | AI-Powered Marketing Strategist',
     template: '%s | Ali Johar',
   },
   description: 'AI-powered marketing systems that cut CPL, grow leads and maximise ROAS. Based in Kuala Lumpur.',
@@ -23,6 +24,13 @@ export const metadata: Metadata = {
     siteName: 'Ali Johar',
   },
   robots: { index: true, follow: true },
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/icon.svg', type: 'image/svg+xml' },
+    ],
+    apple: '/apple-icon.png',
+  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -32,6 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         {/* Non-Latin script fonts via preconnect for performance */}
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="manifest" href="/manifest.json" />
       </head>
       <body className={inter.variable}>
         <noscript>
@@ -52,6 +61,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script id="reveal" strategy="afterInteractive">
           {`(function(){if(typeof window==="undefined"||!("IntersectionObserver" in window))return;var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target);}});},{threshold:0.1,rootMargin:"0px 0px -40px 0px"});document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});})();`}
         </Script>
+        <Plerdy isProduction={process.env.VERCEL_ENV === 'production'} />
       </body>
     </html>
   )

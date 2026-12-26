@@ -54,52 +54,7 @@
   --gold-soft:        rgba(180,83,9,.08);
 }
 
-/* ── Dark ── */
-:root[data-theme="dark"],
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg:               #171412;
-    --surface:          #1F1B18;
-    --surface-2:        #2A2420;
-    --text:             #F5F0EA;
-    --text-muted:       #A8A29E;
-    --border:           #2E2925;
-    --accent:           #FB923C;
-    --accent-hover:     #FDBA74;
-    --accent-contrast:  #171412;
-    --accent-soft:      #3B2416;
-    --ring:             #FB923C;
-    --shadow:           none;
-
-    --nav-bg:           #171412;
-    --nav-border:       rgba(245,240,234,.06);
-
-    --card-bg:          #1F1B18;
-    --card-border:      #2E2925;
-    --input-bg:         #2A2420;
-    --input-border:     #3D3530;
-
-    --section-alt:      #1F1B18;
-
-    --badge-article:    rgba(251,146,60,.12);
-    --badge-article-t:  #FDBA74;
-    --badge-case:       rgba(251,146,60,.10);
-    --badge-case-t:     #FED7AA;
-    --badge-insight:    rgba(245,240,234,.06);
-    --badge-insight-t:  #A8A29E;
-
-    --hero-em:          #FB923C;
-    --marquee-bg:       #1F1B18;
-    --tab-active-bg:    #1F1B18;
-    --before-after-plus:#4ADE80;
-    --before-after-minus:#F87171;
-    --overlay-bg:       rgba(23,20,18,.75);
-
-    --gold:             #FCD34D;
-    --gold-soft:        rgba(252,211,77,.08);
-  }
-}
-
+/* ── Dark: explicit toggle ── */
 :root[data-theme="dark"] {
   --bg:               #171412;
   --surface:          #1F1B18;
@@ -140,6 +95,51 @@
 
   --gold:             #FCD34D;
   --gold-soft:        rgba(252,211,77,.08);
+}
+
+/* ── Dark: system preference (no explicit toggle set) ── */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    --bg:               #171412;
+    --surface:          #1F1B18;
+    --surface-2:        #2A2420;
+    --text:             #F5F0EA;
+    --text-muted:       #A8A29E;
+    --border:           #2E2925;
+    --accent:           #FB923C;
+    --accent-hover:     #FDBA74;
+    --accent-contrast:  #171412;
+    --accent-soft:      #3B2416;
+    --ring:             #FB923C;
+    --shadow:           none;
+
+    --nav-bg:           #171412;
+    --nav-border:       rgba(245,240,234,.06);
+
+    --card-bg:          #1F1B18;
+    --card-border:      #2E2925;
+    --input-bg:         #2A2420;
+    --input-border:     #3D3530;
+
+    --section-alt:      #1F1B18;
+
+    --badge-article:    rgba(251,146,60,.12);
+    --badge-article-t:  #FDBA74;
+    --badge-case:       rgba(251,146,60,.10);
+    --badge-case-t:     #FED7AA;
+    --badge-insight:    rgba(245,240,234,.06);
+    --badge-insight-t:  #A8A29E;
+
+    --hero-em:          #FB923C;
+    --marquee-bg:       #1F1B18;
+    --tab-active-bg:    #1F1B18;
+    --before-after-plus:#4ADE80;
+    --before-after-minus:#F87171;
+    --overlay-bg:       rgba(23,20,18,.75);
+
+    --gold:             #FCD34D;
+    --gold-soft:        rgba(252,211,77,.08);
+  }
 }
 
 /* Transitions — only enabled after theme-ready class (set by theme-script) */

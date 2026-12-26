@@ -34,7 +34,9 @@ export async function POST(req: NextRequest) {
   const sessionSecret = process.env.SESSION_SECRET
 
   if (!adminPass || !sessionSecret) {
-    return NextResponse.json({ error: 'Server misconfiguration' }, { status: 500 })
+    const missing = !adminPass ? 'Admin_Login' : 'SESSION_SECRET'
+    console.error(`[login] Missing env var: ${missing}`)
+    return NextResponse.json({ error: 'server_misconfiguration' }, { status: 500 })
   }
 
   let password: string
@@ -45,12 +47,13 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'Invalid request body' }, { status: 400 })
   }
 
-  if (typeof password !== 'string' || password.length === 0) {
+  password = password.trim()
+  if (password.length === 0) {
     return NextResponse.json({ error: 'password required' }, { status: 400 })
   }
 
   const inputHash  = sha256(password)
-  const storedHash = sha256(adminPass)
+  const storedHash = sha256(adminPass.trim())
   const match = inputHash.length === storedHash.length &&
     timingSafeEqual(inputHash, storedHash)
 

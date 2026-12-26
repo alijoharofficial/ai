@@ -1,19 +1,19 @@
 {
   "meta": {
     "home": {
-      "title": "Ali Johar — AI Marketing & Automation Consultant | Kuala Lumpur",
+      "title": "Ali Johar | AI Marketing & Automation Consultant | Kuala Lumpur",
       "description": "AI-powered marketing systems that cut CPL, grow leads and maximise ROAS. Based in Kuala Lumpur. Book a free strategy call."
     },
     "blogs": {
-      "title": "Blog — Ali Johar",
+      "title": "Blog | Ali Johar",
       "description": "AI marketing, automation, and growth insights from Ali Johar."
     },
     "login": {
-      "title": "Admin Login — Ali Johar"
+      "title": "Admin Login | Ali Johar"
     },
     "caseStudies": {
-      "title": "Case Studies — Ali Johar",
-      "description": "Ten real projects across paid media, automation and web — with the approach, results and tech stack for each."
+      "title": "Case Studies | Ali Johar",
+      "description": "Ten real projects across paid media, automation and web, with the approach, results and tech stack for each."
     }
   },
   "nav": {
@@ -44,7 +44,7 @@
     "cta1": "Book Free Consultation",
     "cta2": "View Results",
     "available": "Available for Projects",
-    "photoAlt": "Ali Johar — AI Marketing Consultant",
+    "photoAlt": "Ali Johar, AI Marketing Consultant",
     "stats": {
       "experience": {
         "val": "10 +",
@@ -93,16 +93,40 @@
     "h2": "Services Built Around <em>Real Business Growth</em>",
     "cta": "Get Started",
     "tabs": {
-      "1": "AI Paid Media",
-      "2": "Analytics",
-      "3": "Funnel & CRO",
-      "4": "GHL Automation",
-      "5": "Business Automation",
-      "6": "AI Strategy",
-      "7": "Process Automation"
+      "1": "Process Automation",
+      "2": "AI Paid Media",
+      "3": "Analytics",
+      "4": "Funnel & CRO",
+      "5": "GHL Automation",
+      "6": "Business Automation",
+      "7": "AI Strategy"
     },
     "panels": {
       "1": {
+        "h3": "Process Automation & AI Workflows",
+        "p": "I build automations that save teams hours every week: lead generation, hiring pipelines, content production and data workflows, using APIs, AI and no-code tools.",
+        "features": [
+          {
+            "name": "Lead Generation Automation",
+            "desc": "Find, qualify and contact decision-makers automatically with multi-tool data waterfalls"
+          },
+          {
+            "name": "Hiring Pipeline Automation",
+            "desc": "Screen applicants, send WhatsApp messages and manage shortlists without manual work"
+          },
+          {
+            "name": "Content & Social Automation",
+            "desc": "AI-generated posts with review workflows and auto-publishing across platforms"
+          },
+          {
+            "name": "Video & Document Processing",
+            "desc": "Transcribe, summarise and repurpose long-form video content automatically"
+          }
+        ],
+        "statVal": "10+",
+        "statLabel": "Hours Saved/Week"
+      },
+      "2": {
         "h3": "AI-Powered Paid Media Management",
         "p": "Campaigns on Google, Meta, TikTok and LinkedIn managed by AI with smart bidding, dynamic audiences, and automated creative optimisation.",
         "features": [
@@ -126,7 +150,7 @@
         "statVal": "20×",
         "statLabel": "ROAS"
       },
-      "2": {
+      "3": {
         "h3": "Analytics, Tracking & Attribution",
         "p": "Full-funnel visibility from first click to closed deal. GA4 implementation, Tag Manager, Looker Studio dashboards, and attribution modelling.",
         "features": [
@@ -150,7 +174,7 @@
         "statVal": "100%",
         "statLabel": "Data Accuracy"
       },
-      "3": {
+      "4": {
         "h3": "Funnel Design & Conversion Rate Optimization",
         "p": "Most SME funnels lose 70–90% of traffic before conversion. I audit your entire customer journey and implement CRO that turns visitors into buyers.",
         "features": [
@@ -174,7 +198,7 @@
         "statVal": "+28%",
         "statLabel": "CVR Improvement"
       },
-      "4": {
+      "5": {
         "h3": "Go High Level (GHL) CRM & Marketing Automation",
         "p": "I build your entire sales and marketing pipeline inside GHL that takes a lead from first contact to closed deal, fully automated.",
         "features": [
@@ -198,9 +222,9 @@
         "statVal": "1,000+",
         "statLabel": "GHL Accounts"
       },
-      "5": {
+      "6": {
         "h3": "Business Process Automation",
-        "p": "I map and automate the repetitive manual work inside your business — from internal reporting to client onboarding — using Make.com, AppSheet, and AI agents.",
+        "p": "I map and automate the repetitive manual work inside your business (from internal reporting to client onboarding) using Make.com, AppSheet, and AI agents.",
         "features": [
           {
             "name": "Make.com Automation",
@@ -222,9 +246,9 @@
         "statVal": "15–25",
         "statLabel": "Hours Saved/Week"
       },
-      "6": {
+      "7": {
         "h3": "AI Marketing Strategy & Roadmap",
-        "p": "A 90-day AI marketing and automation roadmap built for your specific business, goals, and budget — with quick wins first and a long-term compounding system.",
+        "p": "A 90-day AI marketing and automation roadmap built for your specific business, goals, and budget, with quick wins first and a long-term compounding system.",
         "features": [
           {
             "name": "Full AI Audit",
@@ -245,30 +269,6 @@
         ],
         "statVal": "90",
         "statLabel": "Day Blueprint"
-      },
-      "7": {
-        "h3": "Process Automation & AI Workflows",
-        "p": "I build automations that save teams hours every week: lead generation, hiring pipelines, content production and data workflows — using APIs, AI and no-code tools.",
-        "features": [
-          {
-            "name": "Lead Generation Automation",
-            "desc": "Find, qualify and contact decision-makers automatically with multi-tool data waterfalls"
-          },
-          {
-            "name": "Hiring Pipeline Automation",
-            "desc": "Screen applicants, send WhatsApp messages and manage shortlists without manual work"
-          },
-          {
-            "name": "Content & Social Automation",
-            "desc": "AI-generated posts with review workflows and auto-publishing across platforms"
-          },
-          {
-            "name": "Video & Document Processing",
-            "desc": "Transcribe, summarise and repurpose long-form video content automatically"
-          }
-        ],
-        "statVal": "10+",
-        "statLabel": "Hours Saved/Week"
       }
     }
   },
@@ -310,13 +310,61 @@
   },
   "results": {
     "tag": "Client Results",
-    "h2": "Real Numbers from <em>Real Campaigns</em>"
+    "h2": "Real Numbers from <em>Real Campaigns</em>",
+    "stats": [
+      {
+        "val": "20×",
+        "label": "ROAS",
+        "sub": "Curl by M · Sweden"
+      },
+      {
+        "val": "$1.23",
+        "label": "Cost per Lead",
+        "sub": "Build-A-Bear · Sweden"
+      },
+      {
+        "val": "500+",
+        "label": "Leads / 30 days",
+        "sub": "The Joint · USA"
+      },
+      {
+        "val": "90%",
+        "label": "Automated",
+        "sub": "GHL pipeline builds"
+      }
+    ]
   },
   "automation": {
     "tag": "AI Automation Impact",
     "h2": "Automating the Work <em>Inside Your Business</em>",
     "subtitle": "AI automation eliminates manual work across your entire operation. Real systems built for SMEs that saved hours weekly and eliminated costly errors.",
-    "cta": "Book a Free Consultation"
+    "cta": "Book a Free Consultation",
+    "tools": [
+      {
+        "name": "Zapier",
+        "desc": "Connect 5,000+ apps in automated workflows"
+      },
+      {
+        "name": "AppSheet",
+        "desc": "No-code mobile apps for field operations"
+      },
+      {
+        "name": "Go High Level",
+        "desc": "All-in-one CRM and marketing automation"
+      },
+      {
+        "name": "Make (Integromat)",
+        "desc": "Visual automation for complex workflows"
+      },
+      {
+        "name": "Klaviyo",
+        "desc": "AI-personalized email marketing"
+      },
+      {
+        "name": "AI Document AI",
+        "desc": "Extract and classify data from documents"
+      }
+    ]
   },
   "beforeAfter": {
     "tag": "Business Transformation",
@@ -370,8 +418,8 @@
   },
   "about": {
     "tag": "The Person Behind the Strategy",
-    "h2": "Ali Johar — Your <em>AI Growth Partner</em>",
-    "photo2Alt": "Ali Johar — About",
+    "h2": "Ali Johar, Your <em>AI Growth Partner</em>",
+    "photo2Alt": "Ali Johar, About",
     "yearsExp": "Years Experience",
     "body1": "I'm Ali Johar, an AI Marketing Automation Specialist with over 10 years of experience working with brands across the US, UK, UAE, Denmark, and Canada. My work sits at the crossroads of performance marketing and intelligent automation.",
     "body2": "I've built CRM ecosystems in Go High Level for over 1,000 clinic locations, managed more than 1,000 ad accounts across Google, Meta, and TikTok, and designed multi-channel automation that runs across email, SMS, and WhatsApp. I've led teams of over 20 specialists and have a habit of turning raw performance data into strategy that actually moves the needle.",
@@ -395,7 +443,7 @@
         "label": "Denmark"
       },
       {
-        "flag": "🇵🇰",
+        "flag": "🇨🇦",
         "label": "Canada"
       },
       {
@@ -417,7 +465,7 @@
     "h2": "Latest from the <em>Blog</em>",
     "readMore": "Read article →",
     "viewAll": "View all posts →",
-    "empty": "No posts yet — check back soon."
+    "empty": "No posts yet, check back soon."
   },
   "booking": {
     "tag": "Work With Me",
@@ -444,6 +492,7 @@
     },
     "goalDefault": "Select your primary goal",
     "goals": [
+      "Automate my business processes (Process Automation)",
       "Generate more qualified leads with AI",
       "Reduce cost per lead / acquisition",
       "Scale paid ads profitably (Google / Meta / TikTok)",
@@ -478,6 +527,7 @@
     "linksTitle": "Quick Links",
     "contactTitle": "Contact",
     "services": [
+      "Process Automation",
       "AI Paid Media",
       "Analytics & Attribution",
       "GHL Automation",
@@ -515,7 +565,9 @@
     "emailInfo": "General",
     "emailDirect": "Direct",
     "admin": "Admin",
-    "dashboard": "Dashboard"
+    "dashboard": "Dashboard",
+    "popularCasesTitle": "Popular Case Studies",
+    "popularBlogsTitle": "Popular Blogs"
   },
   "blogs": {
     "eyebrow": "✍ Writing",
@@ -534,7 +586,7 @@
       "contactLink": "Get in touch"
     },
     "footer": {
-      "tagline": "AI Marketing & Automation Specialist — Kuala Lumpur"
+      "tagline": "AI Marketing & Automation Specialist, Kuala Lumpur"
     },
     "catBlog": "Blogs",
     "badgeBlog": "Blog",
@@ -558,7 +610,9 @@
     "submitting": "Verifying…",
     "errorTooMany": "Too many attempts. Please wait and try again.",
     "errorWrong": "Incorrect password.",
-    "errorNetwork": "Network error. Please try again."
+    "errorNetwork": "Network error. Please try again.",
+    "errorServer": "Server setup problem: a required environment variable is missing.",
+    "errorUnknown": "Something went wrong. Please try again."
   },
   "admin": {
     "title": "Blog Admin",
@@ -581,7 +635,7 @@
     "cta": "Back to Home"
   },
   "langPrompt": {
-    "viewing": "Site in English — also available in {lang}",
+    "viewing": "Site in English, also available in {lang}",
     "switchToEn": "Switch to English",
     "stay": "Stay in {lang}",
     "close": "Close",
@@ -601,7 +655,7 @@
     "stackLabel": "Tech stack",
     "cases": {
       "agency-finder": {
-        "title": "Agency Finder — Lead Generation & Data Scraping",
+        "title": "Agency Finder | Lead Generation & Data Scraping",
         "problem": "Finding the right local agencies and decision-makers manually took days of research per campaign.",
         "solution": "A web portal that searches Google Places in a set radius, scans websites and finds verified decision-maker emails through a multi-tool data waterfall.",
         "workflow": [
@@ -639,7 +693,7 @@
         ]
       },
       "hiring-automation": {
-        "title": "Hiring Automation — Indeed → WhatsApp",
+        "title": "Hiring Automation | Indeed → WhatsApp",
         "problem": "Screening and replying to job applicants manually took hours per day and caused slow response times.",
         "solution": "Indeed applicants flow into a Google Sheet, triggering automatic WhatsApp messages and keyword-based auto-replies via Meta WhatsApp Cloud API.",
         "workflow": [
@@ -766,12 +820,13 @@
     "ctaButton": "Book a call",
     "ctaEmail": "Or email",
     "nextCase": "Next case study",
-    "metaTitle": "Case Studies — Ali Johar",
-    "metaDesc": "Ten real projects across paid media, automation and web — with the approach, results and tech stack for each.",
+    "metaTitle": "Case Studies | Ali Johar",
+    "metaDesc": "Ten real projects across paid media, automation and web, with the approach, results and tech stack for each.",
     "back": "← Case Studies",
     "h1": "Case studies & insights",
     "tabCaseStudies": "Case studies",
-    "tabInsights": "Insights"
+    "tabInsights": "Insights",
+    "storyHeading": "The full story"
   },
   "highlightsSection": {
     "tag": "Highlights",
@@ -793,5 +848,11 @@
       "posts": "Posts automated per month",
       "videos": "Videos transcribed"
     }
+  },
+  "langPromptEn": {
+    "viewing": "You are viewing this page in English.",
+    "preferEnglish": "Already in English.",
+    "stay": "Stay in English",
+    "close": "Close"
   }
 }

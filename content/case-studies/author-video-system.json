@@ -13,8 +13,36 @@
     "A repeatable weekly content workflow that needs minimal time from the speaker"
   ],
   "metrics": [],
-  "stack": ["Content calendar", "video editing workflow", "social platforms"],
+  "stack": [
+    "Content calendar",
+    "video editing workflow",
+    "social platforms"
+  ],
   "order": 7,
   "published": true,
-  "featured": false
+  "featured": false,
+  "story": [
+    {
+      "heading": "The situation",
+      "body": "The client had real things to say. Years of experience in personal development, strong opinions, a following that was already engaged. What was missing was not ideas but time. Creating video content consistently means scripting, recording, editing, captioning, scheduling, and posting across multiple platforms. For someone with a full schedule, that workload makes regular output impossible without a system."
+    },
+    {
+      "heading": "Why this approach",
+      "body": "The goal was to separate the one thing only he could do, which was talk on camera, from everything else. Editing, captioning, formatting for each platform, writing post copy, and scheduling are all tasks that a team can handle once a good process exists. A content calendar gives the team direction without needing the speaker involved in planning every individual post. Batch recording multiplies the output from each session."
+    },
+    {
+      "heading": "How it worked, step by step",
+      "body": "I built a content calendar that maps themes and hooks to posting dates several weeks ahead. The speaker records raw clips in focused sessions, usually longer pieces covering a topic in full. The editing team cuts those into individual short videos, each with its own hook and caption. The calendar tells them which theme a clip should match and what platform it goes to. Clips are formatted per platform, captions are written, and posts are scheduled in advance. The speaker reviews and approves in batches rather than one post at a time."
+    },
+    {
+      "heading": "What changed",
+      "body": "The output became consistent without requiring consistent daily effort from the speaker. One recording session now produces multiple weeks of content. The team operates from the calendar without needing to chase the speaker for direction on each post. The speaker's time commitment dropped to recording sessions and periodic reviews."
+    },
+    {
+      "heading": "What other businesses can learn",
+      "body": "If you are creating content and the bottleneck is always the person with the expertise, the fix is not to work faster but to separate their role from everything around it. Build the production workflow first, then fit the expert into it at the points where only they can contribute. Second, batch work reduces context switching. Recording ten clips in one session is far more efficient than recording one clip ten times across ten days. Third, a content calendar does not have to be rigid. It just needs to give the team enough direction to work ahead without waiting for instructions."
+    }
+  ],
+  "relatedCaseStudy": "agency-finder",
+  "relatedPost": "content-calendar-automation"
 }

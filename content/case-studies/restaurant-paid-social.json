@@ -13,8 +13,35 @@
     "First paid campaigns live with booking and order tracking from day one"
   ],
   "metrics": [],
-  "stack": ["Meta Ads", "booking link tracking"],
+  "stack": [
+    "Meta Ads",
+    "booking link tracking"
+  ],
   "order": 4,
   "published": true,
-  "featured": false
+  "featured": false,
+  "story": [
+    {
+      "heading": "The situation",
+      "body": "The restaurant was relying on walk-ins and word of mouth for most of its traffic. It had no paid advertising history, which meant no audience data, no benchmarks, and no existing pixel. Starting from scratch in a local market is straightforward in some ways: the audience is defined by geography. But it also means the first campaigns need to establish tracking before anything else, so that every pound spent builds learning."
+    },
+    {
+      "heading": "Why this approach",
+      "body": "Local hospitality advertising on Meta works best when the targeting is tight and the creative is simple and appetising. A restaurant does not need to build a brand story on social media. It needs to show food and make booking easy. Separating dine-in and takeaway into different campaigns matters because the customer journey is different: a table booking involves a date and time, while a takeaway order can happen immediately."
+    },
+    {
+      "heading": "How it worked, step by step",
+      "body": "I set up the Meta pixel and conversion events before the first campaign went live, so booking link clicks and order initiations were tracked from day one. The targeting used a local radius around the restaurant, with no interest layers added in the first phase. The creative strategy was food first: short video and carousel formats showing real dishes, with minimal text. Two campaign sets ran in parallel, one for dine-in with a reservation link and one for takeaway with an order link. Each had its own tracking event so performance for each objective was separate and readable."
+    },
+    {
+      "heading": "What changed",
+      "body": "The restaurant went from no paid advertising presence to live campaigns with clean tracking in place from the first day. Both objectives had their own campaigns and their own data. The team could see which format and which creative was driving the most bookings and orders without guessing."
+    },
+    {
+      "heading": "What other businesses can learn",
+      "body": "For local businesses, tight geography is usually more valuable than interest targeting. The audience is anyone near you who eats out. Keep the radius relevant and let the platform find the right people within it. Second, track the action you actually care about, not just link clicks. Setting up booking and order events before launch means you have useful data from the start rather than backfilling it later. Third, do not mix different business objectives in one campaign. Dine-in bookings and takeaway orders are different customer actions with different paths. Separate campaigns keep the data clean and let you optimise each independently."
+    }
+  ],
+  "relatedCaseStudy": "beauty-clinic-appointments",
+  "relatedPost": "restaurant-digital-marketing"
 }

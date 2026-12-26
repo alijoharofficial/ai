@@ -69,7 +69,7 @@ export const services: Service[] = [
     features: [
       { icon: '🏗️', title: 'Full GHL Build',             description: 'Pipeline setup, sub-accounts, and integrations from scratch' },
       { icon: '💬', title: 'AI Follow-up Sequences',     description: 'SMS, email, and WhatsApp automations that convert while you sleep' },
-      { icon: '📅', title: 'Appointment Automation',     description: 'Booking, reminders, no-show recovery, and rescheduling — all automatic' },
+      { icon: '📅', title: 'Appointment Automation',     description: 'Booking, reminders, no-show recovery, and rescheduling, all automatic' },
       { icon: '📊', title: 'Pipeline Reporting',         description: 'Real-time visibility into every lead and deal stage' },
     ],
     results: [
@@ -82,7 +82,7 @@ export const services: Service[] = [
     icon: '⚙️',
     title: 'Business Automation',
     subtitle: 'Zapier, AppSheet',
-    description: 'Custom no-code and low-code automation systems that eliminate repetitive manual work across operations, finance, HR, and reporting — built for SMEs without enterprise IT budgets.',
+    description: 'Custom no-code and low-code automation systems that eliminate repetitive manual work across operations, finance, HR, and reporting, built for SMEs without enterprise IT budgets.',
     features: [
       { icon: '📱', title: 'AppSheet Apps',              description: 'Custom mobile apps for field teams, inventory, inspections, and more' },
       { icon: '⚡', title: 'Zapier & Make Workflows',    description: 'Automated data flows between all your tools with zero manual steps' },
@@ -99,7 +99,7 @@ export const services: Service[] = [
     icon: '🧠',
     title: 'AI Strategy',
     subtitle: '90-day roadmap',
-    description: 'A structured 90-day AI transformation roadmap built specifically for your business — identifying the highest-impact AI opportunities, sequencing implementation, and training your team.',
+    description: 'A structured 90-day AI transformation roadmap built specifically for your business: identifying the highest-impact AI opportunities, sequencing implementation, and training your team.',
     features: [
       { icon: '🔎', title: 'AI Opportunity Audit',       description: 'Identify where AI delivers the fastest and highest ROI for your business' },
       { icon: '🗺️', title: '90-Day Implementation Plan', description: 'Prioritized roadmap with clear milestones, owners, and expected outcomes' },

@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import createMiddleware from 'next-intl/middleware'
 import { routing } from './i18n/routing'
-import { verifySessionCookie } from './lib/session'
 
 const intlMiddleware = createMiddleware(routing)
 const ADMIN_PATHS = ['/admin', '/admin/new', '/admin/edit']
@@ -13,6 +12,8 @@ const COUNTRY_MAP: Record<string, Locale> = {
   MY: 'ms', BN: 'ms',
   // Chinese
   CN: 'zh', TW: 'zh', HK: 'zh', MO: 'zh',
+  // Tamil
+  LK: 'ta',
   // Arabic
   SA: 'ar', AE: 'ar', QA: 'ar', KW: 'ar', BH: 'ar', OM: 'ar',
   JO: 'ar', LB: 'ar', SY: 'ar', IQ: 'ar', YE: 'ar', LY: 'ar',
@@ -28,32 +29,83 @@ const COUNTRY_MAP: Record<string, Locale> = {
   GA: 'fr', MG: 'fr', MR: 'fr',
 }
 
-const ACCEPT_LANG_MAP: Record<string, Locale> = {
-  ms: 'ms', zh: 'zh', ta: 'ta', ar: 'ar', es: 'es', fr: 'fr',
+function b64urlDecode(s: string): Uint8Array {
+  const b64 = s.replace(/-/g, '+').replace(/_/g, '/')
+  const pad  = (4 - (b64.length % 4)) % 4
+  const raw  = atob(b64 + '='.repeat(pad))
+  return Uint8Array.from(raw, c => c.charCodeAt(0))
+}
+
+function b64urlEncode(buf: Uint8Array): string {
+  return btoa(String.fromCharCode(...buf))
+    .replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '')
+}
+
+/** Edge-compatible HMAC-SHA256 session verify (Web Crypto). */
+async function verifySessionEdge(token: string, secret: string): Promise<boolean> {
+  if (!token || typeof token !== 'string') return false
+  const parts = token.split('.')
+  if (parts.length !== 3) return false
+  const [header, payload, sig] = parts
+
+  try {
+    const enc  = new TextEncoder()
+    const key  = await crypto.subtle.importKey(
+      'raw', enc.encode(secret),
+      { name: 'HMAC', hash: 'SHA-256' },
+      false, ['sign'],
+    )
+    const sigBuf     = await crypto.subtle.sign('HMAC', key, enc.encode(`${header}.${payload}`))
+    const expectedSig = b64urlEncode(new Uint8Array(sigBuf))
+
+    if (sig.length !== expectedSig.length) return false
+    // Constant-time compare
+    let diff = 0
+    for (let i = 0; i < sig.length; i++) diff |= sig.charCodeAt(i) ^ expectedSig.charCodeAt(i)
+    if (diff !== 0) return false
+
+    const decoded = JSON.parse(new TextDecoder().decode(b64urlDecode(payload)))
+    if (!decoded.exp || Math.floor(Date.now() / 1000) > decoded.exp) return false
+    if (decoded.sub !== 'admin') return false
+    return true
+  } catch {
+    return false
+  }
 }
 
 function isBot(ua: string): boolean {
   return /bot|crawler|spider|crawling|googlebot|bingbot|slurp|duckduck|facebot|ia_archiver/i.test(ua)
 }
 
-function localeFromAcceptLanguage(header: string | null): Locale | null {
-  if (!header) return null
-  const langs = header.split(',').map(l => l.split(';')[0].trim().toLowerCase().split('-')[0])
-  for (const lang of langs) {
-    if (ACCEPT_LANG_MAP[lang]) return ACCEPT_LANG_MAP[lang]
-  }
-  return null
+/** Read the country code from Cloudflare first, then Vercel. */
+function getCountry(req: NextRequest): string {
+  const cf = (req.headers.get('cf-ipcountry') ?? '').toUpperCase()
+  if (cf && cf !== 'XX' && cf !== 'T1') return cf
+  const vercel = (req.headers.get('x-vercel-ip-country') ?? '').toUpperCase()
+  if (vercel && vercel !== 'XX' && vercel !== 'T1') return vercel
+  return ''
+}
+
+/** Is this a public page that should get language detection? */
+function shouldDetect(pathname: string): boolean {
+  if (pathname.startsWith('/admin')) return false
+  if (pathname.startsWith('/login')) return false
+  if (pathname.startsWith('/api/')) return false
+  if (pathname.match(/\.(ico|png|svg|jpg|jpeg|webp|avif|css|js|json|txt|xml|woff2?)$/)) return false
+  // Already prefixed — intlMiddleware handles these
+  if (pathname.match(/^\/(ms|zh|ta|ar|es|fr)(\/|$)/)) return false
+  return true
 }
 
 export async function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl
 
-  // Admin guard
+  // ── Admin guard ──────────────────────────────────────────────────────────
   if (ADMIN_PATHS.some(p => pathname === p || pathname.startsWith(p + '/'))) {
     const sessionSecret = process.env.SESSION_SECRET
     if (!sessionSecret) return NextResponse.redirect(new URL('/login', req.url))
     const cookie = req.cookies.get('aj_session')?.value
-    const valid = cookie ? verifySessionCookie(cookie, sessionSecret) : false
+    const valid  = cookie ? await verifySessionEdge(cookie, sessionSecret) : false
     if (!valid) {
       const loginUrl = new URL('/login', req.url)
       loginUrl.searchParams.set('from', pathname)
@@ -62,42 +114,31 @@ export async function middleware(req: NextRequest) {
     return NextResponse.next()
   }
 
-  // Only apply IP detection to root "/" (en default path)
-  // Already-prefixed paths (/ms, /zh, etc.) are handled by intlMiddleware
-  const isRootEn = pathname === '/'
-
-  if (isRootEn) {
+  // ── Language detection on un-prefixed public pages ───────────────────────
+  if (shouldDetect(pathname)) {
     const ua = req.headers.get('user-agent') ?? ''
-    // Never redirect bots
-    if (isBot(ua)) return intlMiddleware(req)
-
-    // 1. Cookie takes precedence (user already chose)
-    const cookieLang = req.cookies.get('NEXT_LOCALE')?.value as Locale | undefined
-    if (cookieLang && routing.locales.includes(cookieLang as Locale) && cookieLang !== 'en') {
-      const res = NextResponse.redirect(new URL(`/${cookieLang}`, req.url))
-      res.headers.set('Cache-Control', 'private, no-store')
-      res.headers.set('Vary', 'Cookie, x-vercel-ip-country')
-      return res
-    }
-
-    // 2. IP country
-    const country = (req.headers.get('x-vercel-ip-country') ?? '').toUpperCase()
-    const ipLocale = COUNTRY_MAP[country]
-    if (ipLocale && ipLocale !== 'en') {
-      const res = NextResponse.redirect(new URL(`/${ipLocale}`, req.url))
-      res.headers.set('Cache-Control', 'private, no-store')
-      res.headers.set('Vary', 'Cookie, x-vercel-ip-country')
-      return res
-    }
-
-    // 3. Accept-Language fallback
-    const acceptLang = req.headers.get('accept-language')
-    const browserLocale = localeFromAcceptLanguage(acceptLang)
-    if (browserLocale && browserLocale !== 'en') {
-      const res = NextResponse.redirect(new URL(`/${browserLocale}`, req.url))
-      res.headers.set('Cache-Control', 'private, no-store')
-      res.headers.set('Vary', 'Cookie, x-vercel-ip-country')
-      return res
+    if (!isBot(ua)) {
+      // 1. Visitor's saved language choice takes absolute precedence (including English)
+      const chosenLang = req.cookies.get('aj_lang_choice')?.value as Locale | undefined
+      if (chosenLang && routing.locales.includes(chosenLang as Locale)) {
+        if (chosenLang !== 'en') {
+          const dest = new URL(`/${chosenLang}${pathname === '/' ? '' : pathname}${req.nextUrl.search}`, req.url)
+          const res  = NextResponse.redirect(dest, { status: 307 })
+          res.headers.set('Cache-Control', 'private, no-store')
+          return res
+        }
+        // chosen English — fall through to intlMiddleware (serve English)
+      } else {
+        // 2. IP country
+        const country  = getCountry(req)
+        const ipLocale = COUNTRY_MAP[country]
+        if (ipLocale) {
+          const dest = new URL(`/${ipLocale}${pathname === '/' ? '' : pathname}${req.nextUrl.search}`, req.url)
+          const res  = NextResponse.redirect(dest, { status: 307 })
+          res.headers.set('Cache-Control', 'private, no-store')
+          return res
+        }
+      }
     }
   }
 

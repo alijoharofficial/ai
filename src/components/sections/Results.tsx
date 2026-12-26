@@ -1,14 +1,8 @@
 import { getTranslations } from 'next-intl/server'
 
-const RESULTS = [
-  { val: '20×', label: 'ROAS', sub: 'Curl by M · Sweden' },
-  { val: '$1.23', label: 'Cost per Lead', sub: 'Build-A-Bear · Sweden' },
-  { val: '500+', label: 'Leads / 30 days', sub: 'The Joint · USA' },
-  { val: '90%', label: 'Automated', sub: 'GHL pipeline builds' },
-]
-
 export default async function Results() {
-  const t = await getTranslations('results')
+  const t     = await getTranslations('results')
+  const stats = t.raw('stats') as Array<{ val: string; label: string; sub: string }>
 
   return (
     <section id="results" className="py-24">
@@ -21,7 +15,7 @@ export default async function Results() {
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
-          {RESULTS.map((s, i) => (
+          {stats.map((s, i) => (
             <div
               key={s.label}
               className="card-lift bg-[var(--card-bg)] border border-[var(--card-border)] rounded-2xl p-7 text-center"

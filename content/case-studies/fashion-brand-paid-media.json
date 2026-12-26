@@ -13,8 +13,37 @@
     "A ready-to-run, two-platform media plan with test and scale rules"
   ],
   "metrics": [],
-  "stack": ["Meta Ads", "YouTube Ads", "audience research", "media plan"],
+  "stack": [
+    "Meta Ads",
+    "YouTube Ads",
+    "audience research",
+    "media plan"
+  ],
   "order": 5,
   "published": true,
-  "featured": false
+  "featured": false,
+  "story": [
+    {
+      "heading": "The situation",
+      "body": "The brand was doing well on organic social but had no paid media history. That meant no data on which audiences convert, no benchmarks for cost per acquisition, and no experience running ads at scale. Starting paid media without a plan risks burning through budget on the wrong platforms or the wrong audiences before learning anything useful."
+    },
+    {
+      "heading": "Why this approach",
+      "body": "Fashion e-commerce typically needs both discovery and intent. YouTube is strong at introducing a brand to new audiences through video. Meta is strong at converting people who have already seen the brand into buyers. Using them together, with YouTube at the top of the funnel and Meta at the bottom, means you are not asking cold audiences to buy immediately and you are not wasting Meta budget on people who have never heard of the brand."
+    },
+    {
+      "heading": "How it worked, step by step",
+      "body": "I built out the full media plan before any money was spent. For Meta, that meant defining the audience layers: interest-based cold, lookalikes, and retargeting. For each layer I specified the creative angle, the offer, and the expected role in the funnel. For YouTube, I defined the brand story angles for awareness video and the targeting logic. The plan included a budget split between the two platforms, a test order so the most important questions were answered first, and clear checkpoints for when and how to scale. The whole plan was documented so the team could execute it without ambiguity."
+    },
+    {
+      "heading": "What changed",
+      "body": "The brand had a clear, ready-to-run plan for two platforms with test and scale rules built in. Instead of launching by guessing, they had a structure for the first phase of paid media that told them what to run, in what order, and what to do with the results."
+    },
+    {
+      "heading": "What other businesses can learn",
+      "body": "Starting paid media without a plan usually means spending the first few months learning lessons you could have mapped out in advance. A media plan forces you to think through audiences, creative, and budget before you spend anything. Second, different platforms serve different roles. Trying to make one platform do everything often means it does nothing well. Third, define your scale checkpoints before you launch, not after. Deciding when to increase budget based on data is easier when you have already decided what good looks like."
+    }
+  ],
+  "relatedCaseStudy": "fitness-product-meta-google",
+  "relatedPost": "google-ads-vs-meta-ads-small-business"
 }

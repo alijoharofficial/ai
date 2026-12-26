@@ -14,8 +14,36 @@
     "A weekly decision rhythm for the whole team"
   ],
   "metrics": [],
-  "stack": ["Meta Ads", "landing pages", "weekly reporting"],
+  "stack": [
+    "Meta Ads",
+    "landing pages",
+    "weekly reporting"
+  ],
   "order": 3,
   "published": true,
-  "featured": false
+  "featured": false,
+  "story": [
+    {
+      "heading": "The situation",
+      "body": "The clinic offered several different services, and the ad account reflected that in a disorganised way. Multiple campaigns were running for overlapping services, targeting similar audiences, and bidding against each other. When your own campaigns compete for the same people, your costs go up and your data gets noisy. It becomes hard to see which service is profitable and which is not."
+    },
+    {
+      "heading": "Why this approach",
+      "body": "The fix was structural before it was anything else. Clean structure means clean data. If campaigns are separated by service and there is no overlap in targeting, you can read performance at the service level and make decisions about where to invest. I also needed to fit into a delivery team that included a project manager, developer, designer, and content writer, so the approach had to be clear enough for everyone to follow and report against."
+    },
+    {
+      "heading": "How it worked, step by step",
+      "body": "I audited the existing account and mapped every campaign against the service it was meant to promote. Where there was overlap, I consolidated. Each service category got its own campaign structure with audiences that did not overlap with other services. For seasonal services, I added a scheduling layer so campaigns for high-demand periods would be ready in advance rather than built at the last minute. Weekly reporting was set up with four fixed columns: spend, leads, cost per lead, and next actions. That format meant every weekly meeting had the same structure and the team knew what decisions needed to be made."
+    },
+    {
+      "heading": "What changed",
+      "body": "The account became something the whole team could read and act on. No two campaigns were competing for the same audience. Each service had its own data. The weekly report gave everyone a shared view of performance without anyone needing to dig into the ad platform to find out what was happening."
+    },
+    {
+      "heading": "What other businesses can learn",
+      "body": "If your ad account has campaigns for multiple services or products, check for audience overlap first. Self-competition is a common and silent budget drain. Second, reporting should drive decisions, not just record history. A report with a fixed 'next actions' column forces the meeting towards what to do rather than just reviewing what happened. Third, when working in a delivery team, the more standardised the process, the less coordination overhead. Everyone knowing the format in advance saves time every week."
+    }
+  ],
+  "relatedCaseStudy": "beauty-clinic-appointments",
+  "relatedPost": "stop-wasting-budget-on-wrong-audiences"
 }

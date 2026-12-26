@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
+import { buildAlternates } from '@/lib/hreflang'
 import Navbar          from '@/components/nav/Navbar'
 import Hero            from '@/components/sections/Hero'
 import Marquee         from '@/components/sections/Marquee'
@@ -24,6 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title:       t('home.title'),
     description: t('home.description'),
+    ...buildAlternates('/'),
   }
 }
 

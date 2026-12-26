@@ -3,6 +3,7 @@ import { getMessages } from 'next-intl/server'
 import { notFound } from 'next/navigation'
 import { routing } from '@/i18n/routing'
 import HtmlLocale from '@/components/ui/HtmlLocale'
+import LanguagePrompt from '@/components/ui/LanguagePrompt'
 import type { Metadata } from 'next'
 
 type Props = {
@@ -15,20 +16,12 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  return {
-    alternates: {
-      languages: {
-        'x-default': 'https://alijohar.work',
-        en: 'https://alijohar.work',
-        ms: 'https://alijohar.work/ms',
-        zh: 'https://alijohar.work/zh',
-        ta: 'https://alijohar.work/ta',
-        ar: 'https://alijohar.work/ar',
-        es: 'https://alijohar.work/es',
-        fr: 'https://alijohar.work/fr',
-      },
-    },
-  }
+  // Hreflang alternates are set per-page (home, case study, blog post) with their own paths.
+  // The layout only sets the canonical for the locale root to avoid duplicate root alternates.
+  const { locale } = await params
+  const base = 'https://alijohar.work'
+  const href = locale === 'en' ? base : `${base}/${locale}`
+  return { alternates: { canonical: href } }
 }
 
 export default async function LocaleLayout({ children, params }: Props) {
@@ -78,6 +71,7 @@ export default async function LocaleLayout({ children, params }: Props) {
       )}
       <div id="locale-root" lang={locale} dir={isRtl ? 'rtl' : 'ltr'} style={{ display: 'contents' }}>
         {children}
+        {locale !== 'en' && <LanguagePrompt />}
       </div>
     </NextIntlClientProvider>
   )
