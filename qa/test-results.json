@@ -4,6 +4,8 @@
       "/opt/node22/bin/node",
       "/home/user/ai/node_modules/.bin/playwright",
       "test",
+      "tests/e2e/ui-changes.spec.ts",
+      "--project=chromium",
       "--trace",
       "off"
     ],
@@ -114,1141 +116,348 @@
   },
   "suites": [
     {
-      "title": "qa-audit.spec.ts",
-      "file": "qa-audit.spec.ts",
+      "title": "ui-changes.spec.ts",
+      "file": "ui-changes.spec.ts",
       "column": 0,
       "line": 0,
-      "specs": [
+      "specs": [],
+      "suites": [
         {
-          "title": "A1 – tab bar does not overlap the header",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "Carousel — 1440px desktop",
+          "file": "ui-changes.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "all project cards in one row (same top position)",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1169,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:12.789Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": []
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2613,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T07:19:00.093Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "2f89aba8930e4b3d3860-0156a3ba69aefe63d9cc",
+              "file": "ui-changes.spec.ts",
+              "line": 8,
+              "column": 3
+            },
+            {
+              "title": "next arrow moves the carousel",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2980,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T07:19:02.890Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2f89aba8930e4b3d3860-d9476d739840cdd8b5be",
+              "file": "ui-changes.spec.ts",
+              "line": 29,
+              "column": 3
             }
-          ],
-          "id": "cd92235559c60de271e7-fe666a5f43ae36335651",
-          "file": "qa-audit.spec.ts",
-          "line": 32,
-          "column": 1
+          ]
         },
         {
-          "title": "A2 – no horizontal scroll at 1440px",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "Carousel — 390px mobile",
+          "file": "ui-changes.spec.ts",
+          "line": 49,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "no horizontal page scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1738,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:14.151Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": []
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1679,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T07:19:05.876Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "2f89aba8930e4b3d3860-1ee04778ed39e9af10f1",
+              "file": "ui-changes.spec.ts",
+              "line": 52,
+              "column": 3
             }
-          ],
-          "id": "cd92235559c60de271e7-5816d2215663f05cad17",
-          "file": "qa-audit.spec.ts",
-          "line": 58,
-          "column": 3
+          ]
         },
         {
-          "title": "A2 – no horizontal scroll at 1280px",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "Footer columns — desktop 1440px",
+          "file": "ui-changes.spec.ts",
+          "line": 60,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "Popular Blogs hidden, Popular Case Studies visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 2117,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:15.896Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": []
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2177,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T07:19:07.562Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "2f89aba8930e4b3d3860-ff4c8debf2906832ecd8",
+              "file": "ui-changes.spec.ts",
+              "line": 63,
+              "column": 3
             }
-          ],
-          "id": "cd92235559c60de271e7-28c1e17968fac6f411b9",
-          "file": "qa-audit.spec.ts",
-          "line": 58,
-          "column": 3
+          ]
         },
         {
-          "title": "A2 – no horizontal scroll at 1024px",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "Footer columns — 390px mobile",
+          "file": "ui-changes.spec.ts",
+          "line": 80,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "both Popular Case Studies and Popular Blogs visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 2144,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:18.018Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": []
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2326,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T07:19:09.748Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "2f89aba8930e4b3d3860-d31a2d612d4f1743eb88",
+              "file": "ui-changes.spec.ts",
+              "line": 83,
+              "column": 3
             }
-          ],
-          "id": "cd92235559c60de271e7-657bfb9f963489421272",
-          "file": "qa-audit.spec.ts",
-          "line": 58,
-          "column": 3
+          ]
         },
         {
-          "title": "A2 – no horizontal scroll at 768px",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "Footer columns — 768px tablet",
+          "file": "ui-changes.spec.ts",
+          "line": 98,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "both Popular Case Studies and Popular Blogs visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 2113,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:20.168Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": []
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2067,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T07:19:12.082Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "2f89aba8930e4b3d3860-c61f5cda44ea652b662e",
+              "file": "ui-changes.spec.ts",
+              "line": 101,
+              "column": 3
             }
-          ],
-          "id": "cd92235559c60de271e7-bebe88efe08f5d0db188",
-          "file": "qa-audit.spec.ts",
-          "line": 58,
-          "column": 3
+          ]
         },
         {
-          "title": "A2 – no horizontal scroll at 390px",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "Section backgrounds — light mode",
+          "file": "ui-changes.spec.ts",
+          "line": 116,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "About, Booking and footer have three distinct backgrounds",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 2019,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:22.286Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": []
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1801,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T07:19:14.153Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "2f89aba8930e4b3d3860-43dd2edeb71fca21eaf3",
+              "file": "ui-changes.spec.ts",
+              "line": 119,
+              "column": 3
             }
-          ],
-          "id": "cd92235559c60de271e7-9fb30e73eaa7882f15d6",
-          "file": "qa-audit.spec.ts",
-          "line": 58,
-          "column": 3
+          ]
         },
         {
-          "title": "A3 – Results nav link targets home#results, not /case-studies#results",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "Section backgrounds — dark mode",
+          "file": "ui-changes.spec.ts",
+          "line": 145,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "About, Booking and footer have three distinct backgrounds in dark mode",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1133,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:24.310Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": []
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2138,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T07:19:15.961Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "2f89aba8930e4b3d3860-79546a6b8851aa8de6b4",
+              "file": "ui-changes.spec.ts",
+              "line": 148,
+              "column": 3
             }
-          ],
-          "id": "cd92235559c60de271e7-67323d4a40d2a310bba5",
-          "file": "qa-audit.spec.ts",
-          "line": 72,
-          "column": 1
-        },
-        {
-          "title": "A4 – /case-studies opens Case studies tab by default",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1146,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:25.447Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-7d0c06656f9eb6bff68f",
-          "file": "qa-audit.spec.ts",
-          "line": 87,
-          "column": 1
-        },
-        {
-          "title": "A4 – /case-studies#insights opens Insights tab",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1125,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:26.597Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-f78d19d91e4e964e28b6",
-          "file": "qa-audit.spec.ts",
-          "line": 97,
-          "column": 1
-        },
-        {
-          "title": "A4 – unknown hash falls back to Case studies tab",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1143,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:27.726Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-3da4c3bab3d15829989a",
-          "file": "qa-audit.spec.ts",
-          "line": 106,
-          "column": 1
-        },
-        {
-          "title": "A5 – case-studies page has H1 containing \"insights\"",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1141,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:28.875Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-79be5a1e272bf0b2a7b1",
-          "file": "qa-audit.spec.ts",
-          "line": 117,
-          "column": 1
-        },
-        {
-          "title": "A6 – insight card titles are sentence case",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1476,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:30.019Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-cb721192154e79de7e77",
-          "file": "qa-audit.spec.ts",
-          "line": 129,
-          "column": 1
-        },
-        {
-          "title": "A6 – blog badge shows \"Blog\" not \"Blogs\", article badge shows \"Article\" not \"Articles\"",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1551,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:31.498Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-9f615608f280de2b938f",
-          "file": "qa-audit.spec.ts",
-          "line": 162,
-          "column": 1
-        },
-        {
-          "title": "A7 – all published posts have minimum word count",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 128,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:33.053Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-5fad6abface2dda5502b",
-          "file": "qa-audit.spec.ts",
-          "line": 179,
-          "column": 1
-        },
-        {
-          "title": "A7 – insight post page renders real content (prose body)",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1129,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:33.187Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-1b188ec0cd3873575e57",
-          "file": "qa-audit.spec.ts",
-          "line": 199,
-          "column": 1
-        },
-        {
-          "title": "A8 – \"aesthetics clinic\" does not appear in any page title or card",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1489,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:34.318Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-43c70a52f8e4a67cb8c6",
-          "file": "qa-audit.spec.ts",
-          "line": 211,
-          "column": 1
-        },
-        {
-          "title": "B1 – headings use Inter, not Fraunces",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1171,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:35.811Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-052e0f7c65d1e6dec43c",
-          "file": "qa-audit.spec.ts",
-          "line": 224,
-          "column": 1
-        },
-        {
-          "title": "B3 – Highlights section not present on home page",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1229,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:36.985Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-9b33517db2f6e19d00ff",
-          "file": "qa-audit.spec.ts",
-          "line": 239,
-          "column": 1
-        },
-        {
-          "title": "B9 – No \"Example\" labels visible on home page",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1173,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:38.221Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-243936908a4b513348c2",
-          "file": "qa-audit.spec.ts",
-          "line": 252,
-          "column": 1
-        },
-        {
-          "title": "B11 – /blogs redirects to /case-studies",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 255,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:39.399Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-bcc9a3b0a9d27e7e25db",
-          "file": "qa-audit.spec.ts",
-          "line": 263,
-          "column": 1
-        },
-        {
-          "title": "B11 – /blog redirects to /case-studies",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 271,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:39.657Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-d481ee059c8d4a334aa7",
-          "file": "qa-audit.spec.ts",
-          "line": 269,
-          "column": 1
-        },
-        {
-          "title": "B12 – footer contains Admin link pointing to /login",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1198,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:39.934Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-d8615731b19f89c41aab",
-          "file": "qa-audit.spec.ts",
-          "line": 276,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – home 1440px light",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1394,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:41.135Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-fc5261002dc986135ae1",
-          "file": "qa-audit.spec.ts",
-          "line": 290,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – home 390px light",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1174,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:42.533Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-c343d30ca387f5bcd813",
-          "file": "qa-audit.spec.ts",
-          "line": 297,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – case-studies 1440px light",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1364,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:43.712Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-384b011760201dd19ad6",
-          "file": "qa-audit.spec.ts",
-          "line": 304,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – case-studies insights tab 1440px",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1930,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:45.080Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-08acedc07e94f12a8180",
-          "file": "qa-audit.spec.ts",
-          "line": 311,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – case-studies 390px light",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1235,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:47.015Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-3ba60b163fc3199ef7ab",
-          "file": "qa-audit.spec.ts",
-          "line": 319,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – insight blog post 1440px",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1448,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:48.254Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-93436b1d53573163f497",
-          "file": "qa-audit.spec.ts",
-          "line": 326,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – insight blog post 390px",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1296,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:49.709Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-a176796506ca109e7668",
-          "file": "qa-audit.spec.ts",
-          "line": 333,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – insight article 1440px",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1589,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:51.010Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-a6ca9a2efce3e49f24bb",
-          "file": "qa-audit.spec.ts",
-          "line": 340,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – case study detail 1440px",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1297,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:52.602Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-5a89fe66020b1bf11ee2",
-          "file": "qa-audit.spec.ts",
-          "line": 347,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – ar home 1440px RTL",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1794,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:53.904Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-8f7c72e50e7e2078fd0a",
-          "file": "qa-audit.spec.ts",
-          "line": 354,
-          "column": 1
-        },
-        {
-          "title": "SCREENSHOT – admin login 1440px",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 896,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-24T19:41:55.701Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "cd92235559c60de271e7-3749b71a147c93e7e0ae",
-          "file": "qa-audit.spec.ts",
-          "line": 361,
-          "column": 1
+          ]
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-24T19:41:12.054Z",
-    "duration": 44643.208999999995,
-    "expected": 33,
+    "startTime": "2026-12-26T07:18:59.507Z",
+    "duration": 18658.588,
+    "expected": 8,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
