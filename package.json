@@ -18,10 +18,13 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
+    "@vercel/blob": "^3.0.1",
+    "@vercel/kv": "^3.0.0",
     "next": "15.5.31",
     "next-intl": "3.26.3",
     "react": "19.0.0",
-    "react-dom": "19.0.0"
+    "react-dom": "19.0.0",
+    "resend": "^6.51.2"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",

@@ -479,9 +479,13 @@
       "name": "Full Name *",
       "email": "Email Address *",
       "company": "Company / Business *",
-      "phone": "Phone (optional)",
+      "phone": "Phone Number",
       "goal": "Primary Goal *",
-      "message": "Anything else I should know?"
+      "message": "Anything else I should know?",
+      "website": "Website (optional)",
+      "service": "Service Interest *",
+      "budget": "Budget Range",
+      "preferredContact": "Preferred Contact Method"
     },
     "placeholders": {
       "name": "Your full name",
@@ -519,7 +523,24 @@
       "Free · No commitment",
       "30 min video call",
       "Real strategy, not a sales pitch"
-    ]
+    ],
+    "serviceDefault": "What do you need help with?",
+    "budgetDefault": "Select budget range",
+    "budgets": [
+      "Under RM 2,000/mo",
+      "RM 2,000 - RM 5,000/mo",
+      "RM 5,000 - RM 10,000/mo",
+      "RM 10,000 - RM 20,000/mo",
+      "Over RM 20,000/mo",
+      "Not sure yet"
+    ],
+    "contactOptions": {
+      "email": "Email",
+      "phone": "Phone",
+      "whatsapp": "WhatsApp"
+    },
+    "backStep": "Back",
+    "errorPhone": "Please add a phone number for your preferred contact method."
   },
   "footer": {
     "tagline": "AI Marketing & Automation for SMEs. Precision paid media, CRM automation & AI systems that drive measurable growth.",
@@ -835,7 +856,11 @@
   "selectedWork": {
     "tag": "Selected Work",
     "h2": "Projects that <em>delivered</em>",
-    "viewAll": "View all case studies"
+    "viewAll": "View all case studies",
+    "readCase": "Read case study",
+    "tabCases": "Case studies",
+    "tabInsights": "Insights",
+    "viewAllInsights": "View all insights"
   },
   "achievements": {
     "tag": "By the Numbers",

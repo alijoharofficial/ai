@@ -479,9 +479,13 @@
       "name": "Nom Complet *",
       "email": "Adresse Email *",
       "company": "Entreprise / Commerce *",
-      "phone": "Téléphone (optionnel)",
+      "phone": "Numéro de téléphone",
       "goal": "Objectif Principal *",
-      "message": "Y a-t-il autre chose que je devrais savoir ?"
+      "message": "Y a-t-il autre chose que je devrais savoir ?",
+      "website": "Site web (optionnel)",
+      "service": "Intérêt pour le service *",
+      "budget": "Fourchette de budget",
+      "preferredContact": "Méthode de contact préférée"
     },
     "placeholders": {
       "name": "Votre nom complet",
@@ -519,7 +523,24 @@
       "Gratuit · Sans engagement",
       "Appel vidéo de 30 min",
       "Vraie stratégie, pas un pitch de vente"
-    ]
+    ],
+    "serviceDefault": "De quoi avez-vous besoin d'aide?",
+    "budgetDefault": "Sélectionner une fourchette de budget",
+    "budgets": [
+      "Moins de RM 2 000/mois",
+      "RM 2 000 - RM 5 000/mois",
+      "RM 5 000 - RM 10 000/mois",
+      "RM 10 000 - RM 20 000/mois",
+      "Plus de RM 20 000/mois",
+      "Pas encore sûr"
+    ],
+    "contactOptions": {
+      "email": "Email",
+      "phone": "Téléphone",
+      "whatsapp": "WhatsApp"
+    },
+    "backStep": "Retour",
+    "errorPhone": "Veuillez ajouter un numéro de téléphone pour votre méthode de contact préférée."
   },
   "footer": {
     "tagline": "Marketing IA et Automatisation pour PME. Publicité payante de précision, automatisation CRM et systèmes IA qui génèrent une croissance mesurable.",
@@ -817,7 +838,11 @@
   "selectedWork": {
     "tag": "Travaux Sélectionnés",
     "h2": "Projets qui ont <em>livré</em>",
-    "viewAll": "Voir toutes les études de cas"
+    "viewAll": "Voir toutes les études de cas",
+    "readCase": "Lire l'étude de cas",
+    "tabCases": "Études de cas",
+    "tabInsights": "Perspectives",
+    "viewAllInsights": "Voir toutes les perspectives"
   },
   "achievements": {
     "tag": "En Chiffres",

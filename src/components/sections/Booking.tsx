@@ -3,32 +3,38 @@
 import { useState, useEffect, useRef } from 'react'
 import { useTranslations } from 'next-intl'
 
-const W3F_KEY = 'd3f1e51d-df9e-4937-b5bf-2e99a111f6ec'
 const CALENDLY_URL =
   'https://calendly.com/alijohar36/30min?hide_landing_page_details=1&hide_gdpr_banner=1&background_color=09090b&text_color=fafafa&primary_color=2563eb'
 
 interface FormData {
-  fn: string; em: string; co: string; ph: string; gl: string; msg: string
-}
-
-async function sendW3F(subject: string, fields: Record<string, string>) {
-  const form = new FormData()
-  form.append('access_key', W3F_KEY)
-  form.append('subject', subject)
-  for (const [k, v] of Object.entries(fields)) form.append(k, v)
-  await fetch('https://api.web3forms.com/submit', { method: 'POST', body: form })
+  name: string
+  email: string
+  company: string
+  website: string
+  service: string
+  budget: string
+  preferredContact: string
+  phone: string
+  message: string
+  _hp: string   // honeypot
 }
 
 export default function Booking() {
   const t       = useTranslations('booking')
   const goals   = t.raw('goals')   as string[]
+  const budgets = t.raw('budgets') as string[]
   const bullets = t.raw('bullets') as string[]
 
   const [step, setStep]   = useState<1 | 2 | 3>(1)
-  const [form, setForm]   = useState<FormData>({ fn: '', em: '', co: '', ph: '', gl: '', msg: '' })
-  const [error, setError] = useState('')
-  const [busy, setBusy]   = useState(false)
-  const dataRef = useRef<FormData>(form)
+  const [form, setForm]   = useState<FormData>({
+    name: '', email: '', company: '', website: '',
+    service: '', budget: '', preferredContact: 'email',
+    phone: '', message: '', _hp: '',
+  })
+  const [error, setError]     = useState('')
+  const [busy, setBusy]       = useState(false)
+  const startTimeRef          = useRef<number>(Date.now())
+  const dataRef               = useRef<FormData>(form)
 
   function update(field: keyof FormData, val: string) {
     setForm(prev => { const next = { ...prev, [field]: val }; dataRef.current = next; return next })
@@ -36,17 +42,24 @@ export default function Booking() {
 
   async function onNext(e: React.FormEvent) {
     e.preventDefault()
-    if (!form.fn || !form.em || !form.co || !form.gl) {
+    if (!form.name || !form.email || !form.company || !form.service || !form.preferredContact) {
       setError(t('errorRequired'))
+      return
+    }
+    if ((form.preferredContact === 'phone' || form.preferredContact === 'whatsapp') && !form.phone) {
+      setError(t('errorPhone'))
       return
     }
     setError('')
     setBusy(true)
     try {
-      await sendW3F(`New Lead - Picking Time: ${form.fn} (${form.co})`, {
-        Name: form.fn, Email: form.em, Company: form.co,
-        Phone: form.ph, Goal: form.gl, 'Business Details': form.msg,
-        Status: 'Viewing time slots',
+      await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          ...form,
+          _t: Date.now() - startTimeRef.current,
+        }),
       })
     } catch { /* non-blocking */ }
     setBusy(false)
@@ -56,12 +69,6 @@ export default function Booking() {
   useEffect(() => {
     function onMessage(e: MessageEvent) {
       if (typeof e.data === 'string' && e.data.includes('event_scheduled')) {
-        const d = dataRef.current
-        sendW3F(`BOOKED ✅ - ${d.fn} (${d.co})`, {
-          Name: d.fn, Email: d.em, Company: d.co,
-          Phone: d.ph, Goal: d.gl, 'Business Details': d.msg,
-          Status: 'BOOKED ✅',
-        }).catch(() => {})
         setStep(3)
       }
     }
@@ -82,7 +89,6 @@ export default function Booking() {
             </div>
             <h2 className="font-serif mb-4" dangerouslySetInnerHTML={{ __html: t.raw('h2') }} />
             <p className="text-[var(--text-muted)] mb-8">{t('subtitle')}</p>
-
             <ul className="space-y-3 mb-8">
               {bullets.map(b => (
                 <li key={b} className="flex items-start gap-3 text-sm text-[var(--text-muted)]">
@@ -103,37 +109,91 @@ export default function Booking() {
                 <h3 className="font-bold font-serif text-[var(--text)] mb-2">{t('step1Title')}</h3>
                 {error && <p className="text-sm text-red-500">{error}</p>}
 
-                <div>
-                  <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.name')}</label>
-                  <input type="text" value={form.fn} onChange={e => update('fn', e.target.value)} placeholder={t('placeholders.name')} required className={inputCls} />
+                {/* Honeypot — must be hidden from real users */}
+                <input
+                  type="text"
+                  name="website_url"
+                  value={form._hp}
+                  onChange={e => update('_hp', e.target.value)}
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  style={{ position: 'absolute', left: '-9999px', opacity: 0, height: 0 }}
+                />
+
+                <div className="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.name')}</label>
+                    <input type="text" value={form.name} onChange={e => update('name', e.target.value)} placeholder={t('placeholders.name')} required className={inputCls} />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.email')}</label>
+                    <input type="email" value={form.email} onChange={e => update('email', e.target.value)} placeholder={t('placeholders.email')} required className={inputCls} />
+                  </div>
                 </div>
-                <div>
-                  <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.email')}</label>
-                  <input type="email" value={form.em} onChange={e => update('em', e.target.value)} placeholder={t('placeholders.email')} required className={inputCls} />
+
+                <div className="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.company')}</label>
+                    <input type="text" value={form.company} onChange={e => update('company', e.target.value)} placeholder={t('placeholders.company')} required className={inputCls} />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.website')}</label>
+                    <input type="url" value={form.website} onChange={e => update('website', e.target.value)} placeholder="https://yoursite.com" className={inputCls} />
+                  </div>
                 </div>
+
                 <div>
-                  <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.company')}</label>
-                  <input type="text" value={form.co} onChange={e => update('co', e.target.value)} placeholder={t('placeholders.company')} required className={inputCls} />
-                </div>
-                <div>
-                  <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.phone')}</label>
-                  <input type="tel" value={form.ph} onChange={e => update('ph', e.target.value)} placeholder={t('placeholders.phone')} className={inputCls} />
-                </div>
-                <div>
-                  <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.goal')}</label>
-                  <select value={form.gl} onChange={e => update('gl', e.target.value)} required className={inputCls}>
-                    <option value="">{t('goalDefault')}</option>
+                  <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.service')}</label>
+                  <select value={form.service} onChange={e => update('service', e.target.value)} required className={inputCls}>
+                    <option value="">{t('serviceDefault')}</option>
                     {goals.map(g => <option key={g} value={g}>{g}</option>)}
                   </select>
                 </div>
+
+                <div>
+                  <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.budget')}</label>
+                  <select value={form.budget} onChange={e => update('budget', e.target.value)} className={inputCls}>
+                    <option value="">{t('budgetDefault')}</option>
+                    {budgets.map(b => <option key={b} value={b}>{b}</option>)}
+                  </select>
+                </div>
+
+                <div>
+                  <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.preferredContact')}</label>
+                  <div className="flex gap-3">
+                    {(['email','phone','whatsapp'] as const).map(opt => (
+                      <label key={opt} className="flex items-center gap-1.5 cursor-pointer text-sm text-[var(--text-muted)]">
+                        <input
+                          type="radio"
+                          name="preferredContact"
+                          value={opt}
+                          checked={form.preferredContact === opt}
+                          onChange={() => update('preferredContact', opt)}
+                          className="accent-[var(--accent)]"
+                        />
+                        {t(`contactOptions.${opt}`)}
+                      </label>
+                    ))}
+                  </div>
+                </div>
+
+                {(form.preferredContact === 'phone' || form.preferredContact === 'whatsapp') && (
+                  <div>
+                    <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.phone')}</label>
+                    <input type="tel" value={form.phone} onChange={e => update('phone', e.target.value)} placeholder={t('placeholders.phone')} className={inputCls} />
+                  </div>
+                )}
+
                 <div>
                   <label className="block text-xs font-medium text-[var(--text-muted)] mb-1">{t('fields.message')}</label>
                   <textarea
-                    value={form.msg} onChange={e => update('msg', e.target.value)}
+                    value={form.message} onChange={e => update('message', e.target.value)}
                     placeholder={t('placeholders.message')} rows={3}
                     className={`${inputCls} resize-none`}
                   />
                 </div>
+
                 <button
                   type="submit" disabled={busy}
                   className="w-full py-3 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] font-semibold transition-colors disabled:opacity-60"
@@ -146,7 +206,7 @@ export default function Booking() {
             {step === 2 && (
               <div>
                 <button onClick={() => setStep(1)} className="text-sm text-[var(--text-muted)] mb-4 flex items-center gap-1 hover:text-[var(--text)]">
-                  ← {t('step1Title')}
+                  {t('backStep')}
                 </button>
                 <p className="font-semibold font-serif text-[var(--text)] mb-4">{t('step2Title')}</p>
                 <div className="rounded-xl overflow-hidden" style={{ height: 650 }}>
@@ -157,9 +217,9 @@ export default function Booking() {
 
             {step === 3 && (
               <div className="text-center py-8">
-                <div className="w-16 h-16 rounded-full bg-[var(--before-after-plus)]/15 flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 rounded-full bg-emerald-500/15 flex items-center justify-center mx-auto mb-4">
                   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden>
-                    <path d="M8 16L13 21L24 10" stroke="var(--before-after-plus)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M8 16L13 21L24 10" stroke="var(--accent)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
                 </div>
                 <h3 className="text-xl font-bold font-serif text-[var(--text)] mb-2">{t('step3Title')}</h3>
