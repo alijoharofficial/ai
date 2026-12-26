@@ -558,7 +558,9 @@
     "submitting": "Mengesahkan…",
     "errorTooMany": "Terlalu banyak percubaan. Sila tunggu dan cuba lagi.",
     "errorWrong": "Kata laluan salah.",
-    "errorNetwork": "Ralat rangkaian. Sila cuba lagi."
+    "errorNetwork": "Ralat rangkaian. Sila cuba lagi.",
+    "errorServer": "Masalah persediaan pelayan: pemboleh ubah persekitaran yang diperlukan tiada.",
+    "errorUnknown": "Sesuatu telah berlaku. Sila cuba lagi."
   },
   "admin": {
     "title": "Admin Blog",

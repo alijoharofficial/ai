@@ -551,14 +551,16 @@
     "minRead": "min de lectura"
   },
   "login": {
-    "title": "Acceso Admin",
+    "title": "Inicio de sesión de administrador",
     "passwordLabel": "Contraseña",
     "passwordPlaceholder": "Introduce la contraseña de admin",
     "submit": "Iniciar Sesión",
     "submitting": "Verificando…",
     "errorTooMany": "Demasiados intentos. Espera e inténtalo de nuevo.",
     "errorWrong": "Contraseña incorrecta.",
-    "errorNetwork": "Error de red. Inténtalo de nuevo."
+    "errorNetwork": "Error de red. Inténtalo de nuevo.",
+    "errorServer": "Problema de configuración del servidor: falta una variable de entorno requerida.",
+    "errorUnknown": "Algo salió mal. Por favor, inténtalo de nuevo."
   },
   "admin": {
     "title": "Admin del Blog",

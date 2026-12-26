@@ -551,14 +551,16 @@
     "minRead": "min de lecture"
   },
   "login": {
-    "title": "Connexion Admin",
+    "title": "Connexion administrateur",
     "passwordLabel": "Mot de Passe",
     "passwordPlaceholder": "Saisir le mot de passe admin",
     "submit": "Se Connecter",
     "submitting": "Vérification…",
     "errorTooMany": "Trop de tentatives. Attendez et réessayez.",
     "errorWrong": "Mot de passe incorrect.",
-    "errorNetwork": "Erreur réseau. Réessayez."
+    "errorNetwork": "Erreur réseau. Réessayez.",
+    "errorServer": "Problème de configuration du serveur: une variable d'environnement requise est manquante.",
+    "errorUnknown": "Quelque chose s'est mal passé. Veuillez réessayer."
   },
   "admin": {
     "title": "Admin Blog",
