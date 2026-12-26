@@ -237,9 +237,11 @@ a {
 }
 
 /* Dark mode: slightly dim images */
-[data-theme="dark"] .prose img,
+[data-theme="dark"] .prose img {
+  filter: brightness(.9);
+}
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .prose img {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) .prose img {
     filter: brightness(.9);
   }
 }

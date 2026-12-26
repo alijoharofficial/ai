@@ -17,9 +17,11 @@ function applyTheme(theme: Theme) {
   } else if (theme === 'light') {
     root.setAttribute('data-theme', 'light')
   } else {
-    root.removeAttribute('data-theme')
+    // System: set attribute from OS preference so CSS stays in sync
+    const prefersDark = window.matchMedia?.('(prefers-color-scheme: dark)').matches
+    root.setAttribute('data-theme', prefersDark ? 'dark' : 'light')
   }
-  localStorage.setItem('aj_theme', theme)
+  try { localStorage.setItem('aj_theme', theme) } catch {}
 }
 
 const CYCLE: Theme[] = ['dark', 'light', 'system']
