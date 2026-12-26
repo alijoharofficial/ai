@@ -56,7 +56,8 @@ export default function AdminPage() {
 
   async function logout() {
     await fetch('/api/auth/logout', { method: 'POST', credentials: 'same-origin' })
-    router.push('/')
+    // Hard-navigate so the browser discards cached admin pages
+    window.location.replace('/login')
   }
 
   return (

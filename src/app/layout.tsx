@@ -3,6 +3,7 @@ import { Inter } from 'next/font/google'
 import Script from 'next/script'
 import { THEME_SCRIPT } from '@/lib/theme-script'
 import Plerdy from '@/components/analytics/Plerdy'
+import RevealObserver from '@/components/ui/RevealObserver'
 import '@/styles/globals.css'
 
 const inter = Inter({
@@ -58,9 +59,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script id="clarity" strategy="afterInteractive">
           {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ymw05szotx");`}
         </Script>
-        <Script id="reveal" strategy="afterInteractive">
-          {`(function(){if(typeof window==="undefined"||!("IntersectionObserver" in window))return;var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target);}});},{threshold:0.1,rootMargin:"0px 0px -40px 0px"});document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});})();`}
-        </Script>
+        <RevealObserver />
         <Plerdy isProduction={process.env.VERCEL_ENV === 'production'} />
       </body>
     </html>

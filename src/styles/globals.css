@@ -246,21 +246,32 @@ a {
   }
 }
 
-/* ── Slide-up reveal animation ── */
+/* ── Slide-up reveal animation ──
+   Content is visible by default (SSR, no-JS, bfcache).
+   JS (RevealObserver) adds .reveal-js to <html> then observes elements.
+   Only when both .reveal-js is on <html> AND element lacks .visible does
+   the element become hidden — so the page is never blank before JS runs. */
 @keyframes slideUp {
   from { opacity: 0; transform: translateY(28px); }
   to   { opacity: 1; transform: translateY(0); }
 }
 
-.reveal {
-  opacity: 0;
-}
-.reveal.visible {
+/* Default: visible */
+.reveal { opacity: 1; }
+
+/* After JS activates: hide un-revealed elements */
+.reveal-js .reveal:not(.visible) { opacity: 0; }
+
+/* When revealed: animate in */
+.reveal-js .reveal.visible {
   animation: slideUp 0.55s cubic-bezier(.22,.68,0,1.2) forwards;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal, .reveal.visible { animation: none; opacity: 1; }
+  .reveal, .reveal-js .reveal:not(.visible), .reveal-js .reveal.visible {
+    animation: none;
+    opacity: 1;
+  }
 }
 
 /* ── Card hover lift ── */

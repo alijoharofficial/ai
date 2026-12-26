@@ -7,16 +7,17 @@ export const THEME_SCRIPT = `(function(){
   try { stored = localStorage.getItem('aj_theme') || 'system'; } catch(e) { stored = 'system'; }
 
   function applyTheme(t) {
+    var isDark;
     if (t === 'dark') {
-      root.setAttribute('data-theme', 'dark');
+      isDark = true;
     } else if (t === 'light') {
-      root.setAttribute('data-theme', 'light');
+      isDark = false;
     } else {
-      // system: derive from OS preference; set explicit attribute so CSS
-      // does not need to depend on a combined selector+media rule
-      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-      root.setAttribute('data-theme', prefersDark ? 'dark' : 'light');
+      isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
     }
+    root.setAttribute('data-theme', isDark ? 'dark' : 'light');
+    // Set color-scheme so browser chrome (scrollbars, inputs) matches immediately
+    root.style.colorScheme = isDark ? 'dark' : 'light';
   }
 
   applyTheme(stored);
@@ -27,6 +28,7 @@ export const THEME_SCRIPT = `(function(){
       try {
         if ((localStorage.getItem('aj_theme') || 'system') === 'system') {
           root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+          root.style.colorScheme = e.matches ? 'dark' : 'light';
         }
       } catch(err) {}
     });

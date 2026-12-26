@@ -111,7 +111,9 @@ export async function middleware(req: NextRequest) {
       loginUrl.searchParams.set('from', pathname)
       return NextResponse.redirect(loginUrl)
     }
-    return NextResponse.next()
+    const adminRes = NextResponse.next()
+    adminRes.headers.set('Cache-Control', 'no-store, private')
+    return adminRes
   }
 
   // ── Language detection on un-prefixed public pages ───────────────────────
